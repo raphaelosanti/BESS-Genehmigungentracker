@@ -1126,10 +1126,27 @@ def von_dict(d: dict) -> Beschluss:
 SPERRE = threading.RLock()   # schützt Zustand, Geocoder und Protokoll bei parallelen Quellen
 
 
+_LUECKEN: set | None = None
+
+
+def _lade_luecken() -> set:
+    """(Bundesland, normierter Gemeindename) aller Gemeinden mit Großspeicher im MaStR, aber ohne Projekt (daten/mastr_luecken.csv)."""
+    global _LUECKEN
+    if _LUECKEN is None:
+        _LUECKEN = set()
+        pfad = os.path.join(os.environ.get("BESS_DATEN", "daten"), "mastr_luecken.csv")
+        if os.path.exists(pfad):
+            from mastr_abgleich import BUNDESLAND, norm_gemeinde
+            with open(pfad, encoding="utf-8") as f:
+                for r in csv.DictReader(f):
+                    _LUECKEN.add((BUNDESLAND.get(r["bundesland_code"], ""), norm_gemeinde(r["gemeinde"])))
+    return _LUECKEN
+
+
 def luecke(q: Quelle) -> bool:
-    """Platzhalter (im PV-Register: Gemeinden mit Park im MaStR, aber ohne Treffer). Hier gibt es noch keinen Abgleich;
-    späterer Ausbau: Gemeinden mit Großspeichern im Marktstammdatenregister bevorzugt und tiefer durchsuchen."""
-    return False
+    """Gemeinde hat laut MaStR einen Großspeicher, der Tracker aber kein Projekt: Quelle bevorzugt, öfter und tiefer durchsuchen."""
+    from mastr_abgleich import norm_gemeinde
+    return ((q.bundesland or "Brandenburg"), norm_gemeinde(q.name)) in _lade_luecken()
 
 
 def reihenfolge(quellen: list[Quelle], z: Zustand) -> list[Quelle]:

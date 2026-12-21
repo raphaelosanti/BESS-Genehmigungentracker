@@ -1,7 +1,11 @@
 name: BESS-Genehmigungstracker
 
 on:
-  # Nur von Hand starten (Actions → Run workflow). Bewusst kein Zeitplan: etwa quartalsweise reicht.
+  # Täglich um 02:23 Uhr deutscher Zeit (01:23 UTC) und von Hand (Actions → Run workflow).
+  # Jeder Lauf macht an den Marken je Quelle weiter (neue/lange nicht abgefragte Quellen zuerst, MaStR-Lückengemeinden bevorzugt),
+  # Amtsblätter werden täglich, Gemeinde-Homepages alle 21 Tage (Lücken alle 3 Tage) neu gelesen.
+  schedule:
+    - cron: "23 1 * * *"
   workflow_dispatch:
     inputs:
       seit:

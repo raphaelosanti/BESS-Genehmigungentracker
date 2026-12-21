@@ -53,6 +53,11 @@ FELDER = {
 }
 # Katalogwerte laut Gesamtdatenexport-Dokumentation (Betriebsstatus); unbekannte Codes bleiben als Zahl stehen
 PUMPSPEICHER = {"1537"}          # Katalogwert Speichertechnologie "Pumpspeicher" (Batterie = 524); Pumpspeicher sind keine BESS
+# Bundesland-Codes des MaStR (Katalog der Gesamtdatenexport-Dateien), empirisch gegen die Gemeindenamen der Quellenlisten geprüft
+BUNDESLAND = {"1400": "Brandenburg", "1401": "Berlin", "1402": "Baden-Württemberg", "1403": "Bayern", "1404": "Bremen",
+              "1405": "Hessen", "1406": "Hamburg", "1407": "Mecklenburg-Vorpommern", "1408": "Niedersachsen",
+              "1409": "Nordrhein-Westfalen", "1410": "Rheinland-Pfalz", "1411": "Schleswig-Holstein", "1412": "Saarland",
+              "1413": "Sachsen", "1414": "Sachsen-Anhalt", "1415": "Thüringen"}
 STATUS = {"31": "in Planung", "35": "in Betrieb", "37": "vorübergehend stillgelegt", "38": "endgültig stillgelegt"}
 
 
@@ -207,6 +212,28 @@ def abgleich(daten: str) -> int:
         w = csv.DictWriter(f, SPALTEN)
         w.writeheader()
         w.writerows(sorted(luecken, key=lambda r: (r["bundesland_code"], r["gemeinde"])))
+    # Lückengemeinden ohne jede Quelle in quellen/*.csv: dort kann der Tracker nichts finden, solange keine Quelle ergänzt wird
+    quellnamen = set()
+    for qf in glob.glob(os.path.join(os.path.dirname(os.path.abspath(daten)) or ".", "quellen", "*.csv")):
+        with open(qf, encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r.get("name") and not r["name"].startswith("#"):
+                    quellnamen.add((r.get("bundesland") or "Brandenburg", norm_gemeinde(r["name"])))
+    ohne = defaultdict(lambda: {"n": 0, "mw": 0.0, "landkreis": ""})
+    for e in luecken:
+        k = (BUNDESLAND.get(e["bundesland_code"], e["bundesland_code"]), norm_gemeinde(e["gemeinde"]))
+        if quellnamen and k not in quellnamen:
+            o = ohne[(k[0], e["gemeinde"])]
+            o["n"] += 1
+            o["mw"] += (_zahl(e["leistung_kw"]) or 0) / 1000
+            o["landkreis"] = o["landkreis"] or e["landkreis"]
+    if quellnamen:
+        with open(os.path.join(daten, "mastr_luecken_ohne_quelle.csv"), "w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f)
+            w.writerow(["bundesland", "gemeinde", "landkreis", "anzahl_speicher", "summe_mw"])
+            for (bl, g), o in sorted(ohne.items(), key=lambda kv: -kv[1]["mw"]):
+                w.writerow([bl, g, o["landkreis"], o["n"], f"{o['mw']:.1f}"])
+        print(f"{len(ohne)} Lückengemeinden haben keine Quelle in quellen/*.csv (daten/mastr_luecken_ohne_quelle.csv)")
     treffer = sum(1 for t in ergebnis.values() if t.startswith("Treffer"))
     print(f"{len(ergebnis)} Projekte abgeglichen, {treffer} mit passendem MaStR-Eintrag; "
           f"{len(luecken)} MaStR-Großspeicher in Gemeinden ohne Projekt (daten/mastr_luecken.csv)")

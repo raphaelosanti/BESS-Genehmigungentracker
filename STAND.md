@@ -1,16 +1,16 @@
-# Stand des BESS-Genehmigungstrackers (21.12.2026)
+# Stand des BESS-Genehmigungstrackers (22.12.2026)
 
 Diese Datei wird nach jedem Lauf automatisch erzeugt (`src/ausgabe.py stand`). Verlauf: `daten/verlauf.csv`, Protokoll: `daten/ereignisse.csv`.
 
 ## Kennzahlen
 
-- **Projekte:** 171
-- **davon mit Aufstellungsbeschluss (Bebauungsplan):** 60
-- **davon mit Bauantrag/Einvernehmen oder Genehmigung:** 45
-- **davon als privilegiert (§ 35 Abs. 1 Nr. 11/12 BauGB) genannt:** 10
-- **Phase noch unklar:** 52 Projekte; 73 Beschlüsse mit unklarem Typ
+- **Projekte:** 171 (unverändert seit 2026-12-21)
+- **davon mit Aufstellungsbeschluss (Bebauungsplan):** 60 (unverändert seit 2026-12-21)
+- **davon mit Bauantrag/Einvernehmen oder Genehmigung:** 45 (unverändert seit 2026-12-21)
+- **davon als privilegiert (§ 35 Abs. 1 Nr. 11/12 BauGB) genannt:** 10 (unverändert seit 2026-12-21)
+- **Phase noch unklar:** 52 Projekte (unverändert seit 2026-12-21); 73 Beschlüsse mit unklarem Typ
 - **Belegt als Batteriespeicher (sicher/wahrscheinlich):** 136 Projekte; **noch ohne Beleg (unsicher, wird nachgeprüft):** 35
-- **Beschlüsse insgesamt:** 332
+- **Beschlüsse insgesamt:** 332 (unverändert seit 2026-12-21)
 - **Quellen nach Art:** homepage 10167, amtsblatt 4742, sessionnet 630, auto 333, oparl 161, html 28, ihk 19, portal 10, bremen 1
 - **MaStR-Abgleich:** 1 von 171 Projekten mit passendem Eintrag im Marktstammdatenregister; 1436 MaStR-Großspeicher liegen in Gemeinden ohne Projekt (`daten/mastr_luecken.csv`)
 - **Quellen:** 16091 angebunden, davon 12295 schon abgefragt; letzter Abruf 2026-12-21
@@ -33,22 +33,7 @@ Diese Datei wird nach jedem Lauf automatisch erzeugt (`src/ausgabe.py stand`). V
 
 ## Neu seit dem letzten Lauf
 
-- neues Projekt: Horgenzell (Baden-Württemberg) – Freiflächen-PV-Anlage Hasenhaus (Phase: Frühphase)
-- neues Projekt: Murrhardt (Baden-Württemberg) – Murrhardt (Phase: Unklar)
-- neues Projekt: Bad Schussenried (Baden-Württemberg) – Bad Schussenried (Phase: Bauantrag/Einvernehmen)
-- neues Projekt: Haiterbach (Baden-Württemberg) – Kurze Umbrüche – 
-Bühlwiesen (Phase: Unklar)
-- neues Projekt: Gemeinderat - 26.02.2026 - 18:05-21:20 Uhr (Baden-Württemberg) – Gemeinderat - 26.02.2026 - 18:05-21:20 Uhr (Phase: Bauantrag/Einvernehmen)
-- neues Projekt: St. Georgen im Schwarzwald (Baden-Württemberg) – Gewerbe- und 
-Sondergebiet westliche Industriestraße (Phase: Bauantrag/Einvernehmen)
-- neues Projekt: Gemmingen (Baden-Württemberg) – Sondergebiet Solarpark Gemmingen (Phase: Frühphase)
-- neues Projekt: Schwaigern (Baden-Württemberg) – SOLL (Phase: Bauantrag/Einvernehmen)
-- neues Projekt: Eggingen (Baden-Württemberg) – Solarpark Sommerhalde (Phase: Frühphase)
-- neues Projekt: Hüffenhardt (Baden-Württemberg) – Privilegierung (Phase: Frühphase)
-- neues Projekt: St. Georgen im Schwarzwald (Baden-Württemberg) – St. Georgen im Schwarzwald (Phase: Bauantrag/Einvernehmen)
-- neues Projekt: Emerkingen (Baden-Württemberg) – Vancouver (Phase: Unklar)
-- neues Projekt: Schwäbisch Gmünd (Baden-Württemberg) – Solarpark Mutlanger Heide Erweiterung mit einem optionalen Batteriespeicher (Phase: Frühphase)
-- neues Projekt: Hüffenhardt (Baden-Württemberg) – 2 Wegen (Phase: Auslegung/Abwägung)
+Nichts Neues (oder erster Lauf).
 
 ## Grenzen
 
