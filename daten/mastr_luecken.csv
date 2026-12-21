@@ -1,0 +1,1519 @@
+mastr_nr,gemeinde,plz,ort,landkreis,bundesland_code,leistung_kw,kapazitaet_kwh,status_code,inbetriebnahme,technologie_code,name
+SEE908941102787,Angermünde,16278,Angermünde,Uckermark,1400,1560.000,,31,,524,BESS Leistenhof
+SEE978504833045,Breddin,16845,Breddin,Ostprignitz-Ruppin,1400,6900.000,,31,,524,Solarpark Breddin I BESS
+SEE952807129814,Crinitz,03246,Crinitz,Elbe-Elster,1400,1800.000,,35,2025-12-08,524,Crinitz 1 Speicher
+SEE904906740858,Doberlug-Kirchhain,03253,Doberlug-Kirchhain,Elbe-Elster,1400,6900.000,,35,2022-11-28,524,trlyr 1
+SEE961037170008,Drebkau,03116,Drebkau,Spree-Neiße,1400,7000.000,,31,,524,Speicher Laubst AK 1
+SEE907703023742,Eisenhüttenstadt,15890,Eisenhüttenstadt,Oder-Spree,1400,1080.000,,35,2014-09-01,524,IKW Batteriespeicher
+SEE993666165865,Elsterwerda,04910,Elsterwerda,Elbe-Elster,1400,5010.000,,35,2026-07-07,524,Speicher Impulsa Elsterwerda 10 MWh
+SEE966760545529,Finsterwalde,03238,Finsterwalde,Elbe-Elster,1400,3400.000,,35,2022-07-20,524,Speicher Finsterwalde III
+SEE915526861069,Frankfurt (Oder),15234,Frankfurt,Frankfurt (Oder),1400,4800.000,,31,,524,Frankfurt Oder West 1.1 Speicher
+SEE967874076718,Frankfurt (Oder),15236,Frankfurt,Frankfurt (Oder),1400,6800.000,,31,,524,Frankfurt Oder Lindower Weg Speicher
+SEE980161575503,Frankfurt (Oder),15234,Frankfurt,Frankfurt (Oder),1400,6500.000,,31,,524,Frankfurt Oder West 2.3 Speicher
+SEE900923294442,Gransee,16775,Gransee,Oberhavel,1400,5000.000,,31,,524,BESS Altlüdersdorf
+SEE922881118097,Gransee,16775,Gransee,Oberhavel,1400,100000.000,,31,,524,BESS_Gransee_groß
+SEE947673951089,Gransee,16775,Gransee,Oberhavel,1400,7000.000,,31,,524,Batteriespeicher Gransee Nord
+SEE952092447563,Gransee,16775,Gransee,Oberhavel,1400,5000.000,,31,,524,BESS_Gransee_klein
+SEE906033730153,Gumtow,16866,Gumtow,Prignitz,1400,20448.000,,35,2026-08-18,524,Gumtow_SO3/4 Speicher
+SEE913720929677,Gumtow,16866,Gumtow,Prignitz,1400,12780.000,,35,2026-08-12,524,Gumtow_SO1 Speicher
+SEE930079683821,Gumtow,16866,Gumtow,Prignitz,1400,5112.000,,35,2026-08-14,524,Gumtow_SO1/2 Speicher
+SEE938983136952,Gumtow,16866,Gumtow,Prignitz,1400,2556.000,,35,2026-08-13,524,Gumtow_SO4.1 Speicher
+SEE943817698612,Gumtow,16866,Gumtow,Prignitz,1400,12780.000,,35,2026-08-12,524,Gumtow_SO4 Speicher
+SEE950318426620,Gumtow,16866,Gumtow,Prignitz,1400,20448.000,,35,2026-08-17,524,Gumtow_SO2 Speicher
+SEE991264623275,Gumtow,16866,Gumtow,Prignitz,1400,11928.000,,35,2026-08-05,524,Gumtow_SO5 Speicher
+SEE971850267908,Gusow-Platkow,15324,Letschin,Märkisch-Oderland,1400,4550.000,,35,2023-11-03,524,Speicher Letschin 04/21
+SEE921117326213,Halbe,15757,Halbe,Dahme-Spreewald,1400,5040.000,,31,,524,Batteriespeicher-Halbe
+SEE962764296498,Heiligengrabe,16909,Wittstock,Ostprignitz-Ruppin,1400,1600.000,,35,2014-10-07,524,Wittstock
+SEE993960672687,Heiligengrabe,16909,Heiligengrabe,Ostprignitz-Ruppin,1400,4500.000,,31,,524,Freiflächen-Photovoltaikanlage Wittstock/Dosse Co-Located BESS
+SEE926237890071,Karstädt,19357,Karstädt,Prignitz,1400,4000.000,,31,,524,Speicher Seetz - P22-360
+SEE956596589897,Karstädt,19357,Karstädt,Prignitz,1400,20700.000,,35,2025-02-28,524,Speicher Karstädt
+SEE913676481137,Kloster Lehnin,14797,Kloster Lehnin,Potsdam-Mittelmark,1400,18400.000,,31,,524,TEP Flora GmbH ＆ Co KG (Speicher)
+SEE943803920109,Kloster Lehnin,14797,Kloster Lehnin,Potsdam-Mittelmark,1400,4900.000,,35,2023-11-03,524,Speicher Göhlsdorf 04/21
+SEE983538133412,Kyritz,16866,Kyritz,Ostprignitz-Ruppin,1400,5250.000,,31,,524,Batteriespeicher Kyritz
+SEE926372513538,Lawitz,15898,Lawitz,Oder-Spree,1400,3600.000,,31,,524,PV Lawitz Gewerbegebiet Batterie
+SEE937931183444,Lawitz,15898,Lawitz,Oder-Spree,1400,9800.000,,31,,524,PV Lawitz Batterie
+SEE961664690757,Lebus,15326,Lebus,Märkisch-Oderland,1400,6700.000,,31,,524,Wulkow Speicher
+SEE966315774480,Lindendorf,15306,Lindendorf,Märkisch-Oderland,1400,4200.000,,35,2025-12-17,524,Dolgelin Speicher
+SEE980603153412,Linthe,14822,Linthe,Potsdam-Mittelmark,1400,6667.000,,31,,524,Solarpark Linthe Speicher
+SEE917983777723,Löwenberger Land,16775,Löwenberger Land,Oberhavel,1400,5015.000,,35,2026-10-15,524,Solar-Speicher-Kraftwerk Gutengermendorf I
+SEE931682035649,Löwenberger Land,16775,Löwenberger Land,Oberhavel,1400,6667.000,,31,,524,Photovoltaik-Speicher-Kraftwerk Löwenberg
+SEE932637272065,Löwenberger Land,16775,Löwenberger Land,Oberhavel,1400,10030.000,,35,2026-10-14,524,Solar-Speicher-Kraftwerk Gutengermendorf II
+SEE933996098181,Löwenberger Land,16775,Löwenberger Land,Oberhavel,1400,15750.000,,35,2026-07-05,524,BESS Löwenberger Land I
+SEE937755233493,Löwenberger Land,16775,Löwenberger Land,Oberhavel,1400,22500.000,,35,2026-07-05,524,BESS Löwenberger Land II
+SEE995498999885,Lübbenau/Spreewald,03222,Lübbenau,Oberspreewald-Lausitz,1400,3000.000,,31,,524,Lübbenau - Speicher
+SEE909269394618,Massen-Niederlausitz,03238,Massen,Elbe-Elster,1400,5000.000,,35,2026-09-14,524,Speicher UG Glashütte
+SEE956466143402,Meyenburg,16945,Meyenburg,Prignitz,1400,9200.000,,31,,524,Meyenburger Energiepark Batteriespeicher
+SEE924578989171,Milower Land,14715,Milower Land,Havelland,1400,5712.000,,31,,524,Speicher Gebot 4
+SEE957886026795,Milower Land,14715,Milower Land,Havelland,1400,3808.000,,31,,524,Speicher Gebot 3
+SEE965799757125,Milower Land,14715,Milower Land,Havelland,1400,6160.000,,35,2025-05-31,524,Speicher Jerchel West - Teilanlage 2
+SEE999051917675,Milower Land,14715,Milower Land,Havelland,1400,6160.000,,35,2025-06-01,524,Speicher Jerchel West - Teilanlage 3
+SEE999581910528,Märkisch Linden,16818,Märkisch Linden,Ostprignitz-Ruppin,1400,60000.000,,31,,524,BEES Kränzlin
+SEE914187288024,Märkische Höhe,15377,Märkische Höhe,Märkisch-Oderland,1400,8000.000,,31,,524,Batteriespeicher Photovoltaik Tibo Solar Oderland
+SEE904986763730,Nauen,14641,Nauen,Havelland,1400,3500.000,,31,,524,Batteriespeicher Nauen III
+SEE981866838481,Nauen,14641,Nauen,Havelland,1400,5250.000,,31,,524,Batteriespeicher Nauen V
+SEE902511338712,Neuhardenberg,15320,Neuhardenberg,Märkisch-Oderland,1400,5000.000,,35,2015-08-01,524,Neuhardenberg
+SEE993699031472,Neuhardenberg,15320,Neuhardenberg,Märkisch-Oderland,1400,3500.000,,31,,524,Batteriespeicher Tibo Photovoltaik Gottesgabe GmbH ＆ Co. KG
+SEE997075725108,Neuhardenberg,15320,Neuhardenberg,Märkisch-Oderland,1400,1624.000,,35,2023-01-23,524,PV Anlage Gottesgabe Speicher
+SEE975222107571,Neuhausen/Spree,03058,Neuhausen,Spree-Neiße,1400,32200.000,,35,2026-07-27,524,BESS Kahsel
+SEE983689545126,Neuhausen/Spree,03058,Neuhausen,Spree-Neiße,1400,6800.000,,31,,524,Bagenz Speicher
+SEE984944135533,Neuhausen/Spree,03058,Neuhausen,Spree-Neiße,1400,6500.000,,31,,524,Bagenz 2.2 Speicher
+SEE945365634999,Neutrebbin,15320,Neutrebbin,Märkisch-Oderland,1400,25000.000,,31,,524,Tibo Photovoltaik Gottesgabe 3 - Speicher
+SEE988132310290,Neutrebbin,15320,Neutrebbin,Märkisch-Oderland,1400,1624.000,,35,2022-08-30,524,PV Anlage Alttrebbin Speicher
+SEE997964210746,Niedergörsdorf,14913,Niedergörsdorf,Teltow-Fläming,1400,7500.000,,31,,524,BESS zur PV-FFA Niedergörsdorf
+SEE945262782694,Oranienburg,16515,Oranienburg,Oberhavel,1400,22221.600,,31,,524,BESS WWS Invest 3 GmbH ＆ Co. KG
+SEE955867610100,Premnitz,14727,Premnitz,Havelland,1400,7000.000,,35,2026-06-08,524,Batteriespeicher Premnitz
+SEE927887436510,Pritzwalk,16928,Pritzwalk,Prignitz,1400,1500.000,,31,,524,BESS Agri-PV Anlage Pritzwalk
+SEE957312641844,Randowtal,17291,Randowtal,Uckermark,1400,2940.000,,35,2022-04-21,524,Schmölln II BESS
+SEE963224111412,Randowtal,17291,Randowtal,Uckermark,1400,22000.000,,35,2018-05-14,524,Batteriespeicher Cremzow
+SEE914355585900,Schenkenberg,17291,Schenkenberg,Uckermark,1400,3680.000,,35,2023-03-24,524,B1 Batterien CR01
+SEE920111327103,Schwarzheide,01987,Schwarzheide,Oberspreewald-Lausitz,1400,2400.000,,35,2022-05-01,524,Schwarzstartbatterie
+SEE985252121928,Spremberg,03130,Spremberg,Spree-Neiße,1400,12000.000,,31,,524,GEPVOLT 2 BATTERY GmbH
+SEE995116152746,Tettau,01945,Tettau,Oberspreewald-Lausitz,1400,1020.000,,35,2022-09-20,524,Solarspeicher WW Tettau
+SEE906209865634,Treuenbrietzen,14929,Treuenbrietzen,Potsdam-Mittelmark,1400,2250.000,,31,,524,067-Treuenbrietzen-Speicher
+SEE964293353567,Treuenbrietzen,14929,Treuenbrietzen,Potsdam-Mittelmark,1400,4800.000,,35,2026-11-27,524,067-3 BESS Treuenbrietzen
+SEE976927444749,Treuenbrietzen,14929,Treuenbrietzen,Potsdam-Mittelmark,1400,10000.000,,35,2016-07-26,524,RRKW Feldheim
+SEE983085942253,Treuenbrietzen,14929,Treuenbrietzen,Potsdam-Mittelmark,1400,13700.000,,31,,524,Treuenbrietzen - Speicher
+SEE921242411921,Tröbitz,03253,Tröbitz,Elbe-Elster,1400,9400.000,,31,,524,BESS Tröbitz
+SEE935078717102,Uckerfelde,17291,Uckerfelde,Uckermark,1400,6667.000,,31,,524,Photovoltaik-Speicher-Kraftwerk Falkenwalde
+SEE905374741712,Vierlinden,15306,Vierlinden,Märkisch-Oderland,1400,9200.000,,35,2026-08-20,524,SP Görlsdorf Speicher
+SEE960417872129,Walsleben,16818,Walsleben,Ostprignitz-Ruppin,1400,2000.000,,31,,524,Speicher Walsleben - P21-275
+SEE997823302629,Werneuchen,16356,Werneuchen,Barnim,1400,10000.000,,31,,524,Batterieanlage Werneuchen
+SEE917726221339,Wustermark,14641,Wustermark,Havelland,1400,3900.000,,31,,524,Wustermark Speicher
+SEE970003309878,Ziesar,14793,Ziesar,Potsdam-Mittelmark,1400,6000.000,,31,,524,"Speicher PV-Park 17,8 Mwp"
+SEE926467363864,Berlin,13507,Berlin,Berlin,1401,3420.000,,31,,524,BEE - BESS Borsigturm
+SEE954144885392,Berlin,10117,Berlin,Berlin,1401,6670.000,,31,,524,Speicher Solarpark Zapel
+SEE978638789621,Berlin,10829,Berlin,Berlin,1401,1000.000,,35,2019-05-21,524,BER_EUREF_BSP1
+SEE985288982944,Berlin,10829,Berlin,Berlin,1401,1250.000,,35,2019-07-10,524,ESS_EUREF-CAMPUS
+SEE992720555451,Berlin,12487,Berlin,Berlin,1401,1228.000,,35,2022-12-16,524,Freudenberg x frequenz 556kWh
+SEE909369604235,Abtsgmünd,73453,Abtsgmünd,Ostalbkreis,1402,5000.000,,35,2026-06-01,524,Batteriespeicher Werk 1 und 3
+SEE927977310430,Abtsgmünd,73453,Abtsgmünd,Ostalbkreis,1402,5000.000,,35,2026-06-01,524,Batteriespeicher Dettenried Werk 4 und 5
+SEE991120310776,Achstetten,88480,Achstetten,Biberach,1402,4420.000,,31,,524,Speicher Achstetten
+SEE959602211720,Adelsheim,74740,Adelsheim,Neckar-Odenwald-Kreis,1402,1000.000,,35,2026-03-30,524,Speicher Adelsheim - P21-096 - 1.000 kW Inn23-2/043
+SEE971976373965,Adelsheim,74740,Adelsheim,Neckar-Odenwald-Kreis,1402,4600.000,,35,2026-03-24,524,Solarpark Adelsheim Speicher
+SEE940492675761,Albstadt,72458,Albstadt,Zollernalbkreis,1402,3000.000,,31,,524,BESS Amalon Gewerbepark
+SEE975389826964,Albstadt,72459,Albstadt,Zollernalbkreis,1402,2500.000,,31,,524,wpd Batteriespeicher Lautlingen Nord
+SEE917839734856,Alfdorf,73553,Alfdorf,Rems-Murr-Kreis,1402,2556.000,,31,,524,BESS Alfdorf 5.015 kWh
+SEE965452317611,Bad Dürrheim,78073,Bad Dürrheim,Schwarzwald-Baar-Kreis,1402,6000.000,,31,,524,Stromspeicher Hirschhalde
+SEE906636749798,Bad Säckingen,79713,Bad Säckingen,Waldshut,1402,90000.000,,35,1966-11-21,1537,KW Säckingen A7
+SEE930322142068,Bad Säckingen,79713,Bad Säckingen,Waldshut,1402,90000.000,,35,1967-05-21,1537,KW Säckingen B8
+SEE945451865368,Bad Säckingen,79713,Bad Säckingen,Waldshut,1402,90000.000,,35,1967-06-20,1537,KW Säckingen A8
+SEE969767231167,Bad Säckingen,79713,Bad Säckingen,Waldshut,1402,90000.000,,35,1967-01-31,1537,KW Säckingen B7
+SEE923755414970,Bad Waldsee,88339,Bad Waldsee,Ravensburg,1402,5015.000,,35,2026-12-07,524,Speicher Bad Waldsee
+SEE967934196264,Bad Waldsee,88339,Bad Waldsee,Ravensburg,1402,2032.000,,31,,524,Speicher APV Bad Waldsee
+SEE960432300133,Baindt,88255,Baindt,Ravensburg,1402,18080.000,,31,,524,SMAREG10 Baindt
+SEE908124563169,Bartholomä,73566,Bartholomä,Ostalbkreis,1402,4472.000,,35,2026-03-31,524,Rötenbach - BESS 1
+SEE906906321952,Biberach an der Riß,88400,Biberach,Biberach,1402,3500.000,,31,,524,Batteriespeicher
+SEE998246318181,Blaubeuren,89143,Blaubeuren,Alb-Donau-Kreis,1402,5000.000,,31,,524,Stromspeicher Seißen
+SEE922796742127,Braunsbach,74542,Braunsbach,Schwäbisch Hall,1402,9200.000,,35,2026-10-20,524,SP Elzhausen Speicher
+SEE999552977710,Breisach am Rhein,79206,Breisach,Breisgau-Hochschwarzwald,1402,1253.000,,31,,524,Batteriespeicher Solarpark Geldermannstraße
+SEE939110753912,Breitnau,79874,Breitnau,Breisgau-Hochschwarzwald,1402,1500.000,,35,2025-12-02,524,Batteriespeicher Fenecon XL 2026
+SEE954745323422,Bretten,76646,Bruchsal,Karlsruhe,1402,1500.000,,37,2024-03-04,524,Solarpark Bruchsal-Untergrombach Speicher
+SEE975774567724,Bruchsal,76646,Bruchsal,Karlsruhe,1402,1000.000,,35,2025-12-10,524,PV 3 Halle ＆ Carport
+SEE987912505178,Bruchsal,76646,Bruchsal,Karlsruhe,1402,4900.000,,31,,524,CAPAC BESS Bruchsal
+SEE931383115176,Crailsheim,74564,Crailsheim,Schwäbisch Hall,1402,12000.000,,35,2026-12-16,524,GES Crailsheim Onolzheim
+SEE928722724304,Creglingen,97993,Creglingen,Main-Tauber-Kreis,1402,3834.000,,35,2026-12-01,524,PVA Münster 1
+SEE920963364875,Deißlingen,78056,Villingen-Schwenningen,Rottweil,1402,300000.000,,31,,524,ECO POWER SIX
+SEE952526727650,Dietingen,78661,Dietingen,Rottweil,1402,5015.000,,35,2026-12-04,524,Speicherpark
+SEE910135813423,Donaueschingen,78166,Donaueschingen,Schwarzwald-Baar-Kreis,1402,1600.000,,31,,524,Graustromspeicher
+SEE953918393026,Donaueschingen,78166,Donaueschingen,Schwarzwald-Baar-Kreis,1402,2460.000,,35,2023-03-29,524,Batteriespeicher PV - Anlage Aasen-Donaueschingen
+SEE922681255640,Dunningen,78655,Dunningen,Rottweil,1402,12500.000,,35,2026-09-01,524,BESS MaHa Energy Lackendorf
+SEE966490752082,Dürnau,73105,Dürnau,Göppingen,1402,2507.500,,31,,524,BESS Dürnau
+SEE968589282784,Ehingen (Donau),89584,Ehingen,Alb-Donau-Kreis,1402,2500.000,,35,2026-09-02,524,GSpeicher H4 Riß
+SEE980509026452,Ehingen (Donau),89584,Ehingen,Alb-Donau-Kreis,1402,3400.000,,35,2023-04-06,524,Speicher Granheim II BA 1
+SEE984416238083,Ehingen (Donau),89584,Ehingen,Alb-Donau-Kreis,1402,2500.000,,31,,524,Speicher_2026
+SEE994612828100,Ehingen (Donau),89584,Ehingen,Alb-Donau-Kreis,1402,2538.000,,35,2026-10-14,524,Provenios Dettingen
+SEE903155153303,Eisenbach (Hochschwarzwald),79871,Eisenbach,Breisgau-Hochschwarzwald,1402,2660.000,,35,2025-10-23,524,PV-Speicher Oberbränderstraße 71
+SEE972551584578,Empfingen,72186,Empfingen,Freudenstadt,1402,5000.000,,31,,524,wpd Batteriespeicher Empfingen A81
+SEE990927888532,Eppingen,75031,Eppingen,Heilbronn,1402,5015.000,,31,,524,Solarpark Zimmerberg 3
+SEE930267705700,Forbach,76596,Forbach,Rastatt,1402,21700.000,,38,1926-01-01,1537,WKW Rudolf-Fettweis-Werk PSW Schwarzenbach M6
+SEE954707817792,Forbach,76596,Forbach,Rastatt,1402,57000.000,,31,,1537,PSW Forbach Schwarzenbachwerk Pumpturbine M11
+SEE967976672306,Freiamt,79348,Freiamt,Emmendingen,1402,1000.000,,35,2026-09-17,524,Grünstromspeicher Agri PV-Anlage Reinbold
+SEE971990158586,Frickingen,88633,Heiligenberg,Bodenseekreis,1402,4100.000,,35,2023-06-29,524,Speicher PV1
+SEE936991827510,Fridingen an der Donau,78567,Fridingen,Tuttlingen,1402,2236.000,,35,2026-03-10,524,PV-Speicher LUNA2000 (Speicher 2.1)
+SEE939652941914,Fridingen an der Donau,78567,Fridingen,Tuttlingen,1402,2236.000,,35,2026-03-10,524,PV-Speicher LUNA2000 (Speicher 1.2)
+SEE954252697900,Friedrichshafen,88048,Friedrichshafen,Bodenseekreis,1402,3800.000,,31,,524,W2_Powergrid_1
+SEE987949491000,Friedrichshafen,88048,Friedrichshafen,Bodenseekreis,1402,3800.000,,31,,524,W2_Powergrid_2
+SEE943000913645,Geisingen,78187,Geisingen,Tuttlingen,1402,1136.000,,35,2026-05-20,524,Batteriespeicher
+SEE955306125264,Geislingen,72351,Geislingen,Zollernalbkreis,1402,4600.000,,35,2026-03-19,524,SP Geislingen Speicher
+SEE929503530374,Graben-Neudorf,76676,Graben-Neudorf,Karlsruhe,1402,1096.000,,35,2023-05-25,524,Neue-Mitte
+SEE974570850924,Grenzach-Wyhlen,79639,Grenzach-Wyhlen,Lörrach,1402,1408.000,,35,2026-01-09,524,Speicher Grenzach-Wyhlen
+SEE925007092943,Großrinderfeld,97950,Großrinderfeld,Main-Tauber-Kreis,1402,1650.000,,31,,524,Speicher Großrinderfeld III - P23-444
+SEE995199870315,Großrinderfeld,97950,Großrinderfeld,Main-Tauber-Kreis,1402,2500.000,,31,,524,Batterie Schönfeld
+SEE948513197681,Gundelsheim,74831,Gundelsheim,Heilbronn,1402,1350.000,,31,,524,Solarpark Gundelsheim Speicher
+SEE916616739619,Hardheim,74736,Hardheim,Neckar-Odenwald-Kreis,1402,4064.000,,35,2026-03-17,524,Schweinberg - BESS
+SEE974266768434,Heidenheim an der Brenz,89522,Heidenheim,Heidenheim,1402,4472.000,,35,2026-07-08,524,BESS Werksgelände
+SEE966505165425,Heilbronn,74076,Heilbronn,Heilbronn,1402,5200.000,,35,2018-04-01,524,Batteriespeicher Heilbronn
+SEE989403463820,Heilbronn,74076,Heilbronn,Heilbronn,1402,1000.000,,31,,524,HLB2
+SEE967332608451,Hohenstein,72531,Hohenstein,Reutlingen,1402,3780.000,,35,2024-03-15,524,BESS - Batteriespeicher SchwörerHaus KG
+SEE993970035267,Hohenstein,72531,Hohenstein,Reutlingen,1402,3780.000,,35,2024-03-15,524,BESS - Batteriespeicher
+SEE921184960112,Horb am Neckar,72160,Horb,Freudenstadt,1402,3500.000,,31,,524,wpd Batteriespeicher Mühringen A81
+SEE903926257506,Häusern,79837,Häusern,Waldshut,1402,30000.000,,35,1931-11-25,1537,KW Häusern MS A2
+SEE922191623601,Häusern,79837,Häusern,Waldshut,1402,53100.000,,31,,1537,KW Häusern MS A11
+SEE926786756569,Häusern,79837,Häusern,Waldshut,1402,30000.000,,35,1931-06-13,1537,KW Häusern MS B1
+SEE936145920623,Häusern,79837,Häusern,Waldshut,1402,2300.000,,35,2024-12-13,524,WP Häusern Speicher
+SEE940779412058,Häusern,79837,Häusern,Waldshut,1402,30000.000,,35,1931-06-18,1537,KW Häusern MS A1
+SEE981327365594,Häusern,79837,Häusern,Waldshut,1402,53100.000,,31,,1537,KW Häusern MS B11
+SEE990811648037,Häusern,79837,Häusern,Waldshut,1402,30000.000,,35,1932-01-31,1537,KW Häusern MS B2
+SEE905049793497,Immendingen,78194,Immendingen,Tuttlingen,1402,1656.000,,35,2026-12-08,524,Batteriespeicher Mauenheim
+SEE959478540061,Karlsbad,76307,Karlsbad,Karlsruhe,1402,7668.000,,31,,524,177-3 Karlsbad BESS
+SEE901316227306,Karlsruhe,76189,Karlsruhe,Karlsruhe,1402,2667.000,,35,2026-02-12,524,Karlsruhe RDK ESBS
+SEE996819917731,Karlsruhe,76185,Karlsruhe,Karlsruhe,1402,12000.000,,31,,524,Batteriespeicher HKW-West
+SEE907878641024,Kehl,77694,Kehl,Ortenaukreis,1402,1250.000,,31,,524,Speicher Goldscheuer Wenergy
+SEE982838430016,Kehl,77694,Kehl,Ortenaukreis,1402,2556.000,,31,,524,Speicher Goldscheuer
+SEE954832869987,Kirchdorf an der Iller,88457,Kirchdorf,Biberach,1402,4472.000,,35,2026-04-09,524,Batteriespeicher Halle 14
+SEE986943508028,Kirchdorf an der Iller,88457,Kirchdorf,Biberach,1402,2507.000,,35,2026-12-18,524,Batteriespeicher Halle 14 - Erweiterung
+SEE949701129095,Kirchentellinsfurt,72138,Kirchentellinsfurt,Tübingen,1402,1300.000,,37,1926-10-01,1537,T 14 PSKW Kirchentellinsfurt
+SEE900748205791,Kißlegg,88353,Kißlegg,Ravensburg,1402,5015.000,,35,2026-12-04,524,Speicher APV Kißlegg
+SEE945164502376,Kolbingen,78600,Kolbingen,Tuttlingen,1402,2507.500,,31,,524,Stromspeicher 5000
+SEE993176131428,Kressbronn am Bodensee,88079,Kressbronn,Bodenseekreis,1402,1704.000,,31,,524,BESS Bernhard Kressbronn
+SEE975454370545,Königheim,97953,Königheim,Main-Tauber-Kreis,1402,3400.000,,35,2023-04-06,524,Speicher Weikerstetten BA 1
+SEE915349102790,Lahr/Schwarzwald,77933,Lahr,Ortenaukreis,1402,2500.000,,31,,524,Batteriespeicher Waldmattensee
+SEE979180879334,Laudenbach,69514,Laudenbach,Rhein-Neckar-Kreis,1402,2600.000,,31,,524,BESS Laudenbach (GGEW)
+SEE922526916453,Laupheim,88471,Laupheim,Biberach,1402,1550.000,,31,,524,Speicher PV1
+SEE931542638799,Ludwigsburg,71636,Ludwigsburg,Ludwigsburg,1402,1325.000,,35,2026-10-01,524,BESS Eisenbahnstraße
+SEE997177171056,Löffingen,79843,Löffingen,Breisgau-Hochschwarzwald,1402,1500.000,,31,,524,Batteriespeicher Fenecon XL
+SEE929099323473,Mannheim,68309,Mannheim,Mannheim,1402,2000.000,,35,2026-12-19,524,Anker Solix
+SEE921320372496,Marbach am Neckar,71672,Marbach,Ludwigsburg,1402,100000.000,,31,,524,B100 Marbach
+SEE962009301284,Marbach am Neckar,71672,Marbach,Ludwigsburg,1402,79000.000,,31,,524,B400 Philippsburg
+SEE961542762804,Maselheim,88437,Maselheim,Biberach,1402,2500.000,,35,2026-12-07,524,Speicher
+SEE956189277590,Mengen,88512,Mengen,Sigmaringen,1402,2300.000,,31,,524,BakonKWTom
+SEE987119743892,Metzingen,72555,Metzingen,Reutlingen,1402,45000.000,,35,1964-10-26,1537,PSW Glems 2
+SEE993590107580,Metzingen,72555,Metzingen,Reutlingen,1402,45000.000,,35,1964-10-26,1537,PSW Glems 1
+SEE968736456808,Meßkirch,88605,Meßkirch,Sigmaringen,1402,3200.000,,31,,524,9034 SP Rengetsweiler-Löffler Batteriespeicher
+SEE930949978316,Munderkingen,89597,Munderkingen,Alb-Donau-Kreis,1402,2500.000,,31,,524,SpeicherMunderkingen25
+SEE962701698323,Möckmühl,74219,Möckmühl,Heilbronn,1402,2507.500,,31,,524,BESS Möckmühl
+SEE959153878991,Mögglingen,73563,Mögglingen,Ostalbkreis,1402,3625.000,,31,,524,Speicher Mögglingen  - P24-236
+SEE938208278573,Mühlacker,75417,Mühlacker,Enzkreis,1402,5000.000,,35,2026-11-25,524,Batteriespeicher 1
+SEE976874234967,Mühlacker,75417,Mühlacker,Enzkreis,1402,5000.000,,35,2026-11-25,524,Batteriespeicher 2
+SEE966483048338,Mühlingen,78357,Mühlingen,Konstanz,1402,2032.000,,35,2026-04-22,524,PV 2024 Speicher
+SEE998797999204,Nagold,72202,Nagold,Calw,1402,1500.000,,31,,524,Spedition S. aus N. Speicher 2026
+SEE919978964262,Neresheim,73450,Neresheim,Ostalbkreis,1402,8096.000,,35,2025-08-01,524,Stromspeicher Batterie Riegel II
+SEE979905300372,Niederstetten,97996,Niederstetten,Main-Tauber-Kreis,1402,4200.000,,35,2026-08-21,524,Batteriespeicher PV Rinderfeld
+SEE934722497285,Oberndorf am Neckar,78727,Oberndorf,Rottweil,1402,3750.000,,35,2026-12-19,524,Senec V3
+SEE953250200655,Oberstadion,89613,Oberstadion,Alb-Donau-Kreis,1402,2508.000,,31,,524,SMP 26 BESS Köhlberg Hundersingen
+SEE955019708563,Pfronstetten,72539,Pfronstetten,Reutlingen,1402,3500.000,,35,2026-08-17,524,BESS-PV-Speicher Enetsfeld
+SEE931170135202,Pleidelsheim,74385,Pleidelsheim,Ludwigsburg,1402,20000.000,,31,,524,Pleidelsheim BESS
+SEE954067285583,Ravensburg,88214,Ravensburg,Ravensburg,1402,2507.900,,31,,524,Stromspeicher Sonnenstrom GbR
+SEE971641923228,Rheinfelden (Baden),79639,Grenzach-Wyhlen,Lörrach,1402,3344.000,,35,2025-07-01,524,Speicher 2 Grenzach-Wyhlen
+SEE933819601840,Riedlingen,88499,Riedlingen,Biberach,1402,3000.000,,31,,524,Batteriespeicher
+SEE959798398472,Riedlingen,88499,Riedlingen,Biberach,1402,1251.000,,31,,524,Grünstromspeicher Grü
+SEE927387600947,Rot an der Rot,88430,Rot,Biberach,1402,2000.000,,31,,524,Solarpark Rot an der Rot Speicher
+SEE919343443552,Schriesheim,69198,Schriesheim,Rhein-Neckar-Kreis,1402,3400.000,,35,2026-10-29,524,WK Solar GmbH ＆ Co. KG
+SEE941735857784,Schwieberdingen,71701,Schwieberdingen,Ludwigsburg,1402,2088.000,,31,,524,Schwieberdingen 2 Batterie
+SEE938069478518,Schwäbisch Hall,74523,Schwäbisch Hall,Schwäbisch Hall,1402,5160.000,,35,2026-05-12,524,Stromspeicher an PV
+SEE963748193246,Schwäbisch Hall,74523,Schwäbisch Hall,Schwäbisch Hall,1402,1000.000,,35,2018-04-24,524,Batteriespeicher RBS
+SEE996804867492,Schömberg,72355,Schömberg,Zollernalbkreis,1402,6000.000,,31,,524,PVA Schömberg BESS
+SEE915264990090,Schöntal,74214,Schöntal,Hohenlohekreis,1402,6700.000,,31,,524,Bürger PV Berlichingen Speicher 1
+SEE916582324970,Seckach,74743,Seckach,Neckar-Odenwald-Kreis,1402,3700.000,,35,2023-03-22,524,Solarpark Seckach BESS
+SEE969919161632,Seckach,74743,Seckach,Neckar-Odenwald-Kreis,1402,2500.000,,31,,524,Speicher Seckach V - P26-042
+SEE971311131281,Sigmaringen,72488,Sigmaringen,Sigmaringen,1402,4600.000,,31,,524,SP Sigmaringen/Gutenstein-Reisen Speicher
+SEE905449831522,Sinzheim,76547,Sinzheim,Rastatt,1402,2500.000,,31,,524,Sinzheim-Waldhof
+SEE900289711263,St. Georgen im Schwarzwald,78112,St. Georgen,Schwarzwald-Baar-Kreis,1402,2580.000,,31,,524,9050 SP St. Georgen Brogen BESS
+SEE970982905948,Steinhausen an der Rottum,88416,Steinhausen,Biberach,1402,1050.000,,31,,524,BESS Ehrensberg
+SEE987046348528,Stuttgart,70376,Stuttgart,Stuttgart,1402,9730.000,,31,,524,Speicher Stuttgart-Münster
+SEE993302964654,Stuttgart,70469,Stuttgart,Stuttgart,1402,10000.000,,31,,524,BEE - BESS Stuttgart
+SEE920559604279,Tauberbischofsheim,97941,Tauberbischofsheim,Main-Tauber-Kreis,1402,11880.000,,31,,524,BESS Tauberbischofsheim
+SEE925194571825,Tauberbischofsheim,97941,Tauberbischofsheim,Main-Tauber-Kreis,1402,10000.000,,31,,524,Dittigheim BESS
+SEE929519694091,Titisee-Neustadt,79822,Titisee-Neustadt,Breisgau-Hochschwarzwald,1402,2700.000,,35,2026-10-03,524,Balkonkraftwerk
+SEE910282718817,Trochtelfingen,72501,Gammertingen,Reutlingen,1402,5250.000,,35,2024-02-20,524,Speicher Gammertingen 04/21
+SEE948773436292,Trochtelfingen,72818,Trochtelfingen,Reutlingen,1402,2200.000,,35,2026-12-03,524,Batteriespeicher Wilsingen
+SEE904176020445,Trossingen,78647,Trossingen,Tuttlingen,1402,1500.000,,35,2026-09-20,524,Strs
+SEE937044285042,Trossingen,78647,Trossingen,Tuttlingen,1402,1500.000,,35,2026-09-30,524,STrs2
+SEE903384349362,Tübingen,72072,Tübingen,Tübingen,1402,12450.000,,35,2026-12-16,524,BESS Großholz
+SEE983646114518,Uhingen,73066,Uhingen,Göppingen,1402,1200.000,,31,,524,ABR907364608005
+SEE931816147200,Ulm,89079,Ulm,Ulm,1402,10000.000,,31,,524,BESS Ulm I
+SEE936542675829,Utzenfeld,79694,Utzenfeld,Lörrach,1402,10500.000,,31,,524,Energiespeicher Schwarzwald
+SEE922338990610,Villingen-Schwenningen,78050,Villingen-Schwenningen,Schwarzwald-Baar-Kreis,1402,3000.000,,35,2022-05-25,524,Batteriespeicher
+SEE986940018223,Waldkirch,79183,Waldkirch,Emmendingen,1402,5040.000,,31,,524,Reservestrom Waldkirch BESS
+SEE908495409905,Waldshut-Tiengen,79761,Waldshut-Tiengen,Waldshut,1402,44000.000,,35,1952-12-18,1537,KW Waldshut MS B6
+SEE913198518410,Waldshut-Tiengen,79761,Waldshut-Tiengen,Waldshut,1402,44000.000,,35,1952-11-29,1537,KW Waldshut MS B5
+SEE957253837467,Waldshut-Tiengen,79761,Waldshut-Tiengen,Waldshut,1402,44000.000,,35,1952-09-03,1537,KW Waldshut MS A6
+SEE973234062512,Waldshut-Tiengen,79761,Waldshut-Tiengen,Waldshut,1402,44000.000,,35,1951-04-13,1537,KW Waldshut MS A5
+SEE900285844309,Wangen im Allgäu,88239,Wangen,Ravensburg,1402,4600.000,,35,2026-02-09,524,Solarpark Wangen im Allgäu Speicher
+SEE980278979836,Warthausen,88447,Warthausen,Biberach,1402,2538.000,,31,,524,Speicher_2026
+SEE903864901639,Wehr,79664,Wehr,Waldshut,1402,11500.000,,31,,524,"BESS Wehr – 11,5 MW"
+SEE929967552172,Wehr,79664,Wehr,Waldshut,1402,227500.000,,35,1975-05-12,1537,KW Wehr MS A9
+SEE931018364146,Wehr,79664,Wehr,Waldshut,1402,227500.000,,35,1975-07-04,1537,KW Wehr MS A10
+SEE945727561772,Wehr,79664,Wehr,Waldshut,1402,227500.000,,35,1976-09-20,1537,KW Wehr MS B9
+SEE954610139165,Wehr,79664,Wehr,Waldshut,1402,227500.000,,35,1976-09-29,1537,KW Wehr MS B10
+SEE976838916861,Weingarten,88250,Weingarten,Ravensburg,1402,2400.000,,35,2026-12-07,524,APV Bögle Speicher
+SEE967356540492,Weinheim,69469,Weinheim,Rhein-Neckar-Kreis,1402,2000.000,,35,2025-04-02,524,Speicher Weinheim - P23-055
+SEE912580321386,Weissach im Tal,71554,Weissach,Rems-Murr-Kreis,1402,10009.000,,35,2026-08-11,524,Pfaffenklinge Speicher
+SEE911690715313,Wernau (Neckar),73249,Wernau,Esslingen,1402,2600.000,,35,2017-08-01,524,Batteriespeicher Wernau
+SEE958348383814,Wertheim,97877,Wertheim,Main-Tauber-Kreis,1402,1300.000,,35,2025-07-04,524,Am Fuchsenacker 2 - Batteriespeicher 2
+SEE959751889641,Wertheim,97877,Wertheim,Main-Tauber-Kreis,1402,1300.000,,35,2024-10-07,524,Am Fuchsenacker 2 - Batteriespeicher 1
+SEE975247990820,Wertheim,97877,Wertheim,Main-Tauber-Kreis,1402,15500.000,,35,2026-08-31,524,BESS Wertheim
+SEE980318593206,Willstätt,77731,Willstätt,Ortenaukreis,1402,10000.000,,31,,524,Neoen Batteriespeicher Willstätt
+SEE935510801758,Zimmern ob Rottweil,78658,Zimmern,Rottweil,1402,2822.000,,31,,524,BESS Eichwäldle
+SEE946705157512,Öhringen,74613,Öhringen,Hohenlohekreis,1402,4400.000,,35,2026-04-01,524,PV Anlage Öhringen Speicher
+SEE995852778996,Ölbronn-Dürrn,75248,Ölbronn-Dürrn,Enzkreis,1402,1016.000,,31,,524,PV-Batterie-Vogelherd
+SEE919035876514,Ühlingen-Birkendorf,79777,Ühlingen-Birkendorf,Waldshut,1402,55000.000,,35,1950-03-12,1537,KW Witznau MS B3
+SEE961674911293,Ühlingen-Birkendorf,79777,Ühlingen-Birkendorf,Waldshut,1402,55000.000,,35,1947-05-09,1537,KW Witznau MS A4
+SEE969304380679,Ühlingen-Birkendorf,79777,Ühlingen-Birkendorf,Waldshut,1402,55000.000,,35,1946-06-05,1537,KW Witznau MS A3
+SEE971818871499,Ühlingen-Birkendorf,79777,Ühlingen-Birkendorf,Waldshut,1402,55000.000,,35,1950-03-12,1537,KW Witznau MS B4
+SEE923600545132,Abensberg,93326,Abensberg,Kelheim,1403,2667.000,,35,2024-11-16,524,Hierlacker Batterie
+SEE928876901736,Aichach,86551,Aichach,Aichach-Friedberg,1403,2800.000,,35,2022-08-12,524,Speicher Pfannenstiel
+SEE931410108089,Aichach,86551,Aichach,Aichach-Friedberg,1403,1720.000,,31,,524,"Lithium-Batterie 3,2 MWh"
+SEE971106325628,Aiterhofen,94315,Straubing,Straubing-Bogen,1403,1600.000,,38,2025-11-04,524,Speicher 1 Atting
+SEE947721621049,Allershausen,85391,Allershausen,Freising,1403,2000.000,,35,2026-05-01,524,"Speicher Allershausen - P23-268 - 2.000,00 kW 4.064 kWh BESS Inn24-2/131"
+SEE930257157069,Altdorf b. Nürnberg,90518,Altdorf,Nürnberger Land,1403,5000.000,,35,2026-02-02,524,"Speicher Altdorf bei Nürnberg II - P23-349 - BESS 5.000,00 kW Inn23-2/028"
+SEE979588797124,Altenstadt,89281,Altenstadt,Neu-Ulm,1403,10080.000,,31,,524,Großbatteriespeicher Untereichen
+SEE991060978784,Altenstadt,89281,Altenstadt,Neu-Ulm,1403,7500.000,,31,,524,Batteriespeicher Umspannwerk Untereichen
+SEE955376395222,Althegnenberg,82278,Althegnenberg,Fürstenfeldbruck,1403,1600.000,,31,,524,Speicher Hörbach Falteräcker
+SEE974657336006,Althegnenberg,82278,Althegnenberg,Fürstenfeldbruck,1403,2600.000,,31,,524,SP Hörbach Speicher
+SEE941053919201,Altmannstein,93336,Altmannstein,Eichstätt,1403,1000.000,,35,2026-02-02,524,Speicher Altmannstein PR - P23-595 - Inn24-2/121
+SEE961950355421,Altmannstein,93336,Altmannstein,Eichstätt,1403,1080.000,,35,2026-02-02,524,"Solarpark Altmannstein-Steinsdorf PR - P23-112 - BESS 1.080,00 kW"
+SEE934212869257,Altomünster,85250,Altomünster,Dachau,1403,4760.000,,35,2024-10-01,524,Speicher Schmelchen
+SEE984306445164,Altomünster,85250,Altomünster,Dachau,1403,6800.000,,31,,524,Speicher Wollomoos
+SEE925893019239,Amberg,92224,Amberg,Amberg,1403,10224.000,,35,2026-11-19,524,Speicher
+SEE920209948036,Andechs,82346,Andechs,Starnberg,1403,1250.000,,31,,524,ECO BATTERY Park 7 | Andechs
+SEE937522515654,Ansbach,91522,Ansbach,Ansbach,1403,1338.000,,31,,524,Bernhardswinden Speicher
+SEE965880473101,Ansbach,91522,Ansbach,Ansbach,1403,20000.000,,31,,524,BESS Winterschneidbach
+SEE961857651046,Antdorf,82387,Antdorf,Weilheim-Schongau,1403,1600.000,,35,2024-04-23,524,BESS Antdorf
+SEE999645443085,Antdorf,82387,Antdorf,Weilheim-Schongau,1403,5000.000,,31,,524,ECO BATTERY Park 7 | Antdorf
+SEE905896690543,Arzberg,95659,Arzberg,Wunsiedel i. Fichtelgebirge,1403,1000.000,,31,,524,BESS-FF-PV
+SEE909908219982,Arzberg,95659,Arzberg,Wunsiedel i. Fichtelgebirge,1403,50500.000,,35,2025-04-07,524,BESS - DE - ARZBERG - GMRO
+SEE971815239520,Arzberg,95659,Arzberg,Wunsiedel i. Fichtelgebirge,1403,50500.000,,35,2025-12-01,524,BESS - DE - ARZBERG - GMRW
+SEE993997172082,Aub,97239,Aub,Würzburg,1403,2500.000,,35,2017-05-17,524,Stromspeicher BeSSY Aub - 2.500 kW
+SEE949851466187,Aufseß,91347,Aufseß,Bayreuth,1403,4500.000,,31,,524,Aufseß Neuhaus Speicher
+SEE971993225407,Aufseß,91347,Aufseß,Bayreuth,1403,3000.000,,31,,524,Aufseß Hochstahl Speicher
+SEE959638838588,Augsburg,86153,Augsburg,Augsburg,1403,5800.000,,35,2021-02-24,524,Batteriespeicher
+SEE903493941488,Auwald,89257,Illertissen,Neu-Ulm,1403,10080.000,,31,,524,Großbatteriespeicher Illertissen
+SEE929971866050,Auwald,89257,Illertissen,Neu-Ulm,1403,10080.000,,31,,524,Großbatteriespeicher Illertissen
+SEE985069798368,Baar-Ebenhausen,85107,Baar-Ebenhausen,Pfaffenhofen a.d. Ilm,1403,2425.000,,31,,524,Speicher Baar-Ebenhausen V - P25-029
+SEE936100873810,Bad Grönenbach,87730,Bad Grönenbach,Unterallgäu,1403,4500.000,,31,,524,Batteriespeicher Koppenlohe
+SEE980841939885,Bad Grönenbach,87730,Bad Grönenbach,Unterallgäu,1403,1000.000,,35,2026-03-20,524,Speicher Waldegg
+SEE963007921467,Bad Hindelang,87541,Bad Hindelang,Oberallgäu,1403,1500.000,,35,2017-12-21,524,AllgäuSpeicher Bruck
+SEE936223827486,Bad Kissingen,97688,Bad Kissingen,Bad Kissingen,1403,1090.000,,31,,524,Kläranlage Bad Kissingen - Batteriespeicher
+SEE961712143617,Bad Wörishofen,86825,Bad Wörishofen,Unterallgäu,1403,1472.000,,35,2025-11-20,524,Solar Carport
+SEE969862853097,Bad Wörishofen,86825,Bad Wörishofen,Unterallgäu,1403,4500.000,,31,,524,SpeicherA96
+SEE921539890828,Baiern,85625,Baiern,Ebersberg,1403,1500.000,,35,2026-08-01,524,Batteriespeicher
+SEE931704712701,Balzhausen,86483,Balzhausen,Günzburg,1403,38300.000,,35,2026-04-27,524,BESS Balzhausen 2 green flexibility
+SEE979483185057,Balzhausen,86483,Balzhausen,Günzburg,1403,17250.000,,35,2026-11-23,524,trlyr18
+SEE900392059269,Bamberg,96050,Bamberg,Bamberg,1403,4000.000,,35,2025-07-01,524,PASM Großspeicher Bamberg II (Pixii)
+SEE921509939243,Bamberg,96050,Bamberg,Bamberg,1403,5400.000,,35,2024-11-05,524,PASM Großspeicher Bamberg I (Intillion)
+SEE948083094380,Bayreuth,95447,Bayreuth,Bayreuth,1403,3000.000,,31,,524,BESS Bayreuth
+SEE928823491136,Beilngries,92339,Beilngries,Eichstätt,1403,3120.000,,31,,524,P22-504 Solarpark Beilngries-Kirchbuch - Speicher
+SEE986273261426,Beilngries,92339,Beilngries,Eichstätt,1403,2236.000,,31,,524,Speicher Beilngries-Arnbuch - P22-218
+SEE933372231157,Beratzhausen,93176,Beratzhausen,Regensburg,1403,4000.000,,35,2026-03-30,524,"Speicher Beratzhausen III - P23-025 - 4.000,00 kW Inn23-2/039"
+SEE944822244566,Beratzhausen,93176,Beratzhausen,Regensburg,1403,5300.000,,35,2023-10-30,524,Batteriespeicher
+SEE962493783009,Beratzhausen,93176,Beratzhausen,Regensburg,1403,2350.000,,31,,524,Speicher Beratzhausen IV - P23-167
+SEE983742141098,Beratzhausen,93176,Beratzhausen,Regensburg,1403,1000.000,,31,,524,Speicher Beratzhausen VI - P24-216 - Teil 1
+SEE985411150332,Berg b. Neumarkt i.d. OPf.,92348,Berg,Neumarkt i.d. OPf.,1403,3275.000,,31,,524,Speicher Berg b. Neumarkt i.d.Opf. PR - P25-203
+SEE916187786777,Bergtheim,97241,Bergtheim,Würzburg,1403,15000.000,,31,,524,BESS Bergtheim
+SEE958484770691,Bernbeuren,86975,Bernbeuren,Weilheim-Schongau,1403,3200.000,,35,2024-11-15,524,Speicher Osterberg
+SEE998788206953,Berngau,92361,Berngau,Neumarkt i.d. OPf.,1403,3800.000,,31,,524,SP Berngau Speicher
+SEE923635756794,Bernhardswald,93170,Bernhardswald,Regensburg,1403,2890.000,,31,,524,Speicher Inno22-1
+SEE944672731872,Bernhardswald,93170,Bernhardswald,Regensburg,1403,4472.000,,35,2026-03-20,524,Seibersdorf - BESS
+SEE981846556862,Bindlach,95463,Bindlach,Bayreuth,1403,2667.000,,31,,524,Bindlach-Eckershof Speicher
+SEE970640560113,Bischofsmais,94253,Bischofsmais,Regen,1403,1500.000,,35,2026-11-24,524,Dietrichsmais B
+SEE988885211349,Bobingen,86399,Bobingen,Augsburg,1403,1000.000,,31,,524,Grünstromspeicher Bobingen
+SEE907908791590,Bodenkirchen,84155,Bodenkirchen,Landshut,1403,5000.000,,31,,524,BESS Einsiedelhof
+SEE958152625766,Bodenwöhr,92439,Bodenwöhr,Schwandorf,1403,8944.000,,35,2026-12-10,524,Altenschwand - BESS
+SEE965617763024,Bogen,94327,Bogen,Straubing-Bogen,1403,1200.000,,35,2024-01-29,524,23117 SP Bogen Speicher
+SEE908287199441,Bruck i.d. OPf.,92436,Bruck,Schwandorf,1403,14000.000,,31,,524,Speicher Vorderthürn
+SEE928917927275,Brunnthal,85649,Brunnthal,München,1403,3000.000,,35,2026-10-19,524,Trading-BESS JSS2
+SEE931990988538,Brunnthal,85649,Brunnthal,München,1403,2400.000,,35,2025-12-29,524,Inno BESS Brunnthal
+SEE962672626011,Bubesheim,89340,Leipheim,Günzburg,1403,1150.000,,35,2025-02-28,524,Leipheim_BESS_1150kW
+SEE964433486438,Bubesheim,89347,Bubesheim,Günzburg,1403,10080.000,,31,,524,Großbatteriespeicher Bubesheim
+SEE920698449090,Buchloe,86807,Buchloe,Ostallgäu,1403,2500.000,,31,,524,Speicher Buchloe
+SEE971815140352,Buchloe,86807,Buchloe,Ostallgäu,1403,3048.000,,31,,524,hep solar Buchloe GmbH ＆ Co. KG Speicher
+SEE920822203574,Burgau,89331,Burgau,Günzburg,1403,10080.000,,31,,524,Großbatteriespeicher Burgau
+SEE906006487756,Dasing,86453,Dasing,Aichach-Friedberg,1403,5000.000,,31,,524,Speicher Dasing II + IV - P24-137/P24-147
+SEE915943244858,Dasing,86453,Dasing,Aichach-Friedberg,1403,3400.000,,35,2023-04-06,524,Speicher Taiting BA 1
+SEE960456931061,Dasing,86453,Dasing,Aichach-Friedberg,1403,2400.000,,31,,524,Graustromspeicher Taiting II
+SEE994897433815,Dasing,86453,Dasing,Aichach-Friedberg,1403,2210.000,,31,,524,Speicher Taiting II
+SEE930853098728,Deggendorf,94469,Deggendorf,Deggendorf,1403,1200.000,,35,1960-01-01,1537,Oberberg1 PSW Pe1
+SEE937801091558,Deggendorf,94469,Deggendorf,Deggendorf,1403,4400.000,,35,2007-01-01,1537,Oberberg2a PSW F1
+SEE970730890311,Deggendorf,94469,Deggendorf,Deggendorf,1403,1200.000,,35,2007-01-01,1537,Oberberg1 PSW Pe2
+SEE988566028860,Deggendorf,94469,Deggendorf,Deggendorf,1403,1634.000,,31,,524,Batteriespeicher - Marienthal
+SEE958414316241,Deisenhausen,86489,Deisenhausen,Günzburg,1403,6200.000,,35,2024-02-26,524,Batteriespeicher
+SEE916398160267,Denkendorf,85095,Denkendorf,Eichstätt,1403,2000.000,,35,2026-02-02,524,"Solarpark Denkendorf V - P23-354 - BESS 2.000,00 kW Inn23-2/036"
+SEE965965496773,Dettelbach,97337,Dettelbach,Kitzingen,1403,5400.000,,31,,524,Speicher Dettelbach - P23-392
+SEE995000682977,Diespeck,91456,Diespeck,Neustadt a.d. Aisch-Bad Windsheim,1403,20700.000,,35,2022-09-08,524,Batterie Diespeck
+SEE934671907118,Dietfurt a.d. Altmühl,92345,Dietfurt,Neumarkt i.d. OPf.,1403,4064.000,,35,2026-03-30,524,Arnsdorf - BESS
+SEE977219681118,Dietfurt a.d. Altmühl,92345,Dietfurt,Neumarkt i.d. OPf.,1403,3200.000,,35,2024-11-15,524,Speicher Hallenhausen
+SEE938962941201,Dietmannsried,87463,Dietmannsried,Oberallgäu,1403,10320.000,,31,,524,Batteriepark Langenzeil
+SEE924359414137,Dießen am Ammersee,86911,Dießen,Landsberg am Lech,1403,15000.000,,35,2026-08-19,524,Batteriespeicher Dießen
+SEE935177558965,Dießen am Ammersee,86911,Dießen,Landsberg am Lech,1403,2380.000,,31,,524,Speicher Dettenschwang
+SEE952753897867,Dingolfing,84130,Dingolfing,Dingolfing-Landau,1403,1288.000,,35,2025-06-30,524,DGF Speicher 2
+SEE988897398533,Dingolfing,84130,Dingolfing,Dingolfing-Landau,1403,1656.000,,35,2025-12-11,524,Batterie DGF
+SEE912650687299,Dinkelsbühl,91550,Dinkelsbühl,Ansbach,1403,1600.000,,35,2024-11-15,524,Speicher Mühlbuck
+SEE954986580356,Dinkelsbühl,91550,Dinkelsbühl,Ansbach,1403,7740.000,,31,,524,Batteriespeicher TEAtherm
+SEE956030501591,Dinkelsbühl,91550,Dinkelsbühl,Ansbach,1403,2108.000,,35,2024-11-14,524,Speicher Veitswend
+SEE984534310180,Dinkelscherben,86424,Dinkelscherben,Augsburg,1403,3000.000,,35,2025-04-29,524,Speicher Dinkelscherben - P22-217
+SEE968176237470,Dollnstein,91795,Dollnstein,Eichstätt,1403,1120.000,,35,2023-12-05,524,Actrada
+SEE999463696526,Donauwörth,86609,Donauwörth,Donau-Ries,1403,2000.000,,35,2025-09-01,524,Batteriespeicher Teil 1 Airbus Helicopters Deutschland
+SEE989204666888,Dorfen,84405,Dorfen,Erding,1403,1472.000,,35,2025-07-15,524,Solarpark Dorfen - Speicher
+SEE944148277316,Durach,87471,Durach,Oberallgäu,1403,5016.000,,31,,524,SMP 28 BESS Durach
+SEE946053213687,Dürrlauingen,89350,Dürrlauingen,Günzburg,1403,5112.000,,31,,524,VenSol Solarpark Dürrlauingen GmbH ＆ Co. KG - Batteriespeicher
+SEE949911940770,Ebersdorf b. Coburg,96237,Ebersdorf,Coburg,1403,5000.000,,31,,524,Ebersdorf b. Coburg-Kleingarnstadt BESS
+SEE956206252173,Ebersdorf b. Coburg,96237,Ebersdorf,Coburg,1403,1000.000,,31,,524,Ebersdorf-Oberfüllbach 1.3 BESS
+SEE961918480028,Ebersdorf b. Coburg,96237,Ebersdorf,Coburg,1403,4000.000,,31,,524,Ebersdorf b. Coburg-Kleingarnstadt 2.3 BESS
+SEE968302515069,Ebersdorf b. Coburg,96237,Ebersdorf,Coburg,1403,1667.000,,31,,524,Ebersdorf-Oberfüllbach 1.2 BESS
+SEE994753661567,Ebersdorf b. Coburg,96237,Ebersdorf,Coburg,1403,2667.000,,31,,524,Ebersdorf b. Coburg-Kleingarnstadt 2.2 BESS
+SEE922829465337,Eching,85386,Eching,Freising,1403,1000.000,,31,,524,Speicher Eching - P23-052
+SEE923701252946,Ederheim,86739,Ederheim,Donau-Ries,1403,2500.000,,31,,524,BESS Co-Location Ederheim
+SEE993641277965,Egling,82544,Egling,Bad Tölz-Wolfratshausen,1403,1600.000,,35,2024-04-10,524,BESS Egling - InnoAus
+SEE997256744171,Egling,82544,Egling,Bad Tölz-Wolfratshausen,1403,3000.000,,35,2024-04-10,524,ECO Battery 3 - Trading Egling
+SEE924290691406,Eichendorf,94428,Eichendorf,Dingolfing-Landau,1403,1500.000,,31,,524,Petzenbach Speicher 1
+SEE934784663215,Elfershausen,97725,Elfershausen,Bad Kissingen,1403,3200.000,,31,,524,Speicher Langendorf
+SEE929961557869,Ellzee,89352,Ellzee,Günzburg,1403,3700.000,,31,,524,PV-Park Fuchsgrube Speicher
+SEE931696603735,Eppishausen,87745,Eppishausen,Unterallgäu,1403,2500.000,,31,,524,Speicher PV Haselbach Nord
+SEE953871207675,Eppishausen,87745,Eppishausen,Unterallgäu,1403,5100.000,,31,,524,Höllfeld Solarpark Eppishausen Speicher
+SEE912883199804,Erbendorf,92681,Erbendorf,Tirschenreuth,1403,2836.800,,31,,524,"Solar- und Speicherpark Erbendorf-Wildenreuth Anlagenteil 3 (2.836,8 kWp)"
+SEE982744743101,Ering,94140,Ering,Rottal-Inn,1403,6200.000,,35,2026-08-04,524,Solarpark Münchham 51 GmbH Speicher
+SEE971484656130,Erkheim,87746,Erkheim,Unterallgäu,1403,1000.000,,31,,524,Solarpark Erkheim Auenweg - BESS
+SEE932055327439,Essenbach,84051,Essenbach,Landshut,1403,4000.000,,35,2025-12-09,524,Batteriespeicher Altheim
+SEE944089463014,Essenbach,84051,Essenbach,Landshut,1403,4000.000,,35,2025-12-10,524,Batteriespeicher Unsbach
+SEE950386625222,Essenbach,84051,Essenbach,Landshut,1403,10000.000,,35,2026-11-16,524,Batteriespeicher Gaden
+SEE982249837893,Essenbach,84051,Essenbach,Landshut,1403,4472.000,,35,2026-07-15,524,Am Bahnweg 3 Speicher
+SEE920612166553,Essing,93343,Essing,Kelheim,1403,3459.600,,35,2023-04-06,524,Speicher Hiersdorf BA 1
+SEE959904987606,Ettringen,86833,Ettringen,Unterallgäu,1403,9990.000,,31,,524,green flexibility BESS Ettringen gmbh
+SEE932484697615,Feldkirchen-Westerham,83620,Feldkirchen-Westerham,Rosenheim,1403,22000.000,,35,1960-12-01,1537,SWM Leitzach 2 M22
+SEE953508633730,Feldkirchen-Westerham,83620,Feldkirchen-Westerham,Rosenheim,1403,22000.000,,35,1984-01-16,1537,SWM Leitzach 2 M21
+SEE967069763799,Feldkirchen-Westerham,83620,Feldkirchen-Westerham,Rosenheim,1403,48000.000,,35,1984-01-16,1537,SWM Leitzach 1 M11
+SEE945580911486,Feuchtwangen,91555,Feuchtwangen,Ansbach,1403,5000.000,,31,,524,Speicher Feuchtwangen I + II - P24-164
+SEE959090349080,Feuchtwangen,91555,Feuchtwangen,Ansbach,1403,8575.000,,35,2025-06-16,524,Speicher Umspannwerk
+SEE982694811646,Feuchtwangen,91555,Feuchtwangen,Ansbach,1403,2032.000,,35,2025-03-26,524,Speicher Mosbach - P18-016
+SEE946989529197,Freising,85356,München-Flughafen,Freising,1403,3150.000,,35,2026-10-21,524,Batteriespeicher südlich P51
+SEE944667645443,Freystadt,92342,Freystadt,Neumarkt i.d. OPf.,1403,2550.000,,31,,524,Speicher Freystadt - P23-131 - Teil 1
+SEE995961117358,Friedberg,86316,Friedberg,Aichach-Friedberg,1403,20124.000,,35,2026-12-14,524,Stätzling BESS
+SEE917866197495,Fuchsstadt,97727,Fuchsstadt,Bad Kissingen,1403,20000.000,,31,,524,Qair ES Fuchsstadt
+SEE949344113291,Fuchstal,86925,Fuchstal,Landsberg am Lech,1403,5800.000,,35,2022-05-02,524,Batteriespeicher Energiezukunft Fuchstal
+SEE928023239590,Fürstenfeldbruck,82256,Fürstenfeldbruck,Fürstenfeldbruck,1403,8000.000,,31,,524,BAT Fürstenfeldbruck
+SEE964382123767,Fürth,90766,Fürth,Fürth,1403,3000.000,,35,2026-12-03,524,BESS_Fuerth_Hardpark
+SEE909655122832,Gachenbach,86565,Gachenbach,Neuburg-Schrobenhausen,1403,3761.000,,31,,524,P23-018 Solarpark Gachenbach - Speicher
+SEE983075526197,Gachenbach,86565,Gachenbach,Neuburg-Schrobenhausen,1403,6250.000,,31,,524,Speicher Gachenbach PR II - P26-076
+SEE905242636829,Garching b. München,85748,Garching,München,1403,1442.000,,35,2017-05-17,524,Batteriespeicher Garching Römerhofweg
+SEE938734688372,Gars a. Inn,83559,Mittergars,Mühldorf a. Inn,1403,2000.000,,31,,524,Speicher Krücklham
+SEE937878572653,Gemünden a. Main,97737,Gemünden,Main-Spessart,1403,84200.000,,35,1976-01-01,1537,Langenprozelten E F2
+SEE991939746742,Gemünden a. Main,97737,Gemünden,Main-Spessart,1403,84200.000,,35,1976-01-01,1537,Langenprozelten E F1
+SEE902743582273,Gersthofen,86368,Gersthofen,Augsburg,1403,7500.000,,35,2026-07-02,524,Batteriespeicher Gersthofen 2
+SEE991039363757,Gersthofen,86368,Gersthofen,Augsburg,1403,12520.000,,35,2025-06-02,524,Gersthofen BS1
+SEE995288152438,Gersthofen,86368,Gersthofen,Augsburg,1403,7500.000,,35,2026-07-02,524,Batteriespeicher Gersthofen 2
+SEE970241367166,Gestratz,88167,Gestratz,Lindau (Bodensee),1403,4500.000,,31,,524,MS_01_4500_Brugg
+SEE973640560015,Gochsheim,97469,Gochsheim,Schweinfurt,1403,6350.000,,35,2026-05-13,524,Speicher GRAU Gochsheim 2026
+SEE987991614587,Goldbach,63773,Goldbach,Aschaffenburg,1403,2507.500,,35,2026-12-04,524,Solarpark Goldbach - Stumpertsacker
+SEE977476698126,Grainet,94143,Grainet,Freyung-Grafenau,1403,1600.000,,31,,524,Batteriespeicher-Am-Skilift
+SEE903899709163,Greding,91171,Greding,Roth,1403,5650.000,,31,,524,Speicher Greding VIII - P24-320
+SEE910627405969,Großhabersdorf,90613,Großhabersdorf,Fürth,1403,7668.000,,35,2026-07-24,524,Solarpark Vincenzenbronn Speicher
+SEE989632861367,Großhabersdorf,90613,Großhabersdorf,Fürth,1403,4000.000,,31,,524,Photovoltaik-Speicher-Kraftwerk Vincenzenbronn
+SEE978358192312,Großmehring,85098,Großmehring,Eichstätt,1403,4750.000,,31,,524,Speicher Großmehring II - P22-071
+SEE991571867089,Grub a. Forst,96271,Grub a. Forst,Coburg,1403,3000.000,,35,2026-07-08,524,BESS Zeickhorn
+SEE973775651954,Gundremmingen,89355,Gundremmingen,Günzburg,1403,391000.000,,31,,524,Batteriespeicher Gundremmingen 1
+SEE909212211870,Gunzenhausen,91710,Gunzenhausen,Weißenburg-Gunzenhausen,1403,24000.000,,35,2024-01-30,524,SMAREG6 Gunzenhausen
+SEE912896986712,Hallbergmoos,85399,Hallbergmoos,Freising,1403,4000.000,,35,2025-07-17,524,Inno BESS Hallbergmoos
+SEE997196953947,Hallbergmoos,85399,Hallbergmoos,Freising,1403,3000.000,,35,2025-10-29,524,BESS Trading Hallbergmoos
+SEE900718702633,Halsbach,84553,Halsbach,Altötting,1403,1656.000,,35,2026-07-25,524,Fenecon Industrial Speicher
+SEE918067363207,Happurg,91230,Happurg,Nürnberger Land,1403,40000.000,,35,1958-01-01,1537,Happurg F4
+SEE919076066929,Happurg,91230,Happurg,Nürnberger Land,1403,40000.000,,35,1958-01-01,1537,Happurg F1
+SEE976266175403,Happurg,91230,Happurg,Nürnberger Land,1403,40000.000,,35,1958-01-01,1537,Happurg F3
+SEE987452387340,Happurg,91230,Happurg,Nürnberger Land,1403,40000.000,,35,1958-01-01,1537,Happurg F2
+SEE908011590407,Harburg (Schwaben),86655,Harburg,Donau-Ries,1403,6800.000,,31,,524,Harburg Speicher
+SEE983660186119,Hausham,83734,Hausham,Miesbach,1403,45360.000,,31,,524,Batteriespeicher Hausham
+SEE911980230632,Hauzenberg,94051,Hauzenberg,Passau,1403,1000.000,,35,2026-03-10,524,Jelba Speicher
+SEE914938130367,Hauzenberg,94051,Hauzenberg,Passau,1403,3100.000,,31,,524,Energiepark Petzenberg Batteriespeicher
+SEE939563445327,Hauzenberg,94051,Hauzenberg,Passau,1403,4472.000,,31,,524,BESS Hauzenberg
+SEE985187149936,Hauzenberg,94051,Hauzenberg,Passau,1403,2600.000,,31,,524,SP Petzenberg Speicher
+SEE906665602583,Haßfurt,97437,Haßfurt,Haßberge,1403,9240.000,,35,2021-08-01,524,BESS Haßfurt
+SEE934692429200,Haßfurt,97437,Haßfurt,Haßberge,1403,1250.000,,35,2026-01-01,524,Batteriespeicher Wasserwerk Haßfurt
+SEE991010009728,Haßfurt,97437,Haßfurt,Haßberge,1403,2000.000,,35,2020-10-28,524,2MWh Speicher Gewerbegebiet Haßfurt
+SEE951470594486,Hebertsfelden,84332,Hebertsfelden,Rottal-Inn,1403,10080.000,,31,,524,BESS HEB I
+SEE983528455999,Heimertingen,87751,Heimertingen,Unterallgäu,1403,10080.000,,31,,524,Großbatteriespeicher Heimertingen
+SEE985940483451,Heimertingen,87751,Heimertingen,Unterallgäu,1403,1500.000,,31,,524,ABO Batterie Heimertingen
+SEE930716288624,Hemau,93155,Hemau,Regensburg,1403,3459.600,,35,2023-04-06,524,Speicher Aichkirchen BA 1
+SEE929898204188,Hemhofen,91334,Hemhofen,Erlangen-Höchstadt,1403,2000.000,,31,,524,Hemhofen Speicher
+SEE954347362607,Hengersberg,94491,Hengersberg,Deggendorf,1403,1600.000,,31,,524,BESS Hengersberg
+SEE977047245308,Hengersberg,94491,Hengersberg,Deggendorf,1403,2500.000,,35,2024-01-01,524,Stromspeicher 1
+SEE920353802208,Herbstadt,97633,Herbstadt,Rhön-Grabfeld,1403,6625.000,,31,,524,Herbstadt-Ottelmannshausen BESS
+SEE947245249934,Hettenshausen,85276,Hettenshausen,Pfaffenhofen a.d. Ilm,1403,15120.000,,35,2026-01-27,524,Batteriespeicher Reisgang
+SEE995648037771,Hilgertshausen-Tandern,86567,Hilgertshausen-Tandern,Dachau,1403,4150.000,,31,,524,Speicher Hilgertshausen-Tandern - P23-320
+SEE930406313285,Hirschbach,92275,Hirschbach,Amberg-Sulzbach,1403,1800.000,,35,2026-09-16,524,"Batteriespeicher Hirschbach 1,8 MW"
+SEE929106854143,Hofheim i. UFr.,97461,Hofheim,Haßberge,1403,1485.000,,35,2026-06-18,524,BESS - ESN DTT
+SEE950941730194,Hofheim i. UFr.,97461,Hofheim,Haßberge,1403,1450.000,,35,2022-01-31,524,Batteriespeicher PV - Anlage Reckertshausen Hassberge
+SEE954562561007,Hofheim i. UFr.,97461,Hofheim,Haßberge,1403,2256.000,,35,2022-01-31,524,Batteriespeicher PV - Anlage Reckertshausen Hühnerellern
+SEE913338589386,Hohenfels,92366,Hohenfels,Neumarkt i.d. OPf.,1403,2236.000,,35,2026-12-09,524,Batterie Gunzenhof
+SEE970162171323,Hohenroth,97618,Hohenroth,Rhön-Grabfeld,1403,2901.000,,35,2023-05-17,524,ABO Wind Batterie Leutershausen
+SEE954677148513,Hohenwart,86558,Hohenwart,Pfaffenhofen a.d. Ilm,1403,1928.000,,35,2023-12-13,524,ABO Wind Batterie Weichenried
+SEE958572585640,Hohenwart,86558,Hohenwart,Pfaffenhofen a.d. Ilm,1403,1900.000,,31,,524,Speicher Hohenwart VII - P26-166
+SEE998104599486,Holzkirchen,83607,Holzkirchen,Miesbach,1403,20000.000,,31,,524,Batteriespeicher Holzkirchen
+SEE941998832306,Horgau,86497,Horgau,Augsburg,1403,10080.000,,31,,524,Großbatteriespeicher Horgau
+SEE949756550103,Höchstädt a.d. Donau,89420,Höchstädt,Dillingen a.d. Donau,1403,10080.000,,31,,524,Großbatteriespeicher Höchstädt
+SEE931076843966,Höttingen,91798,Höttingen,Weißenburg-Gunzenhausen,1403,5600.000,,35,2023-11-01,524,Speicher Ottmarsfeld Nord
+SEE941919962679,Icking,82057,Icking,Bad Tölz-Wolfratshausen,1403,2000.000,,35,2021-12-16,524,BESS Icking 1 ＆ 2
+SEE958527512035,Igling,86859,Igling,Landsberg am Lech,1403,3450.000,,31,,524,Tradingspeicher Igling
+SEE997910012318,Illertissen,89257,Illertissen,Neu-Ulm,1403,4800.000,,31,,524,BESS - PFP
+SEE953815288937,Immenstadt i. Allgäu,87509,Immenstadt,Oberallgäu,1403,15800.000,,35,2025-06-05,524,BESS Immenstadt
+SEE905539686049,Inchenhofen,86570,Inchenhofen,Aichach-Friedberg,1403,6670.000,,31,,524,Speicher Inchenhofen III - P22-578
+SEE995106340924,Inchenhofen,86570,Inchenhofen,Aichach-Friedberg,1403,3750.000,,31,,524,Speicher Inchenhofen III - P22-578 - Teil 2
+SEE925987328520,Ingolstadt,85051,Ingolstadt,Ingolstadt,1403,1350.000,,31,,524,Speicher Ingolstadt VII - P24-309
+SEE950001809648,Ingolstadt,85055,Ingolstadt,Ingolstadt,1403,2000.000,,31,,524,Speicher Ingolstadt II - P22-622 - 2.000 kW Inn24-2/113 BESS
+SEE951788049258,Ingolstadt,85053,Ingolstadt,Ingolstadt,1403,1250.000,,31,,524,Solarpark Ingolstadt X - P25-208
+SEE953100441344,Ingolstadt,85051,Ingolstadt,Ingolstadt,1403,10030.000,,31,,524,Speicher Zuchering - P21-233 - EEG
+SEE960162127291,Ingolstadt,85051,Ingolstadt,Ingolstadt,1403,10030.000,,31,,524,Speicher Zuchering - P21-233 - PPA
+SEE909631699518,Innernzell,94548,Innernzell,Freyung-Grafenau,1403,1350.000,,31,,524,BESS Ohhof - InnoAuss
+SEE934353123843,Iphofen,97346,Iphofen,Kitzingen,1403,20700.000,,35,2022-10-18,524,Batterie Iphofen
+SEE959988726436,Issigau,95188,Issigau,Hof,1403,8000.000,,35,2024-12-10,524,BESS Issigau
+SEE921024726700,Jesenwang,82287,Jesenwang,Fürstenfeldbruck,1403,1800.000,,35,2026-10-01,524,BESS_Jes
+SEE989818794809,Jetzendorf,85305,Jetzendorf,Pfaffenhofen a.d. Ilm,1403,2500.000,,31,,524,Speicher Jetzendorf - P22-513
+SEE923303931591,Johanniskirchen,84381,Johanniskirchen,Rottal-Inn,1403,6000.000,,31,,524,Agri-PV Johanniskirchen Innovationsspeicher
+SEE905115289190,Kallmünz,93183,Kallmünz,Regensburg,1403,3400.000,,35,2023-04-06,524,Speicher Eichkreith BA 1
+SEE955103697742,Karlskron,85123,Karlskron,Neuburg-Schrobenhausen,1403,5015.000,,31,,524,P23-328 Solarpark Karlskron IV - Speicher
+SEE942155837196,Kirchenlamitz,95158,Kirchenlamitz,Wunsiedel i. Fichtelgebirge,1403,6670.000,,31,,524,Batterie Niederlamitz
+SEE998049946109,Kirchhaslach,87755,Kirchhaslach,Unterallgäu,1403,3000.000,,31,,524,Speicher Kirchhaslach - P24-123
+SEE949901499233,Kitzingen,97318,Kitzingen,Kitzingen,1403,1000.000,,31,,524,Testfeld KT
+SEE995456283742,Kleinwallstadt,63839,Kleinwallstadt,Miltenberg,1403,2250.000,,31,,524,Kleinwallstadt 1
+SEE974972238993,Knetzgau,97478,Knetzgau,Haßberge,1403,20000.000,,31,,524,Batteriespeicher Knetzgau
+SEE936927052337,Kolitzheim,97509,Kolitzheim,Schweinfurt,1403,3450.000,,35,2026-01-15,524,BESS Kolitzheim 1
+SEE961724289518,Kolitzheim,97509,Kolitzheim,Schweinfurt,1403,3200.000,,38,2016-12-01,524,Speicherkraftwerk Kolitzheim
+SEE903321442613,Konradsreuth,95176,Konradsreuth,Hof,1403,6580.000,,31,,524,BESS Konradsreuth
+SEE912014586152,Kottgeisering,82288,Kottgeisering,Fürstenfeldbruck,1403,1200.000,,35,2023-02-09,524,20363 SP Kreuzbergfeld Speicher
+SEE932817881759,Kottgeisering,82288,Kottgeisering,Fürstenfeldbruck,1403,10224.000,,31,,524,24249 SP Kottgeisering vier Jauchert Speicher
+SEE927468255394,Kronach,96317,Kronach,Kronach,1403,5500.000,,35,2025-07-18,524,BESS Fischbach
+SEE979248051948,Krumbach (Schwaben),86381,Krumbach,Günzburg,1403,9990.000,,31,,524,green flexibility BESS KRUMBACH
+SEE975263910024,Krummennaab,92703,Krummennaab,Tirschenreuth,1403,4800.000,,31,,524,"Grünstromspeicher Krummennaab 4,8 MW"
+SEE945798007834,Kulmbach,95326,Kulmbach,Kulmbach,1403,6670.000,,35,2026-04-30,524,Speicher Eggenreuth
+SEE932564230664,Kunreuth,91358,Kunreuth,Forchheim,1403,1200.000,,31,,524,Speicher Garage
+SEE937979068130,Königsmoos,86669,Königsmoos,Neuburg-Schrobenhausen,1403,4000.000,,31,,524,Speicher Königsmoos-Ludwigsmoos - P21-146
+SEE972805528464,Laaber,93164,Laaber,Regensburg,1403,2000.000,,35,2026-02-16,524,"Speicher Laaber - P23-003 - BESS 2.000,00 kW - Inn23-2/023"
+SEE917852667957,Landshut,84034,Landshut,Landshut,1403,1000.000,,31,,524,Speicher Töginger Str.
+SEE972325761129,Langerringen,86853,Langerringen,Augsburg,1403,10080.000,,31,,524,Großbatteriespeicher Langerringen
+SEE972436810921,Langerringen,86853,Langerringen,Augsburg,1403,3450.000,,35,2026-07-03,524,BESS SPAU
+SEE905120862159,Lauben,87761,Lauben,Unterallgäu,1403,10080.000,,31,,524,Großbatteriespeicher Lauben
+SEE997220372683,Lauben,87761,Lauben,Unterallgäu,1403,9900.000,,35,2026-09-07,524,green flexibility BESS Nr. 123 gmbh
+SEE995978876101,Lauterhofen,92283,Lauterhofen,Neumarkt i.d. OPf.,1403,9300.000,,31,,524,sEng1 - BESS Lauterhofen-Engelsberg 1
+SEE981161409263,Leinach,97274,Leinach,Würzburg,1403,1250.000,,31,,524,Speicher Leinach - P25-184
+SEE923479659596,Lenting,85101,Lenting,Eichstätt,1403,1125.000,,31,,524,Speicher Lenting X - P25-207
+SEE938982062214,Lindau (Bodensee),88131,Lindau,Lindau (Bodensee),1403,1320.000,,31,,524,Lindau Speicher
+SEE916332077347,Lisberg,96170,Lisberg,Bamberg,1403,6580.000,,35,2026-12-04,524,Batterie Lisberg II
+SEE988222104112,Luhe-Wildenau,92706,Luhe-Wildenau,Neustadt a.d. Waldnaab,1403,7000.000,,35,2023-11-01,524,Speicher Forsthof
+SEE995613098226,Luhe-Wildenau,92706,Luhe-Wildenau,Neustadt a.d. Waldnaab,1403,4000.000,,35,2026-02-02,524,Speicher Gelpertsricht
+SEE934064203216,Maisach,82216,Maisach,Fürstenfeldbruck,1403,1750.000,,31,,524,BESS Maisach Ost - InnoAus
+SEE969128758715,Maisach,82216,Maisach,Fürstenfeldbruck,1403,3000.000,,35,2023-10-26,524,BESS Maisach Trading
+SEE985685763719,Maisach,82216,Maisach,Fürstenfeldbruck,1403,1000.000,,35,2023-10-26,524,BESS Maisach InnAus
+SEE998912493204,Maisach,82216,Maisach,Fürstenfeldbruck,1403,3200.000,,31,,524,Inno BESS Maisach West
+SEE902703692783,Mallersdorf-Pfaffenberg,84066,Mallersdorf-Pfaffenberg,Straubing-Bogen,1403,1425.000,,31,,524,Speicher Mallersdorf-Pfaffenberg II - P23-120 - Teil 2
+SEE915795716527,Mallersdorf-Pfaffenberg,84066,Mallersdorf-Pfaffenberg,Straubing-Bogen,1403,2000.000,,31,,524,Speicher Mallersdorf-Pfaffenberg II - P23-120 - BESS 2.000 kW 4.064 kWh
+SEE939118109261,Mallersdorf-Pfaffenberg,84066,Mallersdorf-Pfaffenberg,Straubing-Bogen,1403,7200.000,,31,,524,BESS Mallersdorf-Pfaffenberg
+SEE917695993992,Mammendorf,82291,Mammendorf,Fürstenfeldbruck,1403,1500.000,,31,,524,Grünstromspeicher
+SEE941385597870,Mammendorf,82291,Mammendorf,Fürstenfeldbruck,1403,1500.000,,35,2026-06-01,524,Stromspeicher
+SEE958712241351,Marktleugast,95352,Marktleugast,Kulmbach,1403,15120.000,,35,2026-01-27,524,Batteriespeicher Marktleugast
+SEE972647392971,Marktoberdorf,87616,Marktoberdorf,Ostallgäu,1403,9900.000,,35,2026-07-06,524,Batteriespeicher Marktoberdorf
+SEE978289806845,Martinsheim,97340,Martinsheim,Kitzingen,1403,4000.000,,35,2026-03-30,524,"Speicher Martinsheim - P23-148 - 4.000,00 kW Inn23-2/034"
+SEE988521409697,Marzling,85417,Marzling,Freising,1403,2500.000,,35,2026-07-14,524,Bürger-Speicherkraftwerk Marzling
+SEE991797818315,Maxhütte-Haidhof,93142,Maxhütte-Haidhof,Schwandorf,1403,10000.000,,31,,524,Grünstromspeicher Maxhütte-Haidhof
+SEE906489859750,Maßbach,97711,Maßbach,Bad Kissingen,1403,4250.000,,35,2024-11-01,524,Speicher Volkershausen
+SEE935505546220,Maßbach,97711,Maßbach,Bad Kissingen,1403,4420.000,,31,,524,Speicher Gebot 3 - Inno22
+SEE961881700802,Meeder,96484,Meeder,Coburg,1403,3450.000,,31,,524,Solarpark Ottowind Speicher
+SEE999189233647,Meeder,96484,Meeder,Coburg,1403,3000.000,,31,,524,Speicher Meeder IV - P23-507
+SEE949834584921,Meitingen,86405,Meitingen,Augsburg,1403,7560.000,,35,2022-11-29,524,Batteriespeicher UW Meitingen
+SEE918053945950,Mitterteich,95666,Mitterteich,Tirschenreuth,1403,1000.000,,35,2025-12-31,524,PowerStationSME_Mitterteich
+SEE993058679123,Mitterteich,95666,Mitterteich,Tirschenreuth,1403,5300.000,,31,,524,Solarkraftwerk Mitterteich Speicher
+SEE931225490034,Monheim,86653,Monheim,Donau-Ries,1403,12000.000,,35,2024-09-01,524,SMAREG7 Monheim
+SEE956397716904,Moos,94554,Moos,Deggendorf,1403,4500.000,,35,2025-06-01,524,Burgstall 4 EEG
+SEE957605324850,Moos,94554,Moos,Deggendorf,1403,4500.000,,35,2025-06-01,524,Dürrer Weiher EEG
+SEE961121249313,Moos,94554,Moos,Deggendorf,1403,7750.000,,31,,524,MJ6. Untere Hub Speicher
+SEE963176274500,Moos,94554,Moos,Deggendorf,1403,4750.000,,35,2025-06-05,524,MJ 12. Speicher
+SEE994614006186,Moos,94554,Moos,Deggendorf,1403,7100.000,,35,2025-06-05,524,MJ 6. Speicher
+SEE923837465418,Munningen,86754,Munningen,Donau-Ries,1403,3150.000,,35,2026-09-22,524,BESS Munningen-Laub Co-Located
+SEE903095708120,München,80807,München,München,1403,2250.000,,35,2020-12-23,524,SWM HKW Freimann BSP3
+SEE919980523068,München,80999,München,München,1403,5015.000,,31,,524,BESS Langwieder Feld
+SEE924821338909,München,80807,München,München,1403,2250.000,,35,2020-12-23,524,SWM HKW Freimann BSP2
+SEE931531401762,München,80807,München,München,1403,1800.000,,35,2026-01-07,524,BMW Batteriespeicher München Knorrstrasse FIZ
+SEE935590017827,München,80335,München,München,1403,1640.000,,35,2025-09-02,524,"BESS Löwenbräu, München"
+SEE938972800130,München,81247,München,München,1403,103500.000,,31,,524,ECO POWER FIVE GmbH
+SEE961083745526,München,80807,München,München,1403,2250.000,,35,2020-12-23,524,SWM HKW Freimann BSP1
+SEE975296869184,München,80335,München,München,1403,1000.000,,35,2026-07-01,524,PASM Großspeicher München (Pixii)
+SEE981161419538,München,80807,München,München,1403,2250.000,,35,2020-12-23,524,SWM HKW Freimann BSP4
+SEE993129333831,München,81671,München,München,1403,2000.000,,35,2021-12-09,524,Werk 1 Clean Voltage Anlage
+SEE910428050481,Nersingen,89278,Nersingen,Neu-Ulm,1403,10000.000,,31,,524,Großbatteriespeicher Nersingen
+SEE988375252012,Nersingen,89278,Nersingen,Neu-Ulm,1403,10080.000,,31,,524,Großbatteriespeicher Nersingen
+SEE944624122932,Neuburg a. Inn,94127,Neuburg,Passau,1403,3200.000,,35,2025-09-05,524,Batteriespeicher
+SEE988617841011,Neuenmarkt,95339,Neuenmarkt,Kulmbach,1403,6670.000,,31,,524,Batterie Neuenmarkt
+SEE944304664899,Neureichenau,94089,Neureichenau,Freyung-Grafenau,1403,1016.100,,35,2026-12-03,524,Huawei Freiflächenspeicher 2032 kWh
+SEE923857160171,Neustadt a.d. Donau,93333,Neustadt,Kelheim,1403,3600.000,,31,,524,Speicher Neustadt a.d. Donau - P23-019
+SEE926242887332,Neustadt a.d. Donau,93333,Neustadt,Kelheim,1403,5000.000,,31,,524,ACDC ZW8
+SEE992998836405,Niederaichbach,84100,Niederaichbach,Landshut,1403,52920.000,,31,,524,Batteriespeicher FlexIsar
+SEE930732971197,Nürnberg,90429,Nürnberg,Nürnberg,1403,2500.000,,31,,524,Speicher Test
+SEE971447203739,Nürnberg,90411,Nürnberg,Nürnberg,1403,5160.000,,31,,524,Batteriespeicher Nord 1
+SEE924228596292,Oberdolling,85129,Oberdolling,Eichstätt,1403,6670.000,,31,,524,Speicher Vohburg-Oberdolling - P22-494
+SEE909980876691,Obergünzburg,87634,Obergünzburg,Ostallgäu,1403,39900.000,,35,2026-12-09,524,green flexibility BESS Obergünzburg gmbh
+SEE938806202598,Oberkotzau,95145,Oberkotzau,Hof,1403,5147.000,,31,,524,BESS Haideck
+SEE987601922651,Oberpöring,94562,Oberpöring,Deggendorf,1403,1200.000,,35,2025-04-09,524,Speicher Agri PV
+SEE907990762690,Oberschleißheim,85764,Oberschleißheim,München,1403,4150.000,,31,,524,Speicher Oberschleißheim - P24-056
+SEE915646612411,Oberschleißheim,85764,Oberschleißheim,München,1403,2507.900,,31,,524,Energiepark Hirschplanallee (S1)
+SEE941773957149,Obersöchering,82395,Obersöchering,Weilheim-Schongau,1403,3000.000,,35,2025-05-27,524,BESS Trading Obersöchering
+SEE980982093255,Obertaufkirchen,84419,Obertaufkirchen,Mühldorf a. Inn,1403,1000.000,,35,2026-04-17,524,Batteriespeicher Greilmeier
+SEE984225298759,Obertaufkirchen,84419,Obertaufkirchen,Mühldorf a. Inn,1403,1250.000,,35,2026-08-24,524,BESS Obertaufkirchen Ost
+SEE903057960733,Osterhofen,94486,Osterhofen,Deggendorf,1403,9864.000,,31,,524,BESS Langenamming
+SEE940735610658,Ottobeuren,87724,Ottobeuren,Unterallgäu,1403,6667.000,,31,,524,Solarpark Ottobeuren Oberhaslach - BESS
+SEE922465076393,Otzing,94563,Otzing,Deggendorf,1403,1375.000,,35,2026-12-07,524,Grünstromspeicher Otzing 1.375 kW/ 2.871 kWh Otzing
+SEE941446327163,Otzing,94563,Otzing,Deggendorf,1403,7500.000,,31,,524,Speicher Arndorf
+SEE991022436932,Otzing,94563,Otzing,Deggendorf,1403,5160.000,,31,,524,PV Speicher
+SEE934542973051,Pappenheim,91788,Pappenheim,Weißenburg-Gunzenhausen,1403,3400.000,,35,2023-11-01,524,Speicher Übermatzhofen II BA 1
+SEE936435018733,Parsberg,92331,Parsberg,Neumarkt i.d. OPf.,1403,3000.000,,35,2026-06-22,524,P23-408 Solarpark Parsberg V - 3.000 kW Inn24-1/036 BESS
+SEE950623083891,Parsberg,92331,Parsberg,Neumarkt i.d. OPf.,1403,1000.000,,31,,524,Speicher Parsberg VI - P24-146 - Teil 1
+SEE926695331482,Passau,94036,Passau,Passau,1403,1500.000,,35,2026-07-23,524,Fenecon Graustromspeicher
+SEE999125126538,Passau,94036,Passau,Passau,1403,2000.000,,35,2026-12-03,524,GENAH Batteriespeicher
+SEE990986332465,Peißenberg,82380,Peißenberg,Weilheim-Schongau,1403,1000.000,,35,2024-06-24,524,BESS Peißenberg
+SEE949148866799,Petersaurach,91580,Petersaurach,Ansbach,1403,1000.000,,35,2019-06-26,524,Batteriespeicher PET
+SEE939073368772,Pettendorf,93186,Pettendorf,Regensburg,1403,1472.000,,35,2024-04-02,524,SFK Speicher
+SEE956946074554,Pfaffenhofen a.d. Ilm,85276,Pfaffenhofen,Pfaffenhofen a.d. Ilm,1403,4730.000,,31,,524,BESS BEG Pfaffenhofen
+SEE957063025665,Pforzen,87666,Pforzen,Ostallgäu,1403,7300.000,,35,2021-02-09,524,Leinau Batteriespeicher
+SEE929318096188,Pilsach,92367,Pilsach,Neumarkt i.d. OPf.,1403,3600.000,,31,,524,Pilsach-Litzlohe 1 Batterie
+SEE966061111737,Pilsach,92367,Pilsach,Neumarkt i.d. OPf.,1403,7600.000,,31,,524,bLa41 - PV Laaber 4 BESS 1
+SEE969726544369,Pilsach,92367,Pilsach,Neumarkt i.d. OPf.,1403,2160.000,,31,,524,bLa42 - PV Laaber 4 BESS 2
+SEE998391664744,Pilsach,92367,Pilsach,Neumarkt i.d. OPf.,1403,2520.000,,31,,524,Pilsach Litzlohe 2 Batterie
+SEE922480517116,Poing,85586,Poing,Ebersberg,1403,7560.000,,35,2022-12-20,524,Batteriespeicheranlage Poing
+SEE928955121604,Polling,84570,Polling,Mühldorf a. Inn,1403,1350.000,,31,,524,Annabrunn - BESS
+SEE929732081821,Postau,84103,Postau,Landshut,1403,20000.000,,31,,524,Postau - Batteriespeicher
+SEE988737823843,Pottenstein,91278,Pottenstein,Bayreuth,1403,1278.000,,31,,524,Speicher Pottenstein
+SEE970949767220,Prichsenstadt,97357,Prichsenstadt,Kitzingen,1403,6000.000,,35,2026-06-01,524,Hallen 1-7
+SEE999898105495,Priesendorf,96170,Priesendorf,Bamberg,1403,4580.000,,31,,524,Batterie Priesendorf III
+SEE947446227045,Prittriching,86931,Prittriching,Landsberg am Lech,1403,13525.000,,31,,524,Loxxley Battery Solutions
+SEE917004389140,Prosselsheim,97279,Prosselsheim,Würzburg,1403,1425.000,,31,,524,Speicher Prosselsheim - P23-089 - Teil 2
+SEE971658562977,Prosselsheim,97279,Prosselsheim,Würzburg,1403,3000.000,,35,2026-03-26,524,Speicher Prosselsheim - P23-089 - 3.000 kW - Inn23-2/026
+SEE941637512859,Putzbrunn,85640,Putzbrunn,München,1403,1247.000,,31,,524,BESS Putzbrunn - InnoAus
+SEE983384565948,Pöcking,82343,Pöcking,Starnberg,1403,2320.000,,31,,524,Speicher PV POE-Maising
+SEE943208281096,Rain,86641,Rain,Donau-Ries,1403,1500.000,,35,2019-12-12,524,Rain BS1
+SEE943795051829,Rain,86641,Rain,Donau-Ries,1403,2000.000,,31,,524,Speicher Rain V - P24-227
+SEE933933692007,Rattenkirchen,84431,Rattenkirchen,Mühldorf a. Inn,1403,5000.000,,31,,524,BE Eitzing Speicher
+SEE917571750633,Regenstauf,93128,Regenstauf,Regensburg,1403,2160.000,,31,,524,Speichereinheit 1 Schönleiten
+SEE919180917858,Regenstauf,93128,Regenstauf,Regensburg,1403,3600.000,,31,,524,BESS Diesenbach BF 8
+SEE921951004230,Regenstauf,93128,Regenstauf,Regensburg,1403,3600.000,,31,,524,BESS Diesenbach BF 5
+SEE923639351650,Regenstauf,93128,Regenstauf,Regensburg,1403,3600.000,,31,,524,BESS Diesenbach BF 7
+SEE926694397113,Regenstauf,93128,Regenstauf,Regensburg,1403,10800.000,,31,,524,BESS Diesenbach BF 2
+SEE971310638231,Regenstauf,93128,Regenstauf,Regensburg,1403,7200.000,,31,,524,BESS Diesenbach BF 1
+SEE989525935199,Regenstauf,93128,Regenstauf,Regensburg,1403,10800.000,,31,,524,Regenstauf-Buchenlohe 1 Batterie
+SEE992078783438,Regenstauf,93128,Regenstauf,Regensburg,1403,7200.000,,31,,524,BESS Diesenbach BF 11
+SEE904344542915,Rehau,95111,Rehau,Hof,1403,1001.000,,35,2025-03-28,524,Batteriespeicher Böhme 2025
+SEE907841890718,Reichertshofen,85084,Reichertshofen,Pfaffenhofen a.d. Ilm,1403,1000.000,,35,2026-06-01,524,"Speicher Reichertshofen IV - P22-230 - 1.000,00 kW BESS Inn24-2/109"
+SEE923584556827,Reichertshofen,85084,Reichertshofen,Pfaffenhofen a.d. Ilm,1403,2500.000,,31,,524,Speicher Reichertshofen XXI - P26-016
+SEE927216421675,Reichertshofen,85084,Reichertshofen,Pfaffenhofen a.d. Ilm,1403,2000.000,,31,,524,Speicher Reichertshofen XIII - P23-524
+SEE949202795522,Reichertshofen,85084,Reichertshofen,Pfaffenhofen a.d. Ilm,1403,1789.000,,35,2026-12-02,524,BESS Reichertshofen
+SEE995362473800,Reimlingen,86756,Reimlingen,Donau-Ries,1403,2782.000,,35,2026-08-28,524,BESS Bachfeld
+SEE905777151866,Rennertshofen,86643,Rennertshofen,Neuburg-Schrobenhausen,1403,4000.000,,31,,524,Speicher Siglohe - P24-035
+SEE987543360665,Rennertshofen,86643,Rennertshofen,Neuburg-Schrobenhausen,1403,1900.000,,31,,524,Speicher Trugenhofen-Rohrbach-Rennertshofen - P24-036
+SEE931397216500,Reuth b. Erbendorf,92717,Reuth,Tirschenreuth,1403,5016.000,,31,,524,Reuth-Premenreuth Speicher
+SEE902707065057,Riedenburg,93339,Riedenburg,Kelheim,1403,1409.000,,31,,524,Speicher Kunzbauern-Feld
+SEE921411528078,Riedenburg,93339,Riedenburg,Kelheim,1403,2236.000,,35,2026-12-09,524,Batterie Otterzhofen NordOst
+SEE936573140181,Riedenburg,93339,Riedenburg,Kelheim,1403,1016.000,,35,2025-05-28,524,Solarpark Baiersdorf 3
+SEE962757479327,Riedenburg,93339,Riedenburg,Kelheim,1403,3060.000,,35,2024-11-14,524,Speicher Otterzhofen West - Teilanlage 1
+SEE989135536915,Riedenburg,93339,Riedenburg,Kelheim,1403,2800.000,,35,2024-11-15,524,Speicher Otterzhofen Süd
+SEE935015864234,Riedenheim,97283,Riedenheim,Würzburg,1403,103500.000,,31,,524,ECO POWER ELEVEN
+SEE906449612265,Rimbach,84326,Rimbach,Rottal-Inn,1403,1000.000,,35,2024-06-14,524,BESS Oberrohrbach
+SEE943014169779,Rimbach,84326,Rimbach,Rottal-Inn,1403,1080.000,,31,,524,Speicher 1
+SEE951604339228,Ringelai,94160,Ringelai,Freyung-Grafenau,1403,2500.000,,31,,524,BESS EBG Perlesreut eG Göschlmühle
+SEE927283631045,Rohrbach,85296,Rohrbach,Pfaffenhofen a.d. Ilm,1403,1150.000,,31,,524,Speicher Rohrbach XV - P25-096
+SEE953450151016,Rohrbach,85296,Rohrbach,Pfaffenhofen a.d. Ilm,1403,2975.000,,31,,524,Speicher Rohrbach XI - P24-207
+SEE983488937429,Rohrbach,85296,Rohrbach,Pfaffenhofen a.d. Ilm,1403,10000.000,,31,,524,BESS - Inno Energiepark Rohrbach
+SEE936826264305,Roth,91154,Roth,Roth,1403,3500.000,,31,,524,PV Speicher
+SEE909626118369,Rottendorf,97228,Rottendorf,Würzburg,1403,3750.000,,31,,524,Speicher Rottendorf III - P26-046
+SEE952992508883,Rottendorf,97228,Rottendorf,Würzburg,1403,1250.000,,31,,524,Speicher Rottendorf II - P25-185
+SEE986920461797,Rugendorf,95365,Rugendorf,Kulmbach,1403,6580.000,,31,,524,BESS Autengrün
+SEE944368932064,Sachsenkam,83679,Sachsenkam,Bad Tölz-Wolfratshausen,1403,1400.000,,35,2026-11-30,524,BESS Sachsenkam
+SEE933008520112,Sailauf,63877,Sailauf,Aschaffenburg,1403,3000.000,,31,,524,FF ESS WH Sailauf
+SEE944360041801,Salz,97616,Salz,Rhön-Grabfeld,1403,1500.000,,31,,524,Salz Schondra Kebigsgraben 9 BESS
+SEE931269878324,Schernfeld,85132,Schernfeld,Eichstätt,1403,6800.000,,31,,524,Speicher Lohrmannshof Inn24-1-045
+SEE933340825944,Schernfeld,85132,Schernfeld,Eichstätt,1403,1667.000,,31,,524,Schernfeld-Schönfeld 1.3 BESS
+SEE960710082959,Schernfeld,85132,Schernfeld,Eichstätt,1403,3060.000,,31,,524,Speicher Lohrmannshof Inn24-2-152
+SEE992016833690,Schernfeld,85132,Schernfeld,Eichstätt,1403,2000.000,,35,2026-03-30,524,Speicher Sappenfeld - P22-271 - 2.000 kW Inn23-2/035
+SEE992317777532,Schernfeld,85132,Schernfeld,Eichstätt,1403,5000.000,,31,,524,Schernfeld-Schönfeld 1.2 BESS
+SEE948786499895,Schnaittenbach,92253,Schnaittenbach,Amberg-Sulzbach,1403,2400.000,,35,2023-01-17,524,Speicher Schnaittenbach II
+SEE900859161429,Schnelldorf,91625,Schnelldorf,Ansbach,1403,2625.000,,31,,524,Speicher Schnelldorf V - P25-001
+SEE917106449803,Schnelldorf,91625,Schnelldorf,Ansbach,1403,1750.000,,31,,524,Speicher Schnelldorf - P24-198
+SEE912471870009,Schrobenhausen,86529,Schrobenhausen,Neuburg-Schrobenhausen,1403,5236.000,,31,,524,Speicher Schrobenhausen IX - P22-591 - Teil 1
+SEE912543602071,Schrobenhausen,86529,Schrobenhausen,Neuburg-Schrobenhausen,1403,2236.000,,31,,524,Speicher Schrobenhausen IX - P22-591 - Teil 2
+SEE971321520662,Schrobenhausen,86529,Schrobenhausen,Neuburg-Schrobenhausen,1403,2000.000,,35,2026-06-08,524,Speicher Schrobenhausen-Sandizell I - P20-105 - Teil 2.000 kW BESS Inn25-2/031
+SEE981037701552,Schrobenhausen,86529,Schrobenhausen,Neuburg-Schrobenhausen,1403,5000.000,,35,2026-06-08,524,Speicher Schrobenhausen-Sandizell I - P20-105 - Teil 5.000 kW BESS Inn24-2/119
+SEE923801709234,Schwabmünchen,86830,Schwabmünchen,Augsburg,1403,16000.000,,35,2022-12-22,524,Batterie Schwabmünchen
+SEE929268767145,Schwarzenfeld,92521,Schwarzenfeld,Schwandorf,1403,3126.000,,35,2025-12-05,524,Batteriespeicher 1 Frotzersricht
+SEE922419700923,Schweitenkirchen,85301,Schweitenkirchen,Pfaffenhofen a.d. Ilm,1403,4000.000,,35,2026-02-02,524,"Speicher Schweitenkirchen - P22-472 - 4.000,00 kW BESS Inn23-2/024"
+SEE966646410965,Schweitenkirchen,85301,Schweitenkirchen,Pfaffenhofen a.d. Ilm,1403,1000.000,,35,2026-06-22,524,Speicher Schweitenkirchen II - P23-538 - 1.000 kW 2.032 kWh BESS Inn24-2/115
+SEE962311804787,Schwenningen,89443,Schwenningen,Dillingen a.d. Donau,1403,20160.000,,31,,524,Großbatteriespeicher Schwenningen
+SEE952700506446,Schäftlarn,82069,Hohenschäftlarn,München,1403,2236.000,,31,,524,ChargeFarm Speicher - Energiepark Schäftlarn
+SEE961802546885,Schöllnach,94508,Schöllnach,Deggendorf,1403,1500.000,,31,,524,Speicher Oblfing
+SEE960613872053,Seefeld,82229,Seefeld,Starnberg,1403,1000.000,,35,2026-11-26,524,Delling Mühlstr. 2 PV Carport Speicher
+SEE909834221929,Seeon-Seebruck,83376,Truchtlaching,Traunstein,1403,1490.000,,35,2026-12-17,524,"PV-Speicher, Truchtlaching"
+SEE934638364947,Sengenthal,92369,Sengenthal,Neumarkt i.d. OPf.,1403,2520.000,,35,2021-01-18,524,Batteriespeicher Sengenthal
+SEE995000951387,Sengenthal,92369,Sengenthal,Neumarkt i.d. OPf.,1403,2800.000,,31,,524,Speicher Sengenthal 2800 kW
+SEE986546975494,Seubersdorf i.d. OPf.,92358,Seubersdorf,Neumarkt i.d. OPf.,1403,1000.000,,31,,524,Speicher Seubersdorf PR - P25-018
+SEE944326192066,Seukendorf,90556,Seukendorf,Fürth,1403,1200.000,,31,,524,EcoFlow Stream
+SEE968015743841,Siegsdorf,83313,Siegsdorf,Traunstein,1403,1472.000,,35,2026-09-17,524,Batteriespeicher 1 - HRL
+SEE952317222654,Sielenbach,86577,Sielenbach,Aichach-Friedberg,1403,3444.000,,35,2022-04-14,524,Speicher Raderstetten
+SEE993343765999,Sielenbach,86577,Sielenbach,Aichach-Friedberg,1403,8944.000,,35,2026-03-01,524,Köpfelholz - BESS
+SEE921014163461,Sinzing,93161,Sinzing,Regensburg,1403,3400.000,,35,2026-01-27,524,BESS Sinzing
+SEE936362340648,Sparneck,95234,Sparneck,Hof,1403,5015.000,,31,,524,Speicher Sparneck - P23-567
+SEE913755727583,Stammbach,95236,Stammbach,Hof,1403,10030.000,,31,,524,BESS Kriegswiese
+SEE966587082344,Stammbach,95236,Stammbach,Hof,1403,6580.000,,31,,524,Speicher Querenbach
+SEE970361842536,Stamsried,93491,Stamsried,Cham,1403,2000.000,,35,2025-05-05,524,Speicher Stamsried - P22-221
+SEE992161148052,Steindorf,82297,Steindorf,Aichach-Friedberg,1403,1500.000,,31,,524,Benedikt Wecker Stromspeicher
+SEE982841894621,Steingaden,86989,Steingaden,Weilheim-Schongau,1403,6000.000,,35,2026-05-21,524,Trading-BESS Steingaden
+SEE980989554322,Stiefenhofen,88167,Stiefenhofen,Lindau (Bodensee),1403,2000.000,,35,2026-04-21,524,Graustromspeicher Jungensberg
+SEE901482444699,Stockstadt a. Main,63811,Stockstadt,Aschaffenburg,1403,3000.000,,31,,524,Stockstadt 2 Speicher
+SEE900291433160,Sulzberg,87477,Sulzberg,Oberallgäu,1403,16000.000,,35,2018-07-31,524,Hybridspeicher AU
+SEE905808012746,Sulzberg,87477,Sulzberg,Oberallgäu,1403,6900.000,,35,2026-07-10,524,Batteriepark Nägeleried
+SEE906917494423,Sulzberg,87477,Sulzberg,Oberallgäu,1403,6900.000,,35,2022-12-13,524,ECOspeicher Au
+SEE975693126231,Sünching,93104,Sünching,Regensburg,1403,1278.000,,35,2026-12-17,524,Grünstromspeicher Sünching 2208
+SEE935780233716,Tann,84367,Tann,Rottal-Inn,1403,10000.000,,31,,524,PV-Park 2
+SEE948200596537,Tann,84367,Tann,Rottal-Inn,1403,6624.000,,35,2026-04-27,524,Batteriespeicher Tann
+SEE929646974516,Theilheim,97288,Theilheim,Würzburg,1403,1475.000,,35,2023-09-20,524,"Theilheim, Speicher 1"
+SEE950334441102,Theilheim,97288,Theilheim,Würzburg,1403,3120.000,,35,2026-10-20,524,Theilheim Speicher BA III Ino
+SEE969475020978,Thurmansbang,94169,Thurmansbang,Freyung-Grafenau,1403,1500.000,,35,2026-11-17,524,Speicher Traxenberg
+SEE977011446397,Thyrnau,94136,Thyrnau,Passau,1403,2500.000,,35,2025-01-07,524,BESS Kelchham 1
+SEE917146636904,Tiefenbach,94113,Tiefenbach,Passau,1403,5040.000,,35,2026-07-24,524,Batteriespeicher-Buch
+SEE905716958785,Tittling,94104,Tittling,Passau,1403,10000.000,,35,2024-12-10,524,trlyr 2
+SEE953260746648,Tittling,94104,Tittling,Passau,1403,2032.000,,35,2026-01-23,524,Batteriespeicher Böhmreut
+SEE900757018122,Todtenweis,86447,Todtenweis,Aichach-Friedberg,1403,3150.000,,35,2026-06-23,524,Nonnenau BESS
+SEE937262655818,Todtenweis,86447,Todtenweis,Aichach-Friedberg,1403,8000.000,,31,,524,BEES am Wandwasser
+SEE967020267441,Trappstadt,97633,Trappstadt,Rhön-Grabfeld,1403,1900.000,,31,,524,Trappstadt-Alsleben Ost 1.4 Speicher
+SEE925690509520,Trausnitz,92555,Trausnitz,Schwandorf,1403,33000.000,,35,1961-01-01,1537,Pfreimd R3
+SEE972377801989,Trausnitz,92555,Trausnitz,Schwandorf,1403,33000.000,,35,1955-01-01,1537,Pfreimd R2
+SEE991322361361,Trausnitz,92555,Trausnitz,Schwandorf,1403,33000.000,,35,1955-01-01,1537,Pfreimd R1
+SEE912132957018,Trostberg,83308,Trostberg,Traunstein,1403,1000.000,,35,2021-01-20,524,PRL Trostberg
+SEE974784277180,Tutzing,82327,Tutzing,Starnberg,1403,2800.000,,31,,524,Am Oberen Hirschberg
+SEE909599581535,Tännesberg,92723,Tännesberg,Neustadt a.d. Waldnaab,1403,29000.000,,35,1959-01-01,1537,Pfreimd T1
+SEE940316838242,Tännesberg,92723,Tännesberg,Neustadt a.d. Waldnaab,1403,12500.000,,35,2019-03-20,524,Batteriespeicher
+SEE924248614648,Türkenfeld,82299,Türkenfeld,Fürstenfeldbruck,1403,10224.000,,35,2026-12-03,524,24248 SP Türkenfeld Speicher
+SEE935898651709,Türkheim,86842,Türkheim,Unterallgäu,1403,30240.000,,31,,524,Großbatteriespeicher
+SEE941340244788,Türkheim,86842,Türkheim,Unterallgäu,1403,20160.000,,31,,524,Großbatteriespeicher Irsingen
+SEE958262376688,Türkheim,86842,Türkheim,Unterallgäu,1403,25200.000,,31,,524,Großbatteriespeicher Irsingen
+SEE907092423147,Uettingen,97292,Uettingen,Würzburg,1403,1200.000,,31,,524,Speicher Uettingen - P24-344
+SEE956237176431,Uettingen,97292,Uettingen,Würzburg,1403,2125.000,,31,,524,Speicher Uettingen III - P25-227
+SEE906246719242,Uffing a. Staffelsee,82449,Uffing,Garmisch-Partenkirchen,1403,1100.000,,35,2021-10-29,524,BESS Uffing
+SEE983724235456,Untermerzbach,96190,Untermerzbach,Haßberge,1403,7000.000,,35,2023-09-01,524,Speicher Buch
+SEE986862951462,Untermerzbach,96190,Untermerzbach,Haßberge,1403,3048.000,,35,2026-03-24,524,Hinterer Grieß - BESS
+SEE940622968053,Untersiemau,96253,Untersiemau,Coburg,1403,2900.000,,31,,524,Speichersystem Innovation US2
+SEE994239952295,Untersteinach,95369,Untersteinach,Kulmbach,1403,10350.000,,35,2025-10-03,524,trlyr 3
+SEE913171289412,Velburg,92355,Velburg,Neumarkt i.d. OPf.,1403,4425.000,,31,,524,Speicher Velburg VI - P24-288
+SEE975463794332,Velburg,92355,Velburg,Neumarkt i.d. OPf.,1403,3250.000,,31,,524,Speicher Velburg VIII - P26-092
+SEE989817426374,Vierkirchen,85256,Vierkirchen,Dachau,1403,1500.000,,31,,524,Speicher Vierkirchen - P23-105
+SEE933665632364,Vilseck,92249,Vilseck,Amberg-Sulzbach,1403,2800.000,,35,2024-11-12,524,Speicher Hohenzant I BA 2
+SEE946814923480,Vohburg a.d. Donau,85088,Vohburg,Pfaffenhofen a.d. Ilm,1403,2400.000,,31,,524,Speicher Menning  - P22-033
+SEE980130273096,Volkach,97332,Volkach,Kitzingen,1403,1500.000,,35,2026-03-30,524,Beuerlein GmbH ＆ Co KG - Batteriespeicher Gaibach
+SEE960169214796,Vöhringen,89269,Vöhringen,Neu-Ulm,1403,100000.000,,31,,524,SMAREG13 Vöhringen II
+SEE967076530902,Vöhringen,89269,Vöhringen,Neu-Ulm,1403,19600.000,,35,2025-08-29,524,SMAREG12 Vöhringen I
+SEE904812453767,Waffenbrunn,93494,Waffenbrunn,Cham,1403,1200.000,,35,2025-07-09,524,Speicher Solarpark Waffenbrunn 1200 kW
+SEE960215928783,Waffenbrunn,93494,Waffenbrunn,Cham,1403,1100.000,,31,,524,Speicher Waffenbrunn
+SEE921528677294,Waidhaus,92726,Waidhaus,Neustadt a.d. Waldnaab,1403,3400.000,,31,,524,Speicher Waidhaus
+SEE990241641578,Wald,93192,Wald,Cham,1403,5000.000,,35,2026-10-08,524,BESS Wutzldorf
+SEE933228415922,Waldkirchen,94065,Waldkirchen,Freyung-Grafenau,1403,2556.000,,31,,524,Energiepark Brandl eGbR
+SEE916041421592,Waltenhofen,87448,Waltenhofen,Oberallgäu,1403,1718.000,,35,2024-01-30,524,NUKAspeicher
+SEE980153322382,Waltenhofen,87448,Waltenhofen,Oberallgäu,1403,5100.000,,31,,524,Photovoltaik-Speicher-Kraftwerk Kempten
+SEE901131362077,Wang,85368,Wang,Freising,1403,2610.000,,35,2022-12-12,524,SWM Uppenborn 1 BSP6
+SEE901573149502,Wang,85368,Wang,Freising,1403,2610.000,,35,2022-12-12,524,SWM Uppenborn 1 BSP5
+SEE902746865687,Wang,85368,Wang,Freising,1403,2610.000,,35,2022-12-12,524,SWM Uppenborn 1 BSP1
+SEE932565997221,Wang,85368,Wang,Freising,1403,2610.000,,35,2022-12-12,524,SWM Uppenborn 1 BSP7
+SEE945066910361,Wang,85368,Wang,Freising,1403,2610.000,,35,2022-12-12,524,SWM Uppenborn 1 BSP2
+SEE954154513360,Wang,85368,Wang,Freising,1403,2610.000,,35,2022-12-12,524,SWM Uppenborn 1 BSP10
+SEE958896843136,Wang,85368,Wang,Freising,1403,2610.000,,35,2022-12-12,524,SWM Uppenborn 1 BSP8
+SEE970263793356,Wang,85368,Wang,Freising,1403,2610.000,,35,2022-12-12,524,SWM Uppenborn 1 BSP4
+SEE973530454349,Wang,85368,Wang,Freising,1403,2610.000,,35,2022-12-12,524,SWM Uppenborn 1 BSP9
+SEE989968560507,Wang,85368,Wang,Freising,1403,2610.000,,35,2022-12-12,524,SWM Uppenborn 1 BSP3
+SEE958252031641,Wartmannsroth,97797,Wartmannsroth,Bad Kissingen,1403,2800.000,,35,2022-08-04,524,Speicher Völkersleier
+SEE965068336488,Weil,86947,Weil,Landsberg am Lech,1403,5000.000,,31,,524,Speicher Weil III - P23-508
+SEE917680098909,Weilheim i. OB,82362,Weilheim,Weilheim-Schongau,1403,3440.000,,35,2026-05-27,524,Speicher Franziskusweg
+SEE905317595174,Weißenbrunn,96369,Weißenbrunn,Kronach,1403,5000.000,,31,,524,Weißenbrunn-Wildenberg BESS
+SEE990451468248,Weißenstadt,95163,Weißenstadt,Wunsiedel i. Fichtelgebirge,1403,1740.000,,35,2025-02-18,524,Stromspeicher 1.740 kW
+SEE985742900385,Welden,86465,Welden,Augsburg,1403,5112.000,,35,2026-04-02,524,Reutern - BESS 1
+SEE989597559323,Wernberg-Köblitz,92533,Wernberg-Köblitz,Schwandorf,1403,3500.000,,31,,524,Speicher Solarpark Wernberg-Köblitz II - P24-130
+SEE918002492566,Weßling,82234,Weßling,Starnberg,1403,1000.000,,35,2024-02-27,524,BESS Weßling 2
+SEE920981722466,Weßling,82234,Weßling,Starnberg,1403,1100.000,,35,2021-11-16,524,BESS Weßling 1
+SEE987573397112,Wiedergeltingen,86879,Wiedergeltingen,Unterallgäu,1403,6667.000,,31,,524,Solarpark Wiedergeltingen Oberes Ried - BESS
+SEE930014441561,Wiesen,63831,Wiesen,Aschaffenburg,1403,1100.000,,35,2026-11-03,524,Freifläche Wiesen - Speicher
+SEE935182282947,Wiesentheid,97353,Wiesentheid,Kitzingen,1403,1200.000,,35,2023-11-27,524,Göpfert Speicher
+SEE995608115730,Wiesenttal,91346,Wiesenttal,Forchheim,1403,1200.000,,31,,524,Freiflächenanlage Albertshof Speicher
+SEE955166555447,Wildflecken,97772,Wildflecken,Bad Kissingen,1403,2250.000,,37,2017-03-20,524,Speicherkraftwerk Wildflecken
+SEE975889310079,Wildpoldsried,87499,Wildpoldsried,Oberallgäu,1403,1000.000,,35,2026-11-05,524,Wildpoldsried Speicher
+SEE971437854798,Willmering,93497,Willmering,Cham,1403,7274.000,,31,,524,BESS Regionalwerke 1
+SEE905100870198,Windorf,94575,Windorf,Passau,1403,2236.000,,31,,524,Speicher PVA Haitzing
+SEE982300634522,Windorf,94575,Windorf,Passau,1403,1253.500,,35,2026-12-09,524,PVA Haitzing Grünstromspeicher
+SEE929742020308,Winhöring,84543,Winhöring,Altötting,1403,1000.000,,31,,524,GrafingenergieStromspeiser2
+SEE907494664452,Winterbach,89368,Winterbach,Günzburg,1403,2825.000,,31,,524,Speicher Winterbach III - P22-260
+SEE919151256290,Winterbach,89368,Winterbach,Günzburg,1403,2000.000,,35,2025-08-29,524,Speicher Winterbach II - P21-474 - Speicher
+SEE940179653112,Wolframs-Eschenbach,91639,Wolframs-Eschenbach,Ansbach,1403,2734.000,,31,,524,Photovoltaik-Speicher-Kraftwerk Waizendorf
+SEE961114733133,Wolfratshausen,82515,Wolfratshausen,Bad Tölz-Wolfratshausen,1403,1000.000,,31,,524,Speicher Wolfratshausen II - P23-197
+SEE954027057991,Wolnzach,85283,Wolnzach,Pfaffenhofen a.d. Ilm,1403,3000.000,,31,,524,Speicher Wolnzach VI - P23-548
+SEE901873131559,Wonneberg,83379,Wonneberg,Traunstein,1403,1700.000,,35,2025-11-23,524,Stromspeicher Unterwendling
+SEE910345719737,Wunsiedel,95632,Wunsiedel,Wunsiedel i. Fichtelgebirge,1403,8900.000,,35,2025-12-03,524,Wunsiedel Holenbrunn Ost PV-Park
+SEE995828749425,Wunsiedel,95632,Wunsiedel,Wunsiedel i. Fichtelgebirge,1403,9240.000,,35,2019-05-03,524,Batteriespeicher Am Energiepark
+SEE911826827330,Zell im Fichtelgebirge,95239,Zell,Hof,1403,2400.000,,31,,524,Großspeicher Solarpark Walpenreuth
+SEE948849620143,Zell im Fichtelgebirge,95239,Zell,Hof,1403,3980.000,,31,,524,BESS Förstenreuth II
+SEE975758930971,Zell im Fichtelgebirge,95239,Zell,Hof,1403,3253.000,,31,,524,Speicher Zell
+SEE945321359423,Üchtelhausen,97532,Üchtelhausen,Schweinfurt,1403,5700.000,,31,,524,BESS-Brönnhof
+SEE913862454280,Bremen,28207,Bremen,Bremen,1404,18000.000,,35,2019-03-11,524,Hybridregelkraftwerk
+SEE921363637033,Bremen,28237,Bremen,Bremen,1404,2508.000,,31,,524,Oslebshausen - Speicher
+SEE946676030395,Bremen,28237,Bremen,Bremen,1404,60000.000,,31,,524,Batteriespeicher Bremen
+SEE966772334135,Bremen,28219,Bremen,Bremen,1404,2556.000,,31,,524,Speicher
+SEE983646428196,Bremen,28199,Bremen,Bremen,1404,1310.000,,35,2024-03-01,524,"BESS Becks, Bremen"
+SEE965347778626,Altenstadt,63674,Altenstadt,Wetteraukreis,1405,10030.000,,31,,524,Speicher Altenstadt / Limeshain
+SEE945579140859,Bad Camberg,65520,Bad Camberg,Limburg-Weilburg,1405,3507.500,,31,,524,"Speicher Camberg - P22-234 - 3.507,50 kW BESS Inn24-2/190"
+SEE964935494047,Bad Camberg,65520,Bad Camberg,Limburg-Weilburg,1405,13000.000,,31,,524,Batteriespeicher Würges
+SEE910033689748,Bad Orb,63619,Bad Orb,Main-Kinzig-Kreis,1405,13416.000,,35,2026-07-10,524,Stromspeicher – Bad Orb
+SEE945378101358,Bad Wildungen,34537,Bad Wildungen,Waldeck-Frankenberg,1405,17000.000,,31,,524,VPI Bad Wildungen BESS
+SEE954770870281,Bensheim,64625,Bensheim,Bergstraße,1405,4800.000,,31,,524,BESS - FAVEOS Bensheim
+SEE990524527971,Biblis,68647,Biblis,Bergstraße,1405,9830.400,,31,,524,Sonnenschein5
+SEE934977051188,Borken (Hessen),34582,Borken,Schwalm-Eder-Kreis,1405,6688.000,,31,,524,175-3 Kleinenglis BESS
+SEE923041431834,Büttelborn,64572,Büttelborn,Groß-Gerau,1405,22563.000,,35,2026-12-17,524,Sonnen Solarpark 20242 BESS Büttelborn
+SEE955421899613,Büttelborn,64572,Büttelborn,Groß-Gerau,1405,21449.000,,35,2026-12-08,524,Photovoltaik-Speicher-Kraftwerk Büttelborn 2
+SEE955850494908,Büttelborn,64572,Büttelborn,Groß-Gerau,1405,6667.000,,35,2026-12-05,524,Photovoltaik-Speicher-Kraftwerk Büttelborn
+SEE949769763309,Diemelstadt,34474,Diemelstadt,Waldeck-Frankenberg,1405,3000.000,,31,,524,Energiepark Diemelstadt Speicher
+SEE933021962319,Edertal,34549,Edertal,Waldeck-Frankenberg,1405,240000.000,,35,1974-01-01,1537,Waldeck 2 F1
+SEE943568591200,Edertal,34549,Edertal,Waldeck-Frankenberg,1405,35000.000,,35,1974-01-01,1537,Bringhausen M4 F1
+SEE977346043964,Edertal,34549,Edertal,Waldeck-Frankenberg,1405,35000.000,,35,1931-01-01,1537,Bringhausen M3 F1
+SEE996080766151,Edertal,34549,Edertal,Waldeck-Frankenberg,1405,240000.000,,35,1974-01-01,1537,Waldeck 2 F2
+SEE998534788504,Edertal,34549,Edertal,Waldeck-Frankenberg,1405,75000.000,,35,1931-01-01,1537,Waldeck 1 Pumpspeicher
+SEE980768846600,Fritzlar,34560,Fritzlar,Schwalm-Eder-Kreis,1405,3870.000,,35,2026-10-21,524,BESS Fritzlar
+SEE926108880835,Gemünden (Felda),35329,Gemünden,Vogelsbergkreis,1405,5000.000,,31,,524,Agri-PV Steinbergacker Speicher
+SEE920229570439,Gießen,35392,Gießen,Gießen,1405,12600.000,,31,,524,SWG_Li-Ion-01
+SEE942507505377,Herbstein,36358,Herbstein,Vogelsbergkreis,1405,1250.000,,31,,524,Anlage 3750 Batterie
+SEE954482465522,Hessisch Lichtenau,37235,Hessisch Lichtenau,Werra-Meißner-Kreis,1405,12000.000,,35,2022-12-29,524,Batterie Hessisch Lichtenau
+SEE959926651769,Heuchelheim a.d. Lahn,35452,Heuchelheim,Gießen,1405,4200.000,,35,2021-01-01,524,Hh-Batteriespeicher_Werk_Ost_4200
+SEE916498442492,Hosenfeld,36154,Hosenfeld,Fulda,1405,4000.000,,35,2026-03-26,524,Batteriespeicher Schläberig
+SEE980518702026,Hünfeld,36088,Hünfeld,Fulda,1405,6416.000,,35,2024-11-26,524,"Batteriespeicher, Auf dem Hundsrück 6, 36088 Hünfeld"
+SEE963374030953,Hüttenberg,35625,Hüttenberg,Lahn-Dill-Kreis,1405,16000.000,,35,2022-12-21,524,Batterie Rechtenbach
+SEE926507264939,Jossgrund,63637,Jossgrund,Main-Kinzig-Kreis,1405,2000.000,,35,2025-07-03,524,Stromspeicher Lettgenbrunn
+SEE984375957926,Kassel,34123,Kassel,Kassel,1405,6800.000,,35,2025-06-23,524,Lossewerk
+SEE983540626018,Künzell,36093,Künzell,Fulda,1405,2897.000,,31,,524,PVFA Engelhelmser Hecken
+SEE922601229591,Lahntal,35094,Lahntal,Marburg-Biedenkopf,1405,10000.000,,31,,524,"Stromspeicher Lahntal Solarpark ""Sandhute"""
+SEE980244718889,Lampertheim,68623,Lampertheim,Bergstraße,1405,2500.000,,31,,524,Anker Solix 4
+SEE925317103308,Langenselbold,63505,Langenselbold,Main-Kinzig-Kreis,1405,2500.000,,31,,524,Speicher / Langenselbold
+SEE979270118015,Marburg,35041,Marburg,Marburg-Biedenkopf,1405,4000.000,,31,,524,Speicher im Gewende
+SEE920046158025,Niestetal,34266,Niestetal,Kassel,1405,14200.000,,35,2025-12-15,524,GS Solargarten
+SEE962134798058,Niestetal,34266,Niestetal,Kassel,1405,1500.000,,31,,524,SB_C72-BAT-DC2
+SEE963339488126,Petersberg,36100,Petersberg,Fulda,1405,2630.000,,31,,524,BESS Steinau
+SEE980248054310,Reichelsheim (Odenwald),64385,Reichelsheim,Odenwaldkreis,1405,1500.000,,35,2023-03-23,524,ABO Batterie Gumpen
+SEE948927834400,Schwalmstadt,34613,Schwalmstadt,Schwalm-Eder-Kreis,1405,2500.000,,31,,524,PV-Park Michelsberg (BESS)
+SEE961188307742,Sinntal,36391,Sinntal,Main-Kinzig-Kreis,1405,2508.000,,31,,524,Grünstromspeicher Sinntal
+SEE914664041319,Wald-Michelbach,69483,Wald-Michelbach,Bergstraße,1405,1600.000,,35,2024-07-17,524,GGEW Batterie Wald-Michelbach
+SEE947399244915,Waldkappel,37284,Waldkappel,Werra-Meißner-Kreis,1405,16000.000,,35,2025-11-26,524,Field Waldkappel
+SEE922798290060,Wetzlar,35576,Wetzlar,Lahn-Dill-Kreis,1405,4600.000,,31,,524,GMH BESS Dillfeld II
+SEE982953486851,Wetzlar,35576,Wetzlar,Lahn-Dill-Kreis,1405,23000.000,,31,,524,GMH BESS Dillfeld I
+SEE901331210222,Wiesbaden,65205,Wiesbaden,Wiesbaden,1405,4600.000,,31,,524,BESS 1 der ESWE BioEnergie
+SEE926491574748,Wiesbaden,65205,Wiesbaden,Wiesbaden,1405,4600.000,,31,,524,BESS 2 der ESWE BioEnergie
+SEE970083510096,Wiesbaden,65205,Wiesbaden,Wiesbaden,1405,4600.000,,31,,524,BESS 3 der ESWE BioEnergie
+SEE965088534680,Witzenhausen,37214,Witzenhausen,Werra-Meißner-Kreis,1405,4600.000,,31,,524,Senec Speicher 10KW
+SEE921869198069,Wächtersbach,63607,Wächtersbach,Main-Kinzig-Kreis,1405,8944.000,,35,2026-07-10,524,Stromspeicher 2 - Bad Orb
+SEE934558486040,Wölfersheim,61200,Wölfersheim,Wetteraukreis,1405,3000.000,,35,2026-04-01,524,"Speicher Wölfersheim - P23-039 - 3.000,00 kW Inn23-2/038"
+SEE910896505094,Hamburg,21129,Hamburg,Hamburg,1406,1200.000,,31,,524,Batteriespeicher PV- Anlage Hasselwerder
+SEE924253067729,Hamburg,20457,Hamburg,Hamburg,1406,2000.000,,37,2016-09-22,524,Hafenbatterie
+SEE955678229164,Hamburg,22297,Hamburg,Hamburg,1406,4000.000,,35,2024-08-22,524,Busbetriebshof Alsterdorf Batteriespeicher
+SEE958562019667,Hamburg,21129,Hamburg,Hamburg,1406,1400.000,,38,2019-01-11,524,FutureEnergySolution
+SEE973893398717,Hamburg,21129,Hamburg,Hamburg,1406,1890.000,,35,2022-01-01,524,Aluwerk Hamburg
+SEE984750414365,Hamburg,22453,Hamburg,Hamburg,1406,2195.000,,35,2026-03-26,524,BESS Heselstücken
+SEE941869606388,Bentwisch,18182,Bentwisch,Rostock,1407,150000.000,,31,,524,BESS_Bentwisch
+SEE994201758658,Bentwisch,18182,Bentwisch,Rostock,1407,12000.000,,31,,524,BESS Bentwisch
+SEE908939522733,Bergholz,17321,Bergholz,Vorpommern-Greifswald,1407,32400.000,,31,,524,BESS Bergholz
+SEE920510769771,Biendorf,18230,Biendorf,Rostock,1407,25200.000,,31,,524,BESS Sandhagen
+SEE900084391011,Brenz,19306,Brenz,Ludwigslust-Parchim,1407,4300.000,,31,,524,WBS2.0 Brenz
+SEE952795558252,Dummerstorf,18196,Dummerstorf,Rostock,1407,2084.000,,31,,524,BESS Dummerstorf Energiewende
+SEE970821371422,Dummerstorf,18196,Dummerstorf,Rostock,1407,3000.000,,31,,524,Beselin I
+SEE946207548719,Eggesin,17367,Eggesin,Vorpommern-Greifswald,1407,4085.000,,35,2026-12-16,524,Energiepark Eggesin Speicher
+SEE959339286367,Elmenhorst,18510,Elmenhorst,Vorpommern-Rügen,1407,4400.000,,31,,524,Elmenhorst Speicher
+SEE990813051415,Feldberger Seenlandschaft,17258,Feldberger Seenlandschaft,Mecklenburgische Seenplatte,1407,9200.000,,31,,524,SP Lauenhagen Speicher
+SEE987431751018,Glasewitz,18276,Glasewitz,Rostock,1407,5500.000,,31,,524,BS Glasewitz
+SEE938431922069,Greifswald,17489,Greifswald,Vorpommern-Greifswald,1407,1210.000,,35,2026-08-11,524,Batteriespeicher Gorzberg
+SEE970332184511,Grevesmühlen,23936,Grevesmühlen,Nordwestmecklenburg,1407,17280.000,,35,2026-08-01,524,BESS Grevesmühlen
+SEE912155078967,Groß Godems,19372,Groß Godems,Ludwigslust-Parchim,1407,3000.000,,35,2025-11-06,524,"GG III 8.111,04 kWp (Teil I) Speicher"
+SEE918093565491,Groß Godems,19372,Groß Godems,Ludwigslust-Parchim,1407,7000.000,,35,2025-11-06,524,Speicher GG III (Teil 2)
+SEE989462539771,Groß Laasch,19288,Groß Laasch,Ludwigslust-Parchim,1407,13416.000,,35,2026-04-27,524,BESS Groß Laasch
+SEE967459235615,Hohen Sprenz,18299,Hohen Sprenz,Rostock,1407,210000.000,,31,,524,BESS_Sabel
+SEE980242231946,Holthusen,19075,Holthusen,Ludwigslust-Parchim,1407,4800.000,,31,,524,143-3 BESS - Holthusen
+SEE945259007410,Jatznick,17309,Jatznick,Vorpommern-Greifswald,1407,1400.000,,31,,524,Speicher Solarpark Jatznick
+SEE932517266092,Kassow,18258,Kassow,Rostock,1407,25000.000,,31,,524,BESS_Werle
+SEE912518222396,Laage,18299,Laage,Rostock,1407,4000.000,,35,2022-06-25,524,APEX 4-MWh-Batteriespeicher SMA
+SEE963840635460,Laage,18299,Laage,Rostock,1407,3000.000,,31,,524,Laage 3MW Speicher
+SEE971822836668,Laage,18299,Laage,Rostock,1407,1120.000,,35,2022-06-20,524,APEX 2-MWh-Batteriespeicher MR
+SEE910986337741,Lalendorf,18279,Lalendorf,Rostock,1407,1500.000,,31,,524,HMM-2022-005-1 Langhagen-Speicher
+SEE913280505540,Lalendorf,18279,Lalendorf,Rostock,1407,6200.000,,35,2026-10-22,524,PVA Lalendorf BESS Grau
+SEE931080105234,Lalendorf,18279,Lalendorf,Rostock,1407,5800.000,,35,2026-10-22,524,PVA Lalendorf BESS InnoAus
+SEE935423988881,Lübow,23972,Lübow,Nordwestmecklenburg,1407,2000.000,,31,,524,WBS Tarzow II
+SEE937857006797,Lübow,23972,Lübow,Nordwestmecklenburg,1407,10000.000,,35,2023-04-06,524,WBS-Tarzow
+SEE900944307091,Malchow,17213,Malchow,Mecklenburgische Seenplatte,1407,4000.000,,35,2023-03-31,524,Balder B02 - Speicher
+SEE908489722096,Malchow,17213,Malchow,Mecklenburgische Seenplatte,1407,1600.000,,31,,524,Bereich Rest Speicher
+SEE921668391081,Malchow,17213,Malchow,Mecklenburgische Seenplatte,1407,6500.000,,31,,524,Bereich Nord Speicher
+SEE942762388616,Malchow,17213,Malchow,Mecklenburgische Seenplatte,1407,5200.000,,31,,524,Bereich Süd Speicher
+SEE912754991247,Mirow,17252,Mirow,Mecklenburgische Seenplatte,1407,6043.000,,31,,524,BESS Roggentin GC Dev
+SEE983429560709,Neverin,17039,Neverin,Mecklenburgische Seenplatte,1407,21000.000,,31,,524,BESS Neubrandenburg
+SEE942088280779,Papendorf,17309,Papendorf,Vorpommern-Greifswald,1407,6800.000,,31,,524,Papendorf Speicher
+SEE960057844975,Passow,19386,Passow,Ludwigslust-Parchim,1407,3400.000,,31,,524,24203 SP Passow II Speicher
+SEE998066521105,Passow,19386,Passow,Ludwigslust-Parchim,1407,10224.000,,35,2026-05-06,524,24203 SP Passow II Weisin Speicher
+SEE998969352356,Pinnow,19065,Pinnow,Ludwigslust-Parchim,1407,6000.000,,35,2023-04-06,524,WBS-Pinnow
+SEE948993143925,Plaaz,18276,Plaaz,Rostock,1407,6500.000,,31,,524,Spoitgendorf II Speicher
+SEE997127601664,Plaaz,18276,Plaaz,Rostock,1407,7500.000,,31,,524,Spoitgendorf I Speicher
+SEE973756499988,Ramin,17321,Ramin,Vorpommern-Greifswald,1407,6800.000,,31,,524,Ramin 1 Speicher
+SEE948856159582,Rechlin,17248,Rechlin,Mecklenburgische Seenplatte,1407,6860.000,,35,2023-10-25,524,Solarpark Lärz-Rechlin (Speicher)
+SEE943019351872,Ribnitz-Damgarten,18311,Ribnitz-Damgarten,Vorpommern-Rügen,1407,6700.000,,31,,524,WBS Borg I
+SEE917240593240,Roggentin,18184,Roggentin,Rostock,1407,6667.000,,31,,524,BESS Dummerstorf Energiewende 3
+SEE939314658563,Roggentin,18184,Roggentin,Rostock,1407,6667.000,,31,,524,BESS Dummerstorf Energiewende 2
+SEE989462413392,Roggentin,18184,Roggentin,Rostock,1407,3334.000,,31,,524,BESS Dummerstorf Energiewende 4
+SEE935322911287,Rom,19372,Rom,Ludwigslust-Parchim,1407,19250.000,,35,2026-10-05,524,TEP Vesta GmbH ＆ Co KG (Speicher)
+SEE900527256310,Ruhner Berge,19376,Ruhner Berge,Ludwigslust-Parchim,1407,3125.000,,31,,524,Photovoltaik-Speicher-Kraftwerk Marnitz 3 10MW
+SEE952536412140,Ruhner Berge,19376,Ruhner Berge,Ludwigslust-Parchim,1407,6250.000,,31,,524,Photovoltaik-Speicher-Kraftwerk Marnitz 3 20MW
+SEE964198735277,Ruhner Berge,19376,Ruhner Berge,Ludwigslust-Parchim,1407,5000.000,,35,2025-11-06,524,Speicher Polt III 5.000 kW(Teil 1)
+SEE993172246942,Ruhner Berge,19376,Ruhner Berge,Ludwigslust-Parchim,1407,4000.000,,35,2025-11-06,524,Speicher Polt III  (Teil 2)
+SEE904769505083,Schwerin,19053,Schwerin,Schwerin,1407,8000.000,,35,2017-07-14,524,Groß-Batteriespeicher Schwerin-Lankow Erweiterung
+SEE946228045150,Schwerin,19057,Schwerin,Schwerin,1407,8000.000,,35,2014-09-16,524,Groß-Batteriespeicher Schwerin-Lankow
+SEE957904249984,Siedenbollentin,17089,Siedenbollentin,Mecklenburgische Seenplatte,1407,6800.000,,31,,524,Siedenbollentin 1.4 Speicher
+SEE956137155369,Stavenhagen,17153,Stavenhagen,Mecklenburgische Seenplatte,1407,1876.000,,31,,524,Basepohl Inno Speicher
+SEE981795882005,Stavenhagen,17153,Stavenhagen,Mecklenburgische Seenplatte,1407,2000.000,,31,,524,BESS Stavenhagen
+SEE902469641773,Stralsund,18439,Stralsund,Vorpommern-Rügen,1407,4825.000,,31,,524,Speicher Voigdehagen II
+SEE906551585525,Stralsund,18439,Stralsund,Vorpommern-Rügen,1407,3800.000,,35,2023-01-26,524,Speicher PVA_G9
+SEE917129754540,Stralsund,18439,Stralsund,Vorpommern-Rügen,1407,4825.000,,31,,524,Speicher Voigdehagen I
+SEE991415234572,Strasburg (Uckermark),17335,Strasburg,Vorpommern-Greifswald,1407,1400.000,,31,,524,Speicher Solarpark Strasburg
+SEE969402572525,Süderholz,18516,Süderholz,Vorpommern-Rügen,1407,25000.000,,31,,524,BESS_Klevenow
+SEE981601805600,Tützpatz,17091,Tützpatz,Mecklenburgische Seenplatte,1407,3400.000,,31,,524,Balder A09 - BSK
+SEE906749239827,Vellahn,19260,Vellahn,Ludwigslust-Parchim,1407,25000.000,,31,,524,Stromspeicher Jesow
+SEE930343596277,Waren (Müritz),17192,Waren,Mecklenburgische Seenplatte,1407,36000.000,,31,,524,BESS Schlön
+SEE962925922662,Warrenzin,17111,Warrenzin,Mecklenburgische Seenplatte,1407,1472.000,,35,2024-05-23,524,Wolkow II Speicher
+SEE924923815544,Weitenhagen,17498,Weitenhagen,Vorpommern-Greifswald,1407,4800.000,,31,,524,Klein Schönwalde Speicher
+SEE968732216758,Zurow,23992,Zurow,Nordwestmecklenburg,1407,1100.000,,31,,524,HMM-2022-036 Zurow-Speicher
+SEE911749565579,Achim,28832,Achim,Verden,1408,1500.000,,31,,524,BESS Uphusen
+SEE949661513057,Achim,28832,Achim,Verden,1408,3130.000,,31,,524,BESS Achim Uesen
+SEE910799319798,Ahausen,27367,Ahausen,Rotenburg (Wümme),1408,6700.000,,31,,524,Ahausen Speicher
+SEE909954818511,Ahlerstedt,21702,Ahlerstedt,Stade,1408,15000.000,,35,2025-12-22,524,BESS_Oersdorf
+SEE966758284447,Ahlerstedt,21702,Ahlerstedt,Stade,1408,15000.000,,31,,524,Terra One Energy Grid 2 GmbH
+SEE918385807070,Alfeld (Leine),31061,Alfeld,Hildesheim,1408,137500.000,,35,2026-06-01,524,Großbatteriespeicher Alfeld
+SEE991686074006,Aurich,26605,Aurich,Aurich,1408,5040.000,,35,2026-04-27,524,BESS Aurich
+SEE959998758748,Bad Bentheim,48455,Bad Bentheim,Grafschaft Bentheim,1408,8128.000,,31,,524,Speicher Solarpark Bad Bentheim
+SEE984955716226,Bad Bevensen,29549,Bad Bevensen,Uelzen,1408,5000.000,,31,,524,BESS Bad Bevensen
+SEE932060710219,Bad Harzburg,38667,Bad Harzburg,Goslar,1408,2000.000,,31,,524,Solarpark Westerode 1 - Batterie
+SEE916928060128,Bad Zwischenahn,26160,Bad Zwischenahn,Ammerland,1408,4200.000,,31,,524,innoVent WP Ekernermoor Speicher
+SEE902677665356,Badbergen,49635,Badbergen,Osnabrück,1408,6000.000,,31,,524,trlyr 10
+SEE996939965117,Badbergen,49635,Badbergen,Osnabrück,1408,4800.000,,31,,524,Speicher zwischen den Bahnen
+SEE917403814939,Bakum,49456,Bakum,Vechta,1408,2000.000,,31,,524,Speicher Bakum - P23-151
+SEE942876134987,Berne,27804,Berne,Wesermarsch,1408,3800.000,,31,,524,Berne - Speicher
+SEE924750690031,Bissendorf,49143,Bissendorf,Osnabrück,1408,8360.000,,31,,524,BESS FFPVA Bissendorf-Himbergen
+SEE996056393350,Bokensdorf,38556,Bokensdorf,Gifhorn,1408,7500.000,,31,,524,BESS Bokensdorf
+SEE982291763478,Bovenden,37120,Bovenden,Göttingen,1408,2800.000,,31,,524,BESS Bovenden
+SEE939848044306,Braunschweig,38110,Braunschweig,Braunschweig,1408,1000.000,,35,2025-02-13,524,SMA_Powerstation Batterieanlage
+SEE975689801395,Brietlingen,21382,Brietlingen,Lüneburg,1408,13272.000,,35,2026-10-05,524,BESS Brietlingen
+SEE999434890212,Brinkum,26835,Brinkum,Leer,1408,6800.000,,31,,524,Brinkum 1 Speicher
+SEE919762412092,Burgwedel,30938,Burgwedel,Region Hannover,1408,1400.000,,31,,524,Speicher Solarpark Großburgwedel
+SEE952661557778,Bösel,26219,Bösel,Cloppenburg,1408,1408.000,,35,2026-05-28,524,Speicher_Grüner Weg
+SEE973349507359,Celle,29227,Celle,Celle,1408,15000.000,,35,2026-03-10,524,trlyr 5
+SEE905093362557,Cremlingen,38162,Cremlingen,Wolfenbüttel,1408,4000.000,,35,2024-11-15,524,Speicher
+SEE984302610108,Cremlingen,38162,Cremlingen,Wolfenbüttel,1408,3100.000,,31,,524,Batteriespeicher Gardessen II
+SEE940832671422,Damnatz,29472,Damnatz,Lüchow-Dannenberg,1408,1200.000,,31,,524,BESS Damnatz I
+SEE943624506292,Drentwede,49406,Drentwede,Diepholz,1408,1840.000,,31,,524,Gewerbespeicher
+SEE953981583027,Drentwede,49406,Drentwede,Diepholz,1408,2520.000,,31,,524,Gewerbespeicher 2026
+SEE997470241692,Dörverden,27313,Dörverden,Verden,1408,5000.000,,35,2016-01-01,524,Batterie Dörverden
+SEE900793187943,Egestorf,21272,Egestorf,Harburg,1408,5040.000,,31,,524,BESS-Anlage Energiepark Egestorf
+SEE983809660142,Egestorf,21272,Egestorf,Harburg,1408,2507.000,,31,,524,Batteriespeicher Döhle
+SEE987963426217,Ehra-Lessien,38468,Ehra-Lessien,Gifhorn,1408,6667.000,,31,,524,BESS Ehra-Lessien GC DEV
+SEE915985628661,Einbeck,37574,Einbeck,Northeim,1408,220000.000,,35,1964-05-01,1537,Pumpspeicherkraftwerk Erzhausen
+SEE927922085253,Einbeck,37574,Einbeck,Northeim,1408,24500.000,,35,2026-01-08,524,BESS-Einbeck
+SEE988078124746,Emstek,49685,Emstek,Cloppenburg,1408,2556.000,,35,2026-11-26,524,Batteriespeicher 2
+SEE954821371095,Esterwegen,26897,Esterwegen,Emsland,1408,3207.000,,31,,524,BESS Esterwegen green flexibility
+SEE969901278188,Filsum,26849,Filsum,Leer,1408,2000.000,,31,,524,Speicher
+SEE950813721336,Fredenbeck,21717,Fredenbeck,Stade,1408,2000.000,,35,2026-05-21,524,Speicher-Fredenbeck5472
+SEE970668457754,Fredenbeck,21717,Fredenbeck,Stade,1408,4000.000,,35,2026-05-21,524,Speicher-Fredenbeck23414
+SEE935642236831,Friedland,37133,Friedland,Göttingen,1408,3450.000,,31,,524,BESS Reckershausen
+SEE974597605477,Friesoythe,26169,Friesoythe,Cloppenburg,1408,3312.000,,35,2026-04-20,524,Stromspeicher 3312 kW
+SEE920304038144,Garrel,49681,Garrel,Cloppenburg,1408,1000.000,,35,2026-06-03,524,Stromspeicher Garrel
+SEE969638882191,Giesen,31180,Giesen,Hildesheim,1408,3000.000,,35,2025-12-23,524,171-BESS Emmerke
+SEE914931988897,Hagen im Bremischen,27628,Hagen,Cuxhaven,1408,3207.000,,31,,524,BESS Hagen i. Bremischen green flexibility
+SEE936876390009,Hambergen,27729,Hambergen,Osterholz,1408,2000.000,,35,2026-03-26,524,Speicher Hambergen - P21-149 - Inn23-2/033 - 2.000 kW
+SEE905368115697,Hannover,30177,Hannover,Region Hannover,1408,1200.000,,31,,524,BESS Hannover Am Listholze Ladepark
+SEE911506809021,Hannover,30625,Hannover,Region Hannover,1408,4000.000,,35,2026-08-27,524,PASM Großspeicher Hannover II (ZTT)
+SEE911749533608,Hannover,30419,Hannover,Region Hannover,1408,3440.000,,35,2026-05-08,524,BESS VWK Hannover
+SEE920332685334,Hannover,30625,Hannover,Region Hannover,1408,5400.000,,35,2025-08-29,524,PASM Großspeicher Hannover I (Intillion)
+SEE953605889740,Hannover,30419,Hannover,Region Hannover,1408,14000.000,,35,2017-06-28,524,Batteriespeicher Herrenhausen
+SEE957999997296,Hannover,30419,Hannover,Region Hannover,1408,1600.000,,35,2017-06-19,524,Speicherbatterie
+SEE966514154441,Hannover,30629,Hannover,Region Hannover,1408,22396.000,,31,,524,Batteriespeicher
+SEE933438588133,Haren (Ems),49733,Haren,Emsland,1408,4000.000,,35,2023-11-16,524,CEC Haren Batteriespeicher
+SEE965716340416,Hassel (Weser),27324,Hassel,Nienburg (Weser),1408,5015.000,,31,,524,BESS PV-Hassel II
+SEE918241145889,Hilgermissen,27318,Hilgermissen,Nienburg (Weser),1408,146500.000,,31,,524,Kyon-56 Battery Storage
+SEE993386073921,Hodenhagen,29693,Hodenhagen,Heidekreis,1408,1250.000,,31,,524,Speicher-Hodenhagen-Inno
+SEE912072613890,Holdorf,49451,Holdorf,Vechta,1408,3026.000,,31,,524,BEE - BESS Holdorf
+SEE914778775773,Kalefeld,37589,Kalefeld,Northeim,1408,1000.000,,35,2019-06-12,524,Batteriespeicher ECH
+SEE989486448332,Kirchlinteln,27308,Kirchlinteln,Verden,1408,2400.000,,31,,524,Stromspeicher
+SEE921178934358,Kluse,26892,Kluse,Emsland,1408,1800.000,,31,,524,Speicher_2
+SEE952658604393,Kluse,26892,Kluse,Emsland,1408,1800.000,,31,,524,Speicher_3
+SEE946170879926,Kutenholz,27449,Kutenholz,Stade,1408,1000.000,,31,,524,Speicher-Kutenholz2730
+SEE903381038559,Lachendorf,29331,Lachendorf,Celle,1408,2000.000,,31,,524,HB - Lachendorf Im Bulloh - BESS
+SEE902226350702,Leer (Ostfriesland),26789,Leer,Leer,1408,15360.000,,35,2026-04-15,524,BESS Leer Nord
+SEE969990307462,Leer (Ostfriesland),26789,Leer,Leer,1408,2400.000,,31,,524,Solarpark Leer
+SEE970085795354,Leer (Ostfriesland),26789,Leer,Leer,1408,1927.000,,31,,524,BESS Nüttermoor GC Dev
+SEE989130828251,Leer (Ostfriesland),26789,Leer,Leer,1408,3840.000,,35,2026-03-25,524,BESS Leer
+SEE923938493709,Lehrte,31275,Lehrte,Region Hannover,1408,44792.000,,31,,524,enercity BESS Lehrte-Ahlten 1
+SEE911221311663,Lemförde,49448,Lemförde,Diepholz,1408,9500.000,,31,,524,FIT Lemförde Energy Storage
+SEE979885315311,Lemwerder,27809,Lemwerder,Wesermarsch,1408,6900.000,,35,2024-08-06,524,Lemwerder 1 Speicher
+SEE966705363867,Lindern (Oldenburg),49699,Lindern,Cloppenburg,1408,3207.000,,31,,524,BESS Lindern green flexibility
+SEE905843309764,Lingen (Ems),49808,Lingen,Emsland,1408,45000.000,,35,2022-12-14,524,Batteriespeicher Emsland
+SEE928826116319,Lingen (Ems),49811,Lingen,Emsland,1408,1500.000,,31,,524,W＆L Batterie XIII eGbR 3096kWh
+SEE960369932407,Lingen (Ems),49809,Lingen,Emsland,1408,2500.000,,35,2025-12-10,524,Quantum-Batterie-Lingen
+SEE901468017442,Lohne (Oldenburg),49393,Lohne,Vechta,1408,5500.000,,35,2026-12-15,524,Batteriespeicher-Henke
+SEE915122006536,Löningen,49624,Löningen,Cloppenburg,1408,1760.000,,35,2025-10-07,524,Energiehaus
+SEE909161779919,Lüchow (Wendland),29439,Lüchow,Lüchow-Dannenberg,1408,5000.000,,31,,524,Grünstrom Lüchow
+SEE934820969967,Marxen,21439,Marxen,Harburg,1408,7522.000,,31,,524,Solarpark Marxen Nord BESS
+SEE950221894677,Marxen,21439,Marxen,Harburg,1408,2507.000,,31,,524,Marxen Süd BESS
+SEE904833559837,Melle,49328,Melle,Osnabrück,1408,3600.000,,31,,524,BESS-Krukum
+SEE906030854920,Melle,49328,Melle,Osnabrück,1408,3158.000,,31,,524,BESS Melle - Bennien
+SEE910893448493,Melle,49326,Melle,Osnabrück,1408,3158.000,,31,,524,BESS Melle - Dratum
+SEE926722858333,Melle,49328,Melle,Osnabrück,1408,3158.000,,31,,524,BESS Melle - Krukum
+SEE952462461816,Melle,49324,Melle,Osnabrück,1408,3125.000,,31,,524,BESS Westerhausen
+SEE993332638914,Melle,49328,Melle,Osnabrück,1408,3060.000,,31,,524,BESS-Bennien
+SEE952410839506,Meppen,49716,Meppen,Emsland,1408,2100.000,,31,,524,Meppen Speicher
+SEE958556695877,Meppen,49716,Meppen,Emsland,1408,1250.000,,31,,524,Schulte_2570kWh_Grünstrom 2026
+SEE976352702957,Munster,29614,Soltau,Heidekreis,1408,17250.000,,35,2026-03-12,524,trlyr 9
+SEE915128106834,Neuenkirchen,29643,Neuenkirchen,Heidekreis,1408,1080.000,,35,2026-10-16,524,Speicher Jacobs 3
+SEE922530714588,Neuenkirchen,29643,Neuenkirchen,Heidekreis,1408,1080.000,,35,2026-10-16,524,Speicher Jacobs 4
+SEE938908851014,Neuenkirchen,29643,Neuenkirchen,Heidekreis,1408,1620.000,,35,2026-10-16,524,Speicher Jacobs 1
+SEE977007067421,Neuenkirchen,29643,Neuenkirchen,Heidekreis,1408,1620.000,,35,2026-10-16,524,Speicher Jacobs 2
+SEE936688825393,Nörten-Hardenberg,37176,Nörten-Hardenberg,Northeim,1408,3450.000,,31,,524,BESS Parensen
+SEE903925095949,Oldendorf (Luhe),21385,Oldendorf,Lüneburg,1408,56406.000,,35,2026-08-05,524,BESS Wetzen
+SEE958767120144,Oldendorf (Luhe),21385,Oldendorf,Lüneburg,1408,6000.000,,31,,524,Batteriespeicher Dehnsen - Wohlenbüttel
+SEE900913716572,Osnabrück,49086,Osnabrück,Osnabrück,1408,15000.000,,31,,524,trlyr 17
+SEE917849285607,Osnabrück,49076,Osnabrück,Osnabrück,1408,1140.000,,35,2025-09-24,524,Bohnenkamp - Speicher
+SEE938947590097,Osnabrück,49090,Osnabrück,Osnabrück,1408,1500.000,,31,,524,12001 OS-Dornierstr. Batterie
+SEE978218420135,Osterholz-Scharmbeck,27711,Osterholz-Scharmbeck,Osterholz,1408,1000.000,,35,2026-07-22,524,Batteriespeicher Hamme Energie
+SEE929118002006,Prinzhöfte,27243,Prinzhöfte,Oldenburg,1408,15000.000,,35,2026-06-04,524,Batteriespeicher Prinzhöfte
+SEE931278308010,Rastede,26180,Rastede,Ammerland,1408,1890.000,,31,,524,BESS Leuchtenburg
+SEE954258266537,Rastede,26180,Rastede,Ammerland,1408,1300.000,,31,,524,BESS Liethe
+SEE924492583332,Rinteln,31737,Rinteln,Schaumburg,1408,2500.000,,31,,524,"Eckel Energy GmbH ＆ Co. KG, Heisterbreite 2d, BESS-2,5MW-5MWh"
+SEE983807618602,Ronnenberg,30952,Ronnenberg,Region Hannover,1408,8400.000,,31,,524,Batteriespeicher
+SEE905084646239,Salzbergen,48499,Salzbergen,Emsland,1408,1100.000,,37,2021-04-09,524,BTC_PFL P09
+SEE905489670006,Salzbergen,48499,Salzbergen,Emsland,1408,1600.000,,37,2021-04-09,524,BTC_PFL P12
+SEE916777318425,Salzbergen,48499,Salzbergen,Emsland,1408,2000.000,,37,2021-04-09,524,BTC_PFL P11
+SEE924136070563,Salzbergen,48499,Salzbergen,Emsland,1408,2500.000,,31,,524,VENDO SOLAR BESS Salzbergen 1
+SEE924453683989,Salzbergen,48499,Salzbergen,Emsland,1408,1000.000,,37,2021-04-09,524,BTC_PFL P08
+SEE931933693093,Salzbergen,48499,Salzbergen,Emsland,1408,1000.000,,37,2021-04-09,524,BTC_PFL P05
+SEE943821530731,Salzbergen,48499,Salzbergen,Emsland,1408,1000.000,,37,2021-04-09,524,BTC_PFL P10
+SEE995057442869,Salzbergen,48499,Salzbergen,Emsland,1408,5500.000,,31,,524,VENDO SOLAR Park Salzbergen ll Speicher
+SEE955042192971,Salzgitter,38239,Salzgitter,Salzgitter,1408,20000.000,,31,,524,PowerCenter Salzgitter 1
+SEE926607576437,Schöningen,38364,Schöningen,Helmstedt,1408,12000.000,,31,,524,SMAREG15 Schöningen
+SEE941395194939,Seevetal,21220,Seevetal,Harburg,1408,5014.000,,31,,524,Grünstromspeicher Ramelsloh
+SEE985966604366,Sottrum,27367,Sottrum,Rotenburg (Wümme),1408,4180.000,,35,2026-10-29,524,Sottrum_BESS
+SEE905648059437,Stadland,26935,Stadland,Wesermarsch,1408,1200.000,,31,,524,"Rodenkirchen 9 819/244, 897/243, 738/254"
+SEE908597546256,Stadland,26935,Stadland,Wesermarsch,1408,1200.000,,31,,524,"Rodenkirchen 9 246, 247, 644/207, 641/206, 820/245"
+SEE992238400885,Stadland,26935,Stadland,Wesermarsch,1408,4500.000,,31,,524,"Rodenkichen Flur 9 314/3, 315/3, 799/313, 321/1"
+SEE943735545166,Steinfeld (Oldenburg),49439,Steinfeld,Vechta,1408,1250.000,,31,,524,"Batteriespeicher 2,5MWh Rienshof 7 Halle1/2"
+SEE947238066944,Steinfeld (Oldenburg),49439,Steinfeld,Vechta,1408,1250.000,,31,,524,"Batteriespeicher 2,5MWh Kötterhof 4 Halle 14/15"
+SEE998771698055,Steinfeld (Oldenburg),49439,Steinfeld,Vechta,1408,1000.000,,31,,524,Speicher Rouen Kamp
+SEE949378477086,Suderburg,29556,Suderburg,Uelzen,1408,15000.000,,31,,524,BESS Suderburg
+SEE921274103399,Tiste,27419,Tiste,Rotenburg (Wümme),1408,3799.920,,35,2026-05-04,524,Tiste BESS
+SEE978334406730,Tiste,27419,Tiste,Rotenburg (Wümme),1408,3800.000,,35,2026-05-04,524,Tiste BESS 2
+SEE993715624916,Tiste,27419,Tiste,Rotenburg (Wümme),1408,3800.000,,35,2026-05-04,524,Tiste BESS 3
+SEE900552012332,Twist,49767,Twist,Emsland,1408,3500.000,,31,,524,Speicher
+SEE995932207538,Uplengen,26670,Uplengen,Leer,1408,3600.000,,31,,524,Batteriespeicher
+SEE935506652999,Varel,26316,Varel,Friesland,1408,11900.000,,35,2018-05-31,524,Energiewende-Speicher
+SEE945446768476,Verden (Aller),27283,Verden,Verden,1408,1800.000,,35,2026-05-07,524,Walle Speicher
+SEE973320703091,Verden (Aller),27283,Verden,Verden,1408,4600.000,,35,2026-04-15,524,BESS 2 AssetCo_Standort Verden
+SEE943914294755,Visbek,49429,Visbek,Vechta,1408,15000.000,,35,2026-12-01,524,BESS_Visbek
+SEE999239610039,Visbek,49429,Visbek,Vechta,1408,20190.000,,35,2026-05-18,524,trlyr 8
+SEE978807761250,Vordorf,38533,Vordorf,Gifhorn,1408,6900.000,,35,2026-10-14,524,Icecreek Energy Vordorf
+SEE924386471219,Walsrode,29664,Walsrode,Heidekreis,1408,5015.000,,31,,524,BESS Schneeheide
+SEE944489514293,Walsrode,29664,Walsrode,Heidekreis,1408,5015.000,,31,,524,BESS Elbenhorst
+SEE986391975526,Walsrode,29664,Walsrode,Heidekreis,1408,5015.000,,31,,524,BESS Eichberg-Lindenberg
+SEE991026048377,Walsrode,29664,Walsrode,Heidekreis,1408,5015.000,,31,,524,BESS Schneeheide 2
+SEE968860612095,Weener,26826,Weener,Leer,1408,20700.000,,35,2026-10-26,524,Ems
+SEE997145078134,Westerstede,26655,Westerstede,Ammerland,1408,20190.000,,35,2026-12-01,524,trlyr23 Westerstede BESS
+SEE923582924185,Wielen,49847,Wielen,Grafschaft Bentheim,1408,1430.000,,35,2026-05-27,524,Speicher Wielen E.M.S. Storage 1
+SEE932460525246,Wildeshausen,27793,Wildeshausen,Oldenburg,1408,1090.000,,35,2025-01-29,524,Aldrup Speicher
+SEE905976745989,Wittmund,26409,Wittmund,Wittmund,1408,17000.000,,31,,524,S4 Energy Burhafe
+SEE958870161591,Wolfsburg,38444,Wolfsburg,Wolfsburg,1408,1250.000,,31,,524,BESS_BG16
+SEE921637592464,Wrestedt,29559,Wrestedt,Uelzen,1408,13170.000,,35,2026-07-15,524,trlyr 31
+SEE948862230381,Aachen,52068,Aachen,Städteregion Aachen,1409,5410.000,,35,2016-08-17,524,ISEA - M5BAT
+SEE910553305739,Ahaus,48683,Ahaus,Borken,1409,5000.000,,31,,524,"Batteriespeicher, Liekfor 4 - 5"
+SEE932767863119,Ahaus,48683,Ahaus,Borken,1409,4800.000,,31,,524,BESS_Power
+SEE935265523462,Ahaus,48683,Ahaus,Borken,1409,1100.000,,31,,524,10 MWh PV-Speicher Deponie Ahaus-Alstätte II
+SEE961970583651,Ahaus,48683,Ahaus,Borken,1409,4800.000,,31,,524,B.E.S.S. Am Bahndamm GmbH
+SEE967978039572,Ahaus,48683,Ahaus,Borken,1409,7500.000,,31,,524,"Batteriespeicher ,Liekfor 1-3"
+SEE977619317907,Ahaus,48683,Ahaus,Borken,1409,3000.000,,35,2026-06-24,524,Energiespeicher Siemensstraße 27-29
+SEE964350235539,Ahlen,59227,Ahlen,Warendorf,1409,1656.000,,35,2026-01-15,524,BESS Freifläche Reflex
+SEE930850021972,Aldenhoven,52457,Aldenhoven,Düren,1409,5300.000,,31,,524,PV AH Nord Stromspeicher
+SEE940680212853,Alsdorf,52477,Alsdorf,Städteregion Aachen,1409,9600.000,,35,2025-11-27,524,Icecreek Energy Alsdorf
+SEE947277245362,Altena,58762,Altena,Märkischer Kreis,1409,2500.000,,31,,524,BESS Altena
+SEE994964655898,Altenberge,48341,Altenberge,Steinfurt,1409,25000.000,,35,2026-11-30,524,Attic-Speicher
+SEE943622225836,Arnsberg,59821,Arnsberg,Hochsauerlandkreis,1409,8280.000,,35,2025-12-11,524,Kyon-29 Battery Storage
+SEE914458006289,Bad Driburg,33014,Bad Driburg,Höxter,1409,1400.000,,31,,524,Speicher Solarpark Langeland 1
+SEE971577023283,Bad Driburg,33014,Bad Driburg,Höxter,1409,1400.000,,31,,524,Speicher Solarpark Langeland 2
+SEE935402970630,Bad Salzuflen,32107,Bad Salzuflen,Lippe,1409,1200.000,,31,,524,Gartenhaus Speicher
+SEE903542702305,Bad Wünnenberg,33181,Bad Wünnenberg,Paderborn,1409,4800.000,,31,,524,Bad Wünnenberg 3 Speicher
+SEE949021236992,Bad Wünnenberg,33181,Bad Wünnenberg,Paderborn,1409,2185.000,,31,,524,Batteriespeicher Nonnenbreite
+SEE966521903452,Bad Wünnenberg,33181,Bad Wünnenberg,Paderborn,1409,10000.000,,31,,524,BESS UW Vierlinden
+SEE994736612838,Bad Wünnenberg,33181,Bad Wünnenberg,Paderborn,1409,6700.000,,31,,524,Bad Wünnenberg Speicher
+SEE908542160315,Bielefeld,33609,Bielefeld,Bielefeld,1409,1500.000,,35,2025-12-11,524,10015 Bielefeld-Batterie
+SEE937392636725,Bielefeld,33729,Bielefeld,Bielefeld,1409,9200.000,,31,,524,Batteriespeicher SWB
+SEE996118429669,Blomberg,32825,Blomberg,Lippe,1409,1000.000,,35,2023-09-01,524,Stromspeicher AES Park 1
+SEE938534551104,Bocholt,46395,Bocholt,Borken,1409,1125.000,,35,2016-12-20,524,Bocholt Speicher
+SEE983656620030,Bocholt,46397,Bocholt,Borken,1409,2500.000,,31,,524,PV Garage II
+SEE994583530330,Bochum,44803,Bochum,Bochum,1409,2036.730,,35,2026-07-01,524,CATL EMS PZ Bochum
+SEE901301865483,Borken,46325,Borken,Borken,1409,21800.000,,31,,524,SpeicherWerk Münsterland - BESS Borken
+SEE998348927175,Borken,46325,Borken,Borken,1409,5000.000,,31,,524,10 MWh Speicher Deponie Borken-Hoxfeld
+SEE906903701511,Brilon,59929,Brilon,Hochsauerlandkreis,1409,1500.000,,35,2017-06-21,524,Hybridspeicher Werk Süd
+SEE967119422706,Brilon,59929,Brilon,Hochsauerlandkreis,1409,102960.000,,31,,524,Kyon-51 Battery Storage
+SEE954576589264,Coesfeld,48653,Coesfeld,Coesfeld,1409,1200.000,,31,,524,QWB COE Batterie groß
+SEE985364294466,Coesfeld,48653,Coesfeld,Coesfeld,1409,21800.000,,31,,524,SpeicherWerk Münsterland - BESS Coesfeld
+SEE914862084439,Dahlem,53949,Dahlem,Euskirchen,1409,48570.000,,35,2026-10-22,524,Kyon-38 Battery Storage Ost
+SEE989748439733,Dahlem,53949,Dahlem,Euskirchen,1409,51430.000,,35,2026-10-16,524,Kyon-38 Battery Storage West
+SEE949643678873,Delbrück,33129,Delbrück,Paderborn,1409,2400.000,,31,,524,"Graustromspeicher Autmaring 2,4MW/5,0MWh"
+SEE914313759794,Dinslaken,46535,Dinslaken,Wesel,1409,6960.000,,35,2025-11-06,524,Batteriespeicher am DHE Dinslaken
+SEE958765101657,Dortmund,44329,Dortmund,Dortmund,1409,1400.000,,31,,524,Speicher Nordost
+SEE933229902513,Duisburg,47138,Duisburg,Duisburg,1409,1500.000,,35,2025-04-22,524,DGT-Batteriespeicher
+SEE940247257266,Duisburg,47053,Duisburg,Duisburg,1409,13720.000,,31,,524,BESS Duisburg HW Mitte
+SEE940654841652,Duisburg,47179,Duisburg,Duisburg,1409,47000.000,,31,,524,SGE Duisburg-Walsum
+SEE964940893804,Duisburg,47179,Duisburg,Duisburg,1409,15000.000,,35,2016-09-30,524,GBS KW Walsum
+SEE969991516696,Duisburg,47239,Duisburg,Duisburg,1409,2300.000,,31,,524,Plug-in solar Battery
+SEE987644892089,Duisburg,47239,Duisburg,Duisburg,1409,2300.000,,31,,524,Plug-in Solar Battery
+SEE972107201331,Düren,52382,Niederzier,Düren,1409,4060.000,,35,2024-07-10,524,Batterie Hambach I
+SEE910977344703,Düsseldorf,40549,Düsseldorf,Düsseldorf,1409,10000.000,,31,,524,Batteriespeicher Wiesenstraße
+SEE920372088966,Düsseldorf,40474,Düsseldorf,Düsseldorf,1409,1000.000,,35,2024-07-30,524,Batteriespeicher H8
+SEE921117533901,Ennepetal,58256,Ennepetal,Ennepe-Ruhr-Kreis,1409,2200.000,,35,2024-05-07,524,Batteriespeicher SJM
+SEE968450339340,Ennigerloh,59320,Ennigerloh,Warendorf,1409,13800.000,,35,2026-07-26,524,green flexibility BESS Ennigerloh GmbH
+SEE906829671271,Erkelenz,41812,Erkelenz,Heinsberg,1409,2850.000,,31,,524,EnerGrid Stabilizer 301 GmbH
+SEE972894381872,Eslohe (Sauerland),59889,Eslohe,Hochsauerlandkreis,1409,2500.000,,38,2014-05-22,524,Homert 01
+SEE979298824578,Euskirchen,53881,Euskirchen,Euskirchen,1409,3509.000,,35,2024-08-09,524,ABO Wind Batterie Euskirchen
+SEE998770854599,Euskirchen,53881,Euskirchen,Euskirchen,1409,2194.000,,31,,524,ABO Energy Batterie Euenheim
+SEE921862229227,Finnentrop,57413,Finnentrop,Olpe,1409,69000.000,,35,2019-05-20,1537,Pumpspeicherwerk Rönkhausen PSW2
+SEE927168175756,Finnentrop,57413,Finnentrop,Olpe,1409,69000.000,,35,2019-04-25,1537,Pumpspeicherwerk Rönkhausen PSW1
+SEE950744996919,Fröndenberg/Ruhr,58730,Fröndenberg,Unna,1409,1005.000,,31,,524,Fröndenberg
+SEE905313178647,Gelsenkirchen,45888,Gelsenkirchen,Gelsenkirchen,1409,5000.000,,31,,524,BESS Gelsenkirchen
+SEE911460763506,Gescher,48712,Gescher,Borken,1409,5080.000,,31,,524,PV-Anlage MBA 2.000 kW
+SEE958987163693,Greven,48268,Greven,Steinfurt,1409,2400.000,,31,,524,BESS Greven CBS19 - 5MWh
+SEE911454349471,Grevenbroich,50181,Bedburg,Rhein-Kreis Neuss,1409,6500.000,,35,2023-06-13,524,Batteriespeicher Garzweiler
+SEE934842271741,Grevenbroich,50181,Bedburg,Rhein-Kreis Neuss,1409,4050.000,,35,2023-09-01,524,Batteriespeicher Jackerath
+SEE979595639073,Grevenbroich,41515,Grevenbroich,Rhein-Kreis Neuss,1409,3000.000,,35,2024-12-20,524,BESS-1-Speira-GV
+SEE993116568932,Grevenbroich,41517,Grevenbroich,Rhein-Kreis Neuss,1409,99000.000,,35,2025-02-13,524,Batteriespeicher Neurath
+SEE910664388980,Gronau (Westf.),48599,Gronau,Borken,1409,1540.000,,31,,524,Stromspeicher Gronau
+SEE913265695471,Gronau (Westf.),48599,Gronau,Borken,1409,1890.000,,35,2020-12-17,524,Batteriespeicher
+SEE928595720434,Gronau (Westf.),48599,Gronau,Borken,1409,5000.000,,35,2026-11-30,524,PV Epe Batt
+SEE937899699452,Gronau (Westf.),48599,Gronau,Borken,1409,3000.000,,35,2026-07-22,524,Energiespeicher Büssingstraße 3
+SEE941589856735,Gronau (Westf.),48599,Gronau,Borken,1409,2175.000,,35,2025-03-17,524,URENCO-Battery II
+SEE968182451303,Gronau (Westf.),48599,Gronau,Borken,1409,4800.000,,31,,524,Batterie Borgwardstraße
+SEE990608461238,Gronau (Westf.),48599,Gronau,Borken,1409,3600.000,,31,,524,Stromspeicher Ahaus
+SEE997440194782,Gronau (Westf.),48599,Gronau,Borken,1409,2175.000,,35,2025-03-17,524,URENCO-Battery I
+SEE970739303881,Haan,42781,Haan,Mettmann,1409,1000.000,,31,,524,Anker solox 2
+SEE939735350800,Hallenberg,59969,Hallenberg,Hochsauerlandkreis,1409,1102.200,,35,2026-05-21,524,Containerspeicher
+SEE937323311493,Haltern am See,45721,Haltern am See,Recklinghausen,1409,7500.000,,31,,524,BESS HAL
+SEE916532936024,Hamm,59071,Hamm,Hamm,1409,174240.000,,35,2024-12-28,524,Batteriespeicher Westfalen 1
+SEE965131234796,Hamm,59071,Hamm,Hamm,1409,538000.000,,31,,524,Batteriespeicher Westfalen 3
+SEE978423585698,Hamm,59073,Hamm,Hamm,1409,15456.000,,35,2026-10-23,524,BESS UW Heessen
+SEE996473877501,Hamm,59071,Hamm,Hamm,1409,76000.000,,31,,524,Batteriespeicher Westfalen 2
+SEE903396316604,Hamminkeln,46499,Hamminkeln,Wesel,1409,2822.140,,31,,524,"Hamminkeln BESS 5,3 MWh"
+SEE907315793415,Hamminkeln,46499,Hamminkeln,Wesel,1409,12420.000,,31,,524,Kyon-50 Battery Storage
+SEE967965906245,Hamminkeln,46499,Hamminkeln,Wesel,1409,2500.000,,31,,524,Grünstrom 2027
+SEE987087313639,Heiden,46359,Heiden,Borken,1409,4472.000,,31,,524,Solarpark Heiden GmbH ＆ Co. KG Batterie
+SEE987800479291,Heiden,46359,Heiden,Borken,1409,1788.000,,31,,524,SolaRE 14 BESS
+SEE911836897996,Herdecke,58313,Herdecke,Ennepe-Ruhr-Kreis,1409,6250.000,,35,2017-07-06,524,Batteriespeicher Herdecke
+SEE925333539921,Herdecke,58313,Herdecke,Ennepe-Ruhr-Kreis,1409,176900.000,,35,1989-08-08,1537,Koepchenwerk Bl.
+SEE935147494255,Herdecke,58313,Herdecke,Ennepe-Ruhr-Kreis,1409,6080.000,,35,2021-12-15,524,Batteriespeicher Herdecke 2
+SEE971138728251,Herne,44653,Herne,Herne,1409,15000.000,,35,2016-08-28,524,GBS KW Herne
+SEE906612035617,Herzebrock-Clarholz,33442,Herzebrock-Clarholz,Gütersloh,1409,9642.000,,31,,524,BESS Herzebrock-Clarholz green flexibility
+SEE916672472888,Hövelhof,33161,Hövelhof,Paderborn,1409,5016.000,,31,,524,Speicher
+SEE989838241833,Höxter,37671,Höxter,Höxter,1409,65000.000,,31,,524,Battery Park Höxter 1
+SEE999242351424,Höxter,37671,Höxter,Höxter,1409,65000.000,,31,,524,Battery Park Höxter 2
+SEE977231455070,Inden,52459,Inden,Düren,1409,4800.000,,35,2022-12-19,524,Batteriespeicher Inden
+SEE975681378666,Iserlohn,58640,Iserlohn,Märkischer Kreis,1409,1000.000,,31,,524,Iserlohn 1
+SEE949646756097,Jülich,52428,Jülich,Düren,1409,1050.000,,35,2022-04-28,524,FZJ_BATA_10.55
+SEE919156361111,Kaarst,41564,Kaarst,Rhein-Kreis Neuss,1409,2500.000,,31,,524,Anker SOLIX Solarbank 4 Pro
+SEE934240114695,Kempen,47906,Kempen,Viersen,1409,2500.000,,31,,524,HKW - Batteriespeicher
+SEE968876748832,Kerpen,50170,Kerpen,Rhein-Erft-Kreis,1409,40000.000,,35,2026-10-21,524,BESS Manheimer Bucht 1
+SEE967278907212,Kevelaer,47623,Kevelaer,Kleve,1409,3000.000,,35,2026-10-01,524,Triakku 15MwH
+SEE908743126042,Krefeld,47807,Krefeld,Krefeld,1409,4500.000,,38,2022-01-01,524,Outokumpu Krefeld Bat
+SEE931085588599,Krefeld,47829,Krefeld,Krefeld,1409,5400.000,,31,,524,Evciler
+SEE910544470446,Lemgo,32657,Lemgo,Lippe,1409,2500.000,,31,,524,LE16-BESS HKWM
+SEE995391328058,Lemgo,32657,Lemgo,Lippe,1409,4000.000,,31,,524,LE16-BESS HKWW
+SEE936168777976,Lengerich,49525,Lengerich,Steinfurt,1409,3850.000,,31,,524,Batteriespeicher Lengerich
+SEE953827140490,Lengerich,49525,Lengerich,Steinfurt,1409,3500.000,,31,,524,Batteriespeicher Lengerich
+SEE909673883074,Leopoldshöhe,33818,Leopoldshöhe,Lippe,1409,81000.000,,31,,524,BESS 56 MW Leopoldshöhe
+SEE983465356113,Leverkusen,51381,Leverkusen,Leverkusen,1409,1820.000,,31,,524,Balkonkraftwerki
+SEE942088999749,Lichtenau,33165,Lichtenau,Paderborn,1409,1995.000,,31,,524,Batteriespeicher 2
+SEE948271408364,Lichtenau,33165,Lichtenau,Paderborn,1409,5000.000,,31,,524,BESS 1 (HK05)
+SEE972333733354,Lichtenau,33165,Lichtenau,Paderborn,1409,5000.000,,31,,524,BESS 2 (HK16)
+SEE936169021900,Lübbecke,32312,Lübbecke,Minden-Lübbecke,1409,1200.000,,35,2026-12-16,524,Graustrom Speicher Siebe GbR
+SEE943674816761,Lübbecke,32312,Lübbecke,Minden-Lübbecke,1409,1668.000,,31,,524,BESS Stukendamm
+SEE905490507995,Lünen,44536,Lünen,Unna,1409,11920.000,,35,2016-12-01,524,Q_ESS_Luenen
+SEE951231225499,Marsberg,34431,Marsberg,Hochsauerlandkreis,1409,5500.000,,31,,524,Energie Speicher Am Ladepark
+SEE984846961674,Medebach,59964,Medebach,Hochsauerlandkreis,1409,1056.000,,35,2025-09-01,524,Speicher I
+SEE997717393634,Medebach,59964,Medebach,Hochsauerlandkreis,1409,1408.000,,35,2025-09-01,524,Speicher II
+SEE921222366043,Metelen,48629,Metelen,Steinfurt,1409,92500.000,,35,2026-03-10,524,Batteriepark Metelen
+SEE956781791142,Mettingen,49497,Mettingen,Steinfurt,1409,6757.000,,35,2026-04-22,524,Batteriespeicher 1 Mettingen
+SEE992160397383,Mülheim an der Ruhr,45478,Mülheim,Mülheim an der Ruhr,1409,3800.000,,35,2023-11-15,524,BESS MLH R (Batteriespeicher)
+SEE920936216545,Münster,48155,Münster,Münster,1409,1000.000,,35,2024-04-24,524,PASM Großspeicher Münster I (Pixii)
+SEE946181938582,Münster,48155,Münster,Münster,1409,1000.000,,35,2025-10-13,524,PASM Großspeicher Münster IV (Intillion)
+SEE979816060938,Münster,48155,Münster,Münster,1409,1000.000,,35,2025-10-13,524,PASM Großspeicher Münster III (Pixii)
+SEE990187259363,Münster,48155,Münster,Münster,1409,16000.000,,31,,524,Batterie Hansapark
+SEE995958908020,Münster,48155,Münster,Münster,1409,1000.000,,35,2024-04-24,524,PASM Großspeicher Münster II (Intillion)
+SEE998407246025,Münster,48153,Münster,Münster,1409,5000.000,,31,,524,Batteriespeicher-Park Münster
+SEE964360360290,Neukirchen-Vluyn,47506,Neukirchen-Vluyn,Wesel,1409,1775.000,,31,,524,Solarpark Lorfeld Batteriespeicher
+SEE999213255034,Niederkassel,53859,Niederkassel,Rhein-Sieg-Kreis,1409,1998.000,,35,2025-10-01,524,PV LEMO Batterie
+SEE926114931811,Niederzier,52382,Niederzier,Düren,1409,236000.000,,31,,524,Batteriespeicher Hambach 1
+SEE933255558609,Olsberg,59939,Olsberg,Hochsauerlandkreis,1409,4780.000,,31,,524,Batteriespeicher
+SEE974247615207,Overath,51491,Overath,Rheinisch-Bergischer Kreis,1409,20000.000,,31,,524,PV-Batteriespeicher Overath 1
+SEE935103691353,Paderborn,33104,Paderborn,Paderborn,1409,1584.000,,35,2025-03-26,524,PB PV 12 Speicher
+SEE905513563830,Remscheid,42899,Remscheid,Remscheid,1409,5150.000,,35,2026-09-21,524,BESS Remscheid Luckhausen
+SEE916184127917,Rhede,46414,Rhede,Borken,1409,2500.000,,31,,524,Fenecon
+SEE963460954484,Rhede,46414,Rhede,Borken,1409,1500.000,,35,2026-04-16,524,Fenecon XL
+SEE967192036005,Rhede,46414,Rhede,Borken,1409,1500.000,,31,,524,Tesvolt
+SEE971500541730,Rommerskirchen,41569,Rommerskirchen,Rhein-Kreis Neuss,1409,1000.000,,31,,524,Batteriespeicher SOLAX Trene 2x500kW / 2.088kWh
+SEE952842995702,Salzkotten,33154,Salzkotten,Paderborn,1409,2508.000,,31,,524,Salzkotten - Speicher
+SEE922384974459,Schloß Holte-Stukenbrock,33758,Schloß Holte-Stukenbrock,Gütersloh,1409,2400.000,,35,2026-12-01,524,Logistikzentrum CPS ES-2.4MW
+SEE932296398847,Senden,48308,Senden,Coesfeld,1409,1500.000,,31,,524,Batteriespeicher 2
+SEE936077652739,Senden,48308,Senden,Coesfeld,1409,1500.000,,31,,524,Batteriespeicher
+SEE972613604428,Sonsbeck,47665,Sonsbeck,Wesel,1409,1235.000,,31,,524,Solarpark Sonsbeck Batteriespeicher
+SEE954162911738,Sprockhövel,45549,Sprockhövel,Ennepe-Ruhr-Kreis,1409,3750.000,,31,,524,BEE - BESS Haßlinghausen
+SEE911529308662,Stadtlohn,48703,Stadtlohn,Borken,1409,1400.000,,35,2026-06-01,524,"Speicher Krumbeck 3,01MWh"
+SEE974647993905,Stadtlohn,48703,Stadtlohn,Borken,1409,1000.000,,35,2026-08-17,524,Speicher Porschestrasse 2044
+SEE929726183425,Verl,33415,Verl,Gütersloh,1409,6800.000,,31,,524,Verl Speicher
+SEE988779119416,Vreden,48691,Vreden,Borken,1409,2000.000,,31,,524,Batteriespeicher
+SEE918678892851,Warendorf,48231,Warendorf,Warendorf,1409,3214.000,,31,,524,BESS Warendorf green flexibility
+SEE947652720293,Werdohl,58791,Werdohl,Märkischer Kreis,1409,2500.000,,35,2021-01-01,524,ESS_Tokai2_Elv
+SEE966091400436,Werdohl,58791,Werdohl,Märkischer Kreis,1409,17080.000,,35,2017-07-01,524,Q_ESS_Elverlingsen
+SEE991219389751,Werne,59368,Werne,Unna,1409,1750.000,,31,,524,Speicher Werne - P23-335
+SEE990823623190,Westerkappeln,49492,Westerkappeln,Steinfurt,1409,6708.000,,31,,524,EA-1724073 Westerkappeln Velpe
+SEE979355944249,Wetter (Ruhr),58300,Wetter,Ennepe-Ruhr-Kreis,1409,1900.000,,31,,524,Batteriespeicher
+SEE932726048786,Witten,58453,Witten,Ennepe-Ruhr-Kreis,1409,2500.000,,31,,524,Böhmer BESS 1
+SEE999140753016,Wuppertal,42115,Wuppertal,Wuppertal,1409,6800.000,,35,2026-05-29,524,BESS Wuppertal Mettmannerstr.
+SEE985726527133,Wülfrath,42489,Wülfrath,Mettmann,1409,1600.000,,31,,524,Sonnenspeicher Düssel
+SEE912663584165,Alzey,55232,Alzey,Alzey-Worms,1410,5866.000,,31,,524,Batteriespeicher Alzey
+SEE967814999152,Alzey,55232,Alzey,Alzey-Worms,1410,2970.000,,35,2026-08-20,524,PamSun_Alzey_BESS
+SEE997135576251,Armsheim,55288,Armsheim,Alzey-Worms,1410,2500.000,,31,,524,"Batteriespeicher Armsheim - 2,5 MW"
+SEE956658777514,Badem,54657,Badem,Eifelkreis Bitburg-Prüm,1410,3010.000,,31,,524,Batteriespeicher Orsfeld II
+SEE968609335797,Badem,54657,Badem,Eifelkreis Bitburg-Prüm,1410,5250.000,,31,,524,Batteriespeicher Badem II
+SEE998123103299,Bornheim,76879,Bornheim,Südliche Weinstraße,1410,1250.000,,31,,524,Prüffeld
+SEE909817520346,Brandscheid,54608,Brandscheid,Eifelkreis Bitburg-Prüm,1410,2700.000,,37,2023-02-28,524,Speicher Brandscheid
+SEE924584980247,Deesen,56237,Deesen,Westerwaldkreis,1410,2004.000,,35,2026-03-26,524,PV-Batteriespeicher Deesen
+SEE960663719957,Dielkirchen,67811,Dielkirchen,Donnersbergkreis,1410,6450.000,,31,,524,Speicher Dielkirchen - P19-028 - Teil 3
+SEE939824003389,Dittelsheim-Heßloch,67596,Dittelsheim-Heßloch,Alzey-Worms,1410,2000.000,,31,,524,ABR908402394584
+SEE964441765907,Edesheim,67483,Edesheim,Südliche Weinstraße,1410,1900.000,,31,,524,Speicher 1 der Freiflächenanlage Deponie Edesheim
+SEE926245506438,Föhren,54343,Föhren,Trier-Saarburg,1410,20000.000,,35,2025-12-18,524,SEE_2025_4642_Föhren_BESS
+SEE945800150107,Gau-Heppenheim,55234,Gau-Heppenheim,Alzey-Worms,1410,2508.000,,31,,524,Gau-Heppenheim - Speicher
+SEE926013503096,Geisfeld,54413,Geisfeld,Trier-Saarburg,1410,6700.000,,31,,524,BESS Geisfeld
+SEE983207682227,Grafschaft,53501,Grafschaft,Ahrweiler,1410,12000.000,,31,,524,Speicher-Leimersdorf
+SEE983747598101,Grafschaft,53501,Grafschaft,Ahrweiler,1410,2556.000,,35,2026-11-19,524,Grafschaft - BESS
+SEE996279626716,Grafschaft,53501,Grafschaft,Ahrweiler,1410,8740.000,,31,,524,Stromspeicher
+SEE936603223174,Gusenburg,54413,Gusenburg,Trier-Saarburg,1410,5040.000,,31,,524,Batteriespeicher Gusenburg PV2
+SEE986241248909,Gusenburg,54413,Gusenburg,Trier-Saarburg,1410,2520.000,,31,,524,Batteriespeicher Gusenburg PV1
+SEE968425507361,Gödenroth,56290,Gödenroth,Rhein-Hunsrück-Kreis,1410,1250.000,,35,2018-05-28,524,Batteriespeicher Gödenroth II
+SEE995541369856,Gödenroth,56290,Gödenroth,Rhein-Hunsrück-Kreis,1410,1250.000,,35,2018-05-28,524,Batteriespeicher Gödenroth
+SEE971669294270,Hesweiler,56865,Hesweiler,Cochem-Zell,1410,12780.000,,35,2026-07-22,524,Hesweiler 1.1 Speicher
+SEE946354761283,Hungenroth,56281,Hungenroth,Rhein-Hunsrück-Kreis,1410,3629.730,,31,,524,BAT-HUNG-6020
+SEE978939069606,Hütschenhausen,66882,Hütschenhausen,Kaiserslautern,1410,5015.000,,35,2026-11-19,524,PIONEXT Batteriespeicher Solarpark Hütschenhausen
+SEE954718072821,Jettenbach,66887,Jettenbach,Kusel,1410,1250.000,,31,,524,Speicher zur FFPV-Anlage SHW Jettenbach
+SEE921054334586,Kandel,76870,Kandel,Germersheim,1410,4750.000,,31,,524,BESS Kandel
+SEE921529631929,Kettenheim,55234,Kettenheim,Alzey-Worms,1410,10000.000,,31,,524,Kettenheim BESS
+SEE993899268814,Kettig,56220,Kettig,Mayen-Koblenz,1410,50000.000,,31,,524,Batterie Weißenthurm-Kettig
+SEE905867758128,Kirn,55606,Kirn,Bad Kreuznach,1410,2500.000,,35,2024-09-11,524,"SIMONA BEES 2,5MW - Batteriespeicher"
+SEE903214443598,Korweiler,56288,Korweiler,Rhein-Hunsrück-Kreis,1410,2617.000,,31,,524,ABO Energy Solarpark Korweiler Batterie
+SEE986151559560,Kriegsfeld,67819,Kriegsfeld,Donnersbergkreis,1410,5040.000,,31,,524,BESS Kriegsfeld
+SEE959442677670,Lahr,56288,Lahr,Rhein-Hunsrück-Kreis,1410,1500.000,,35,2023-02-07,524,ABO Batterie Lahr
+SEE979508522409,Langenbach bei Kirburg,57520,Langenbach,Westerwaldkreis,1410,1400.000,,35,2025-05-22,524,Batteriespeicher Westerwälder Holzwerke GmbH
+SEE916100997907,Münchweiler an der Alsenz,67728,Münchweiler,Donnersbergkreis,1410,15000.000,,31,,524,Münchweiler BESS
+SEE950360832110,Oberhaid,56237,Oberhaid,Westerwaldkreis,1410,2000.000,,31,,524,BESS Oberhaid
+SEE947961086370,Ochtendung,56299,Ochtendung,Mayen-Koblenz,1410,3340.000,,31,,524,Grünstromspeicher Ochtendung Gewerbegebiet
+SEE950538001645,Schauren,56865,Schauren,Cochem-Zell,1410,3200.000,,31,,524,Schauren Speicher
+SEE939440269206,Schillingen,54429,Schillingen,Trier-Saarburg,1410,12400.000,,35,2026-12-18,524,142-4 Schillingen BESS
+SEE921131598108,Spangdahlem,54529,Spangdahlem,Eifelkreis Bitburg-Prüm,1410,15045.000,,35,2026-12-18,524,173-3 Spangdahlem (BESS)
+SEE944347555529,Walshausen,66484,Walshausen,Südwestpfalz,1410,2475.000,,35,2023-03-30,524,PV Walshausen
+SEE961677143219,Weingarten (Pfalz),67366,Weingarten,Germersheim,1410,100000.000,,31,,524,Kyon-65 Battery Storage
+SEE954185427155,Wilsecker,54655,Wilsecker,Eifelkreis Bitburg-Prüm,1410,4025.000,,31,,524,Batteriespeicher Wilsecker II
+SEE994340102589,Wilsecker,54655,Wilsecker,Eifelkreis Bitburg-Prüm,1410,3500.000,,31,,524,Speicher BAB60
+SEE991482064027,Winterbach (Pfalz),66484,Winterbach,Südwestpfalz,1410,4000.000,,31,,524,Speicher Winterbach (RLP) - P22-252
+SEE924650789750,Wittlich,54516,Wittlich,Bernkastel-Wittlich,1410,4600.000,,35,2026-10-21,524,Stromspeicher_Oetker
+SEE933642768734,Wittlich,54516,Wittlich,Bernkastel-Wittlich,1410,103350.000,,31,,524,ECO POWER FOUR B
+SEE963590578451,Wittlich,54516,Wittlich,Bernkastel-Wittlich,1410,103350.000,,31,,524,ECO POWER FOUR C
+SEE982668250747,Wittlich,54516,Wittlich,Bernkastel-Wittlich,1410,103350.000,,31,,524,ECO POWER FOUR A
+SEE954066913074,Worms,67547,Worms,Worms,1410,30000.000,,35,2026-01-29,524,Batteriespeicher-Park Worms
+SEE991479439890,Worms,67547,Worms,Worms,1410,10545.000,,31,,524,BESS Kirschgartenweg 1
+SEE969950759881,Wörrstadt,55286,Wörrstadt,Alzey-Worms,1410,10000.000,,31,,524,SE_BESS_Wörrstadt_6427
+SEE976819828787,Wörrstadt,55286,Wörrstadt,Alzey-Worms,1410,5200.000,,35,2026-11-25,524,VENSTORE
+SEE984190254156,Zell (Mosel),56856,Zell,Cochem-Zell,1410,12780.000,,35,2026-06-17,524,Zell 1.1 Speicher
+SEE999714255243,Aasbüttel,25560,Aasbüttel,Steinburg,1411,10224.000,,35,2026-07-15,524,Aasbüttel Speicher
+SEE937976380952,Achterwehr,24239,Achterwehr,Rendsburg-Eckernförde,1411,6840.000,,31,,524,Schönwohld - Speicher
+SEE945537657887,Arpsdorf,24634,Arpsdorf,Rendsburg-Eckernförde,1411,3100.000,,31,,524,Arpsdorf 2 Speicher
+SEE939905669121,Barnitz,23858,Barnitz,Stormarn,1411,1016.000,,31,,524,PV-Speicher Benstaben
+SEE960951557490,Bokholt-Hanredder,25335,Bokholt-Hanredder,Pinneberg,1411,2500.000,,38,1923-05-01,524,Speicher
+SEE919195980328,Bokhorst,25560,Bokhorst,Steinburg,1411,3100.000,,31,,524,Bokhorst Speicher
+SEE922158261037,Bollingstedt,24855,Bollingstedt,Schleswig-Flensburg,1411,51750.000,,35,2025-03-13,524,ECO POWER ONE CD
+SEE925543621515,Bollingstedt,24855,Bollingstedt,Schleswig-Flensburg,1411,51750.000,,35,2025-03-13,524,ECO POWER ONE AB
+SEE933095868289,Bordesholm,24582,Bordesholm,Rendsburg-Eckernförde,1411,15000.000,,35,2019-05-13,524,Batteriespeicherkraftwerk
+SEE932256145191,Borgstedt,24794,Borgstedt,Rendsburg-Eckernförde,1411,3500.000,,31,,524,Borgstedtfelde Speicher
+SEE972977601088,Borgstedt,24794,Borgstedt,Rendsburg-Eckernförde,1411,3500.000,,31,,524,Borgstedtfelde 1 Speicher
+SEE915286783892,Braderup,25923,Braderup,Nordfriesland,1411,2000.000,,35,2015-09-24,524,Batteriespeicher Braderup
+SEE939396860748,Brickeln,25712,Brickeln,Dithmarschen,1411,3000.000,,31,,524,Brickeln 2.1 Speicher
+SEE973585970962,Brunsbüttel,25541,Brunsbüttel,Dithmarschen,1411,2000.000,,35,2017-11-14,524,Batteriespeicher W2G
+SEE905757464016,Busdorf,24866,Busdorf,Schleswig-Flensburg,1411,1600.000,,35,2026-11-03,524,Batteriespeicher Sonnenwende Busdorf
+SEE984446277410,Büttel,25572,Büttel,Steinburg,1411,12000.000,,35,2023-01-19,524,Büttel Speicher
+SEE975821028130,Eggebek,24852,Eggebek,Schleswig-Flensburg,1411,5250.000,,31,,524,BESS Eggebek
+SEE961244310587,Ehndorf,24647,Ehndorf,Rendsburg-Eckernförde,1411,6900.000,,35,2024-07-31,524,Ehndorf 1.1 Speicher
+SEE946632109158,Ellhöft,25923,Ellhöft,Nordfriesland,1411,90000.000,,31,,524,1.BEN - Batterie- und Energiepark Nord
+SEE907289746684,Emkendorf,24802,Emkendorf,Rendsburg-Eckernförde,1411,6800.000,,31,,524,Emkendorf Grotenheid 2 Speicher
+SEE963066917562,Emkendorf,24802,Emkendorf,Rendsburg-Eckernförde,1411,3000.000,,31,,524,Emkendorf Fischteich Speicher
+SEE933114764769,Fuhlendorf,24649,Fuhlendorf,Segeberg,1411,6667.000,,31,,524,Großenaspe A7
+SEE923480872250,Geesthacht,21502,Geesthacht,Herzogtum Lauenburg,1411,40000.000,,35,1958-07-11,1537,PSW Geesthacht PSS B
+SEE934309192626,Geesthacht,21502,Geesthacht,Herzogtum Lauenburg,1411,40000.000,,35,1958-10-10,1537,PSW Geesthacht PSS A
+SEE966988528885,Geesthacht,21502,Geesthacht,Herzogtum Lauenburg,1411,40000.000,,35,1958-02-14,1537,PSW Geesthacht PSS C
+SEE902070793007,Geschendorf,23815,Geschendorf,Segeberg,1411,6708.000,,35,2026-05-13,524,Geschendorf Speicher
+SEE997375335762,Groß Kummerfeld,24626,Groß Kummerfeld,Segeberg,1411,7000.000,,31,,524,BESS Groß Kummerfeld Süd
+SEE926144093091,Harrislee,24955,Harrislee,Schleswig-Flensburg,1411,10224.000,,31,,524,Speicher Harrislee
+SEE999153501024,Heide,25746,Heide,Dithmarschen,1411,4320.000,,31,,524,Batteriespeicher
+SEE909400840998,Horstedt,25860,Horstedt,Nordfriesland,1411,146500.000,,31,,524,Kyon-53 Battery Storage
+SEE904434353421,Jagel,24878,Jagel,Schleswig-Flensburg,1411,10080.000,,31,,524,Batteriespeicher Jagel
+SEE999790559914,Jardelund,24994,Jardelund,Schleswig-Flensburg,1411,48000.000,,35,2018-04-01,524,BESS Jardelund
+SEE914872959086,Kronshagen,24119,Kronshagen,Rendsburg-Eckernförde,1411,1250.000,,31,,524,BESS VBK
+SEE945555497007,Kropp,24848,Kropp,Schleswig-Flensburg,1411,5000.000,,31,,524,BESS Solarpark Kropp
+SEE985857643535,Leck,25917,Leck,Nordfriesland,1411,6800.000,,31,,524,Oster-Schnatebüll 2.3 Speicher
+SEE978524946848,Lehe,25774,Lehe,Dithmarschen,1411,1165.000,,35,2023-06-27,524,PV Speicher Lehe
+SEE935611657568,Lensahn,23738,Lensahn,Ostholstein,1411,3800.000,,31,,524,Lensahn 1 Speicher
+SEE908196244164,Looft,25582,Looft,Steinburg,1411,6600.000,,31,,524,Looft 1.3 Speicher
+SEE943600523558,Neumünster,24536,Neumünster,Neumünster,1411,24500.000,,35,2024-01-23,524,BES NM
+SEE956443606111,Nutteln,25594,Nutteln,Steinburg,1411,2000.000,,31,,524,Batteriespeicher Solarpark Nutteln
+SEE918002872818,Oeversee,24988,Oeversee,Schleswig-Flensburg,1411,3000.000,,35,2024-12-12,524,Speicher Oeversee
+SEE913404448371,Ottenbüttel,25591,Ottenbüttel,Steinburg,1411,1650.000,,31,,524,"Speicher 3,3 MW Ottenbüttel"
+SEE919013786194,Owschlag,24811,Owschlag,Rendsburg-Eckernförde,1411,3000.000,,31,,524,Batteriespeicher Owschlag
+SEE982592430444,Rendsburg,24768,Rendsburg,Rendsburg-Eckernförde,1411,3000.000,,31,,524,BESS Rendsburg
+SEE983019049706,Rendsburg,24768,Rendsburg,Rendsburg-Eckernförde,1411,10000.000,,35,2026-12-04,524,BESS EnerWise
+SEE912013538152,Reußenköge,25821,Reußenköge,Nordfriesland,1411,6400.000,,35,2024-04-10,524,Windpark Reußenköge Batteriespeicher 2
+SEE939662192023,Reußenköge,25821,Reußenköge,Nordfriesland,1411,6400.000,,35,2024-04-10,524,Windpark Reußenköge Batteriespeicher 1
+SEE972880386287,Reußenköge,25821,Reußenköge,Nordfriesland,1411,20000.000,,35,2025-12-16,524,Speicher 3
+SEE901702163997,Rickling,24635,Rickling,Segeberg,1411,3500.000,,31,,524,Rickling 1.3 Speicher
+SEE980278967635,Rümpel,23843,Rümpel,Stormarn,1411,5000.000,,31,,524,Sturmwind 2.1
+SEE911518268212,Schafstedt,25725,Schafstedt,Dithmarschen,1411,1900.000,,31,,524,Schafstedt Speicher
+SEE947411546546,Schleswig,24837,Schleswig,Schleswig-Flensburg,1411,3200.000,,31,,524,EGS Nordwall-Speicher
+SEE917452204415,Schuby,24850,Schuby,Schleswig-Flensburg,1411,103000.000,,31,,524,ECO POWER TWO
+SEE997730114995,Schwarzenbek,21493,Schwarzenbek,Herzogtum Lauenburg,1411,1000.000,,31,,524,Schwarzenbek -Röntgenstr. 18 (BESS)
+SEE959642628977,Schülldorf,24790,Schülldorf,Rendsburg-Eckernförde,1411,5000.000,,31,,524,Schülldorf Speicher
+SEE963514247548,Schülp,25764,Schülp,Dithmarschen,1411,50000.000,,35,2026-01-28,524,BESS Strübbel
+SEE997409480703,Sierksdorf,23730,Sierksdorf,Ostholstein,1411,1000.000,,31,,524,Batteriespeicher
+SEE980878446523,Warringholz,25560,Warringholz,Steinburg,1411,7668.000,,35,2026-06-03,524,Warringholz Speicher
+SEE923525733690,Weede,23795,Weede,Segeberg,1411,5800.000,,31,,524,Weede Speicher
+SEE908096553144,Bexbach,66450,Bexbach,Saarpfalz-Kreis,1412,15000.000,,35,2016-08-08,524,GBS 2 KW Bexbach
+SEE912910893286,Bexbach,66450,Bexbach,Saarpfalz-Kreis,1412,300000.000,,31,,524,Batteriespeicher Bexbach
+SEE990521990150,Bexbach,66450,Bexbach,Saarpfalz-Kreis,1412,15000.000,,35,2016-09-25,524,GBS KW Bexbach
+SEE906839076233,Gersheim,66453,Gersheim,Saarpfalz-Kreis,1412,1900.000,,31,,524,Agri-Photovoltaik Gersheim I BESS
+SEE948527953860,Großrosseln,66352,Großrosseln,Regionalverband Saarbrücken,1412,6000.000,,31,,524,BESS Karlsbrunn
+SEE984413550584,Heusweiler,66265,Heusweiler,Regionalverband Saarbrücken,1412,1100.000,,31,,524,Agri-PV Heusweiler BESS
+SEE995933662862,Nonnweiler,66620,Nonnweiler,St. Wendel,1412,1280.000,,35,2022-12-09,524,Speicher Handenberg-West
+SEE941708872783,Quierschied,66287,Quierschied,Regionalverband Saarbrücken,1412,15000.000,,35,2016-08-28,524,GBS KW Weiher
+SEE988989172164,Saarlouis,66740,Saarlouis,Saarlouis,1412,5040.000,,35,2026-11-18,524,Batteriespeicher Saarlouis-Lisdorf
+SEE965050451632,Saarwellingen,66793,Saarwellingen,Saarlouis,1412,1200.000,,31,,524,BSS Saarwellingen
+SEE964913287715,St. Ingbert,66386,St. Ingbert,Saarpfalz-Kreis,1412,2800.000,,35,2025-07-01,524,BSS IGB
+SEE966888592214,St. Wendel,66606,St. Wendel,St. Wendel,1412,7500.000,,31,,524,Oberlinxweiler BESS
+SEE914510154590,Völklingen,66333,Völklingen,Regionalverband Saarbrücken,1412,75000.000,,31,,524,Batteriespeicher Fenne 10
+SEE919443669678,Völklingen,66333,Völklingen,Regionalverband Saarbrücken,1412,15000.000,,35,2016-10-09,524,GBS KW Fenne
+SEE937783561803,Völklingen,66333,Völklingen,Regionalverband Saarbrücken,1412,75000.000,,31,,524,Batteriespeicher Fenne 20
+SEE991992786020,Völklingen,66333,Völklingen,Regionalverband Saarbrücken,1412,6900.000,,31,,524,BESS Völklingen
+SEE979476263335,Wadgassen,66787,Wadgassen,Saarlouis,1412,5000.000,,31,,524,BESS Wadg
+SEE923465399536,Wallerfangen,66798,Wallerfangen,Saarlouis,1412,5200.000,,31,,524,Wallerfangen Drei Kapuziner 1.2 Speicher
+SEE925018613724,Wallerfangen,66798,Wallerfangen,Saarlouis,1412,2200.000,,31,,524,Wallerfangen Antonkreuz Speicher
+SEE930000992411,Adorf/Vogtl.,08626,Adorf,Vogtlandkreis,1413,4800.000,,31,,524,Batteriespeicher Solaranlage Adorf
+SEE977449488969,Augustusburg,09573,Augustusburg,Mittelsachsen,1413,9200.000,,35,2025-11-18,524,Augsutusburg 1 Speicher
+SEE901763599254,Bautzen,02625,Bautzen,Bautzen,1413,2000.000,,35,2018-01-17,524,"Stromspeicher 2,5 MW Bautzen"
+SEE900310540558,Beilrode,04886,Beilrode,Nordsachsen,1413,7112.000,,35,2025-05-01,524,Speicher Beilrode I - Teilanlage 6
+SEE913072031325,Beilrode,04886,Beilrode,Nordsachsen,1413,44720.000,,35,2026-06-01,524,Beilrode - BESS - CoLocation 2
+SEE913483427694,Beilrode,04886,Beilrode,Nordsachsen,1413,10400.000,,35,2025-03-17,524,Speicher Beilrode II - Teilanlage 1
+SEE932375452705,Beilrode,04886,Beilrode,Nordsachsen,1413,28000.000,,31,,524,Döbrichau BESS
+SEE939346315557,Beilrode,04886,Beilrode,Nordsachsen,1413,7112.000,,35,2025-04-01,524,Speicher Beilrode I - Teilanlage 5
+SEE939416043052,Beilrode,04886,Beilrode,Nordsachsen,1413,4080.000,,31,,524,Speicher Beilrode II - Teilanlage 2 (Inn24-1-047)
+SEE943109815024,Beilrode,04886,Beilrode,Nordsachsen,1413,9144.000,,35,2024-11-15,524,Speicher Beilrode I - Teilanlage 1
+SEE987129678436,Beilrode,04886,Beilrode,Nordsachsen,1413,76024.000,,35,2026-07-14,524,Beilrode - BESS - CoLocation 1
+SEE995287264767,Belgern-Schildau,04889,Schildau,Nordsachsen,1413,6800.000,,31,,524,Speicher Schildau
+SEE963081865633,Bennewitz,04828,Bennewitz,Leipzig,1413,16425.000,,35,2018-11-14,524,BES BEN
+SEE905820921729,Bobritzsch-Hilbersdorf,09627,Bobritzsch-Hilbersdorf,Mittelsachsen,1413,29680.000,,35,2022-09-01,524,Batteriespeicher JT Energy Systems GmbH
+SEE922838987950,Borna,04552,Borna,Leipzig,1413,1196.000,,35,2022-01-20,524,Batteriespeicher Fruchtreiferei Ost (Borna)
+SEE901401072729,Boxberg/O.L.,02943,Boxberg,Görlitz,1413,100000.000,,31,,524,Big Battery Oberlausitz
+SEE988710642065,Boxberg/O.L.,02943,Boxberg,Görlitz,1413,1000000.000,,31,,524,GigaBattery Boxberg 1000
+SEE998036960637,Boxberg/O.L.,02943,Boxberg,Görlitz,1413,400000.000,,31,,524,GigaBattery Boxberg 400
+SEE949985296575,Brand-Erbisdorf,09618,Brand-Erbisdorf,Mittelsachsen,1413,12000.000,,31,,524,BESS Brand-Erbisdorf
+SEE901082521295,Burkau,01906,Burkau,Bautzen,1413,2250.000,,31,,524,Speicher Burkau - P23-574
+SEE910324388312,Chemnitz,09114,Chemnitz,Chemnitz,1413,15800.000,,35,2017-04-24,524,Batteriespeicher Chemnitz GmbH ＆ Co. KG
+SEE919327282153,Chemnitz,09247,Chemnitz,Chemnitz,1413,55000.000,,31,,524,BESS Röhrsdorf/Ost System 2
+SEE998384244380,Chemnitz,09247,Chemnitz,Chemnitz,1413,55000.000,,31,,524,BESS Röhrsdorf/Ost System 1
+SEE932750106643,Delitzsch,04509,Delitzsch,Nordsachsen,1413,11180.000,,31,,524,BESS Beerendorf
+SEE905032397701,Diera-Zehren,01665,Diera-Zehren,Meißen,1413,4800.000,,35,2018-08-22,524,BAT WÖL
+SEE945342909836,Doberschütz,04838,Doberschütz,Nordsachsen,1413,2000.000,,35,2024-02-02,524,Rote Jahne - Speicher 2 MW
+SEE923433960119,Dresden,01277,Dresden,Dresden,1413,2000.000,,35,2015-02-23,524,Batteriespeicher Dresden - Reick
+SEE943609681808,Dresden,01259,Dresden,Dresden,1413,12000.000,,35,2022-12-23,524,BES DD
+SEE953296718237,Dresden,01109,Dresden,Dresden,1413,1347.480,,35,2026-12-09,524,BESS_Am Torfmoor
+SEE972367491114,Dresden,01156,Dresden,Dresden,1413,20000.000,,38,1958-02-22,1537,PSW Niederwartha PSS C
+SEE973768834586,Dresden,01156,Dresden,Dresden,1413,20000.000,,38,1958-03-16,1537,PSW Niederwartha PSS D
+SEE901268232014,Döbeln,04720,Döbeln,Mittelsachsen,1413,15804.000,,35,2025-12-03,524,trlyr 4
+SEE917504583406,Elsterberg,07985,Elsterberg,Vogtlandkreis,1413,41400.000,,31,,524,Batterie Coschütz
+SEE961106724866,Elsterheide,02979,Elsterheide,Bautzen,1413,20160.000,,35,2026-09-16,524,ASE Elsterheide BESS
+SEE969767803531,Elsterheide,02979,Elsterheide,Bautzen,1413,6700.000,,31,,524,Speicher Elsterheide
+SEE999128430694,Elsterheide,02979,Elsterheide,Bautzen,1413,6670.000,,31,,524,Batterie
+SEE913795928759,Freiberg,09599,Freiberg,Mittelsachsen,1413,20000.000,,35,2024-02-12,524,SMAREG9 Freiberg
+SEE943253235754,Glaubitz,01612,Glaubitz,Meißen,1413,1200.000,,31,,524,SP Glaubitz BESS
+SEE976362409624,Groitzsch,04539,Groitzsch,Leipzig,1413,17250.000,,35,2019-07-18,524,BES GRO
+SEE924380724335,Großenhain,01558,Großenhain,Meißen,1413,1500.000,,35,2020-01-29,524,BS Großenhain
+SEE964305378076,Großschirma,09603,Großschirma,Mittelsachsen,1413,58000.000,,31,,524,Kyon-101 Battery Storage
+SEE990143001883,Großschirma,09603,Großschirma,Mittelsachsen,1413,2475.000,,35,2022-06-23,524,Speicher GS I 12740
+SEE921797038413,Grünhainichen,09579,Grünhainichen,Erzgebirgskreis,1413,2820.000,,35,2025-09-30,524,Grühai Batterie
+SEE994977200863,Hohenstein-Ernstthal,09337,Hohenstein-Ernstthal,Zwickau,1413,2500.000,,31,,524,ABR955057773547
+SEE959451562875,Krostitz,04509,Krostitz,Nordsachsen,1413,8000.000,,31,,524,BESS Krostitz
+SEE905647753862,Leipzig,04349,Leipzig,Leipzig,1413,3400.000,,35,2017-09-01,524,Partition_3
+SEE924266023187,Leipzig,04158,Leipzig,Leipzig,1413,5000.000,,35,2024-06-26,524,stationärer Batteriespeicher Porsche Leipzig GmbH BT267
+SEE943565217936,Leipzig,04349,Leipzig,Leipzig,1413,3400.000,,35,2017-09-01,524,Partition_4
+SEE954351462355,Leipzig,04349,Leipzig,Leipzig,1413,3400.000,,35,2017-09-01,524,Partition_2
+SEE986418252418,Leipzig,04349,Leipzig,Leipzig,1413,3400.000,,35,2017-09-01,524,Partition_1
+SEE960051944848,Lengenfeld,08485,Lengenfeld,Vogtlandkreis,1413,3440.000,,31,,524,BESS Weißensand
+SEE967448586247,Leubsdorf,09573,Leubsdorf,Mittelsachsen,1413,3780.000,,35,2025-11-18,524,FFM 2 Batteriespeicher
+SEE903072597747,Lohsa,02999,Lohsa,Bautzen,1413,8000.000,,35,2026-08-13,524,trlyr 7
+SEE935777993029,Lohsa,02999,Lohsa,Bautzen,1413,2835.000,,35,2026-09-24,524,Freifläche Weißkollm Speicher
+SEE909988646203,Lößnitz,08294,Lößnitz,Erzgebirgskreis,1413,12000.000,,35,2026-04-22,524,SMAREG14 Lößnitz
+SEE908200741672,Mockrehna,04862,Mockrehna,Nordsachsen,1413,9125.000,,35,2018-06-25,524,BES LRB 2
+SEE989415663904,Mockrehna,04862,Mockrehna,Nordsachsen,1413,7300.000,,35,2018-06-25,524,BES LRB
+SEE913938308608,Neukieritzsch,04575,Neukieritzsch,Leipzig,1413,1000000.000,,31,,524,GigaBattery Lippendorf 1000
+SEE998930227171,Neukirchen/Erzgeb.,09221,Neukirchen,Erzgebirgskreis,1413,1700.000,,31,,524,Agri-Photovoltaik Camino Adorf BESS
+SEE991461478654,Niederdorf,09366,Niederdorf,Erzgebirgskreis,1413,6667.000,,31,,524,BESS Niederdorf GC DEV
+SEE979981057283,Niesky,02906,Niesky,Görlitz,1413,5000.000,,31,,524,Sweny
+SEE979602348998,Nossen,01683,Nossen,Meißen,1413,3600.000,,31,,524,Batteriespeicher PVA Nossen
+SEE924770078116,Oelsnitz/Vogtl.,08606,Oelsnitz,Vogtlandkreis,1413,2507.000,,31,,524,Taltitz II
+SEE937501180224,Priestewitz,01561,Priestewitz,Meißen,1413,3600.000,,37,2022-04-08,524,MEE-Projektgesellschaft 1 GmbH ＆ Co. KG Stromspeicher
+SEE952224745826,Rabenau,01734,Rabenau,Sächsische Schweiz-Osterzgebirge,1413,4000.000,,31,,524,wpd Batteriespeicher Spechtritz
+SEE900623975528,Rackwitz,04519,Rackwitz,Nordsachsen,1413,60000.000,,31,,524,BESS Rackwitz
+SEE902172697609,Rackwitz,04519,Rackwitz,Nordsachsen,1413,1500.000,,35,2025-10-31,524,BESS Rackwitz EE
+SEE959140088693,Rackwitz,04519,Rackwitz,Nordsachsen,1413,1500.000,,35,2024-12-19,524,BESS Rackwitz RE
+SEE904052511746,Raschau-Markersbach,08352,Raschau-Markersbach,Erzgebirgskreis,1413,175000.000,,35,1981-03-27,1537,PSW Markersbach PSS D
+SEE911219414864,Raschau-Markersbach,08352,Raschau-Markersbach,Erzgebirgskreis,1413,175000.000,,35,1981-01-29,1537,PSW Markersbach PSS E
+SEE939026884250,Raschau-Markersbach,08352,Raschau-Markersbach,Erzgebirgskreis,1413,175000.000,,35,1979-11-29,1537,PSW Markersbach PSS A
+SEE940802366570,Raschau-Markersbach,08352,Raschau-Markersbach,Erzgebirgskreis,1413,175000.000,,35,1980-07-20,1537,PSW Markersbach PSS C
+SEE952165584195,Raschau-Markersbach,08352,Raschau-Markersbach,Erzgebirgskreis,1413,175000.000,,35,1980-03-14,1537,PSW Markersbach PSS B
+SEE983006552202,Raschau-Markersbach,08352,Raschau-Markersbach,Erzgebirgskreis,1413,175000.000,,35,1980-11-12,1537,PSW Markersbach PSS F
+SEE988302497264,Riesa,01587,Riesa,Meißen,1413,1080.000,,35,2026-12-01,524,Speicher Riesa Trst. Fertigung BA 4
+SEE915686263260,Schneeberg,08289,Schneeberg,Erzgebirgskreis,1413,2926.000,,31,,524,BESS Hohe Straße
+SEE961726224098,Schneeberg,08289,Schneeberg,Erzgebirgskreis,1413,8000.000,,31,,524,Batteriespeicher Schneeberg zur Verbesserung der Versorgungssicherheit
+SEE989669456239,Schneeberg,08289,Schneeberg,Erzgebirgskreis,1413,2500.000,,35,2023-12-18,524,Batteriespeicher Schneeberg
+SEE900288873931,Tirpersdorf,08606,Tirpersdorf,Vogtlandkreis,1413,17250.000,,31,,524,BESS Tirpersdorf
+SEE957301224812,Torgau,04861,Torgau,Nordsachsen,1413,1000.000,,35,2026-04-01,524,Torgau Graustromspeicher 1000 kW Stand Alone
+SEE964260084814,Torgau,04860,Torgau,Nordsachsen,1413,45135.000,,31,,524,BESS Torgau
+SEE949655786481,Werdau,08412,Werdau,Zwickau,1413,10100.000,,35,2026-08-04,524,BESS Werdau
+SEE939545429956,Wiedemar,04509,Wiedemar,Nordsachsen,1413,1687.000,,31,,524,BESS Kölsa GC DEV
+SEE932752516075,Zwickau,08066,Zwickau,Zwickau,1413,8519.680,,35,2025-07-02,524,Zwickau 2 Speicher
+SEE966769248636,Angern,39326,Angern,Börde,1414,24000.000,,31,,524,Batteriespeicher Photovoltaik LAKO Angern
+SEE940602804401,Arendsee (Altmark),39619,Arendsee,Altmarkkreis Salzwedel,1414,2500.000,,31,,524,Solarpark Schernikau 15 GmbH Batterie
+SEE976804994770,Arneburg,39596,Arneburg,Stendal,1414,20000.000,,31,,524,20 MW Batteriespeicher
+SEE966434180995,Barby,39249,Barby,Salzlandkreis,1414,3000.000,,31,,524,BESS Barby
+SEE938338404972,Bernburg (Saale),06406,Bernburg,Salzlandkreis,1414,15000.000,,31,,524,BESS Bernburg
+SEE967706303999,Biederitz,39175,Biederitz,Jerichower Land,1414,4000.000,,35,2026-06-17,524,Mando Multiwerke 10 - Speicher Königsborn
+SEE916102774353,Bitterfeld-Wolfen,06749,Bitterfeld-Wolfen,Anhalt-Bitterfeld,1414,58000.000,,31,,524,BESS Bitterfeld
+SEE941062144205,Bitterfeld-Wolfen,06766,Bitterfeld-Wolfen,Anhalt-Bitterfeld,1414,5000.000,,35,2026-12-16,524,Stromspeicher_01
+SEE944230752394,Bitterfeld-Wolfen,06766,Bitterfeld-Wolfen,Anhalt-Bitterfeld,1414,5000.000,,35,2026-07-22,524,Batteriespeicher Thalheim
+SEE967253651895,Bitterfeld-Wolfen,06766,Bitterfeld-Wolfen,Anhalt-Bitterfeld,1414,5000.000,,35,2026-12-16,524,Batteriespeicher Wolfen
+SEE910346930148,Braunsbedra,06242,Braunsbedra,Saalekreis,1414,6670.000,,31,,524,Speicher Krumpa Ost
+SEE912414171583,Braunsbedra,06242,Braunsbedra,Saalekreis,1414,6670.000,,31,,524,Speicher Krumpa West
+SEE974038381946,Braunsbedra,06249,Mücheln,Saalekreis,1414,50076.000,,35,2026-01-29,524,BESS Krumpa I
+SEE907007852277,Bördeland,39221,Zens,Salzlandkreis,1414,1000.000,,35,2024-07-16,524,ECO Battery Park 3 - Trading Calbe
+SEE901523079712,Calbe (Saale),39240,Calbe,Salzlandkreis,1414,20500.000,,35,2024-07-15,524,SMAREG8 Calbe
+SEE988358912759,Calbe (Saale),39240,Calbe,Salzlandkreis,1414,1500.000,,35,2023-10-13,524,VSP 30 GmbH ＆ Co. KG - Inno-Speicher Calbe
+SEE957078902784,Calvörde,39359,Calvörde,Börde,1414,6372.000,,31,,524,FFPVA Calvörde West InnoVA-Speicher
+SEE949683286496,Colbitz,39326,Colbitz,Börde,1414,3000.000,,35,2026-03-27,524,Speicher Colbitz II - P23-206 - Inn23-2/029 - 3.000 kW
+SEE983085850367,Eisleben,06295,Lutherstadt Eisleben,Mansfeld-Südharz,1414,3330.000,,31,,524,20128 SP Hans-Seidel-Schacht Speicher
+SEE919126258380,Elbe-Parey,39317,Parey,Jerichower Land,1414,3480.000,,35,2025-07-21,524,MM9 - Speicher - Parey
+SEE922566498834,Elbe-Parey,39307,Bergzow,Jerichower Land,1414,4000.000,,31,,524,MM20 - Speicher Bergzow
+SEE932907515472,Elsteraue,06729,Elsteraue,Burgenlandkreis,1414,13800.000,,35,2022-11-18,524,Elsteraue Battery Storage
+SEE958354990617,Elsteraue,06729,Elsteraue,Burgenlandkreis,1414,20295.000,,35,2024-01-01,524,BES ELS
+SEE987287625068,Gardelegen,39638,Gardelegen,Altmarkkreis Salzwedel,1414,7500.000,,31,,524,BESS zur PV-FFA Gardelegen Flugplatz
+SEE969196325215,Güsten,39439,Güsten,Salzlandkreis,1414,12000.000,,31,,524,CaRo BESS 1
+SEE956696520721,Halberstadt,38820,Halberstadt,Harz,1414,1000.000,,31,,524,Stromspeicher Halberstadt 2nd Life
+SEE962786745158,Halberstadt,38820,Halberstadt,Harz,1414,1000.000,,35,2025-02-10,524,Stromspeicher Halberstadt
+SEE930842265841,Halle (Saale),06116,Halle,Halle (Saale),1414,11263.000,,35,2025-10-28,524,BESS Halle (Saale)
+SEE999749964561,Harzgerode,06493,Harzgerode,Harz,1414,15000.000,,31,,524,BESS Harzgerode
+SEE986716550445,Hergisdorf,06313,Hergisdorf,Mansfeld-Südharz,1414,1350.000,,31,,524,20343 SP Wimmelburg_Speicher
+SEE925815379724,Hettstedt,06333,Hettstedt,Mansfeld-Südharz,1414,6000.000,,31,,524,BESS Hettstedt
+SEE964631292176,Hettstedt,06333,Hettstedt,Mansfeld-Südharz,1414,12000.000,,31,,524,BESS Hettstedt
+SEE920833139893,Hohenberg-Krusemark,39596,Arneburg,Stendal,1414,30000.000,,31,,524,Neoen Batteriespeicher Arneburg
+SEE914157709399,Klötze,38486,Klötze,Altmarkkreis Salzwedel,1414,15000.000,,31,,524,Batteriespeicher Kunrau – UW Kunrau
+SEE958091177623,Klötze,38486,Klötze,Altmarkkreis Salzwedel,1414,7000.000,,31,,524,Batteriespeicher Klötze Böckwitz
+SEE995910332450,Klötze,38486,Klötze,Altmarkkreis Salzwedel,1414,4000.000,,31,,524,BESS Klötze II
+SEE954807594395,Magdeburg,39110,Magdeburg,Magdeburg,1414,57960.000,,31,,524,Kyon-42 Battery Storage
+SEE917689107459,Merseburg,06217,Merseburg,Saalekreis,1414,6670.000,,35,2023-08-24,524,BESS Merseburg
+SEE927582792126,Merseburg,06217,Merseburg,Saalekreis,1414,50076.000,,35,2026-03-18,524,BESS Leuna 2
+SEE962496130121,Merseburg,06217,Merseburg,Saalekreis,1414,12000.000,,35,2025-08-14,524,BEE Merseburg GmbH
+SEE963537340127,Merseburg,06217,Merseburg,Saalekreis,1414,50076.000,,35,2026-06-01,524,BESS Leuna 3
+SEE967403086416,Merseburg,06217,Merseburg,Saalekreis,1414,5000.000,,35,2024-08-01,524,Speicher Braunsbedra
+SEE969468708715,Merseburg,06217,Merseburg,Saalekreis,1414,50076.000,,35,2026-06-04,524,BESS Leuna 4
+SEE980461358011,Merseburg,06217,Merseburg,Saalekreis,1414,50076.000,,35,2026-03-30,524,BESS Leuna 1
+SEE910146734953,Möckern,39291,Möckern,Jerichower Land,1414,3480.000,,35,2026-06-26,524,MM5 - Speicher - Nedlitz
+SEE921947771573,Möckern,39291,Stresow,Jerichower Land,1414,2900.000,,35,2023-04-12,524,Speicher Stresow
+SEE930312080578,Möckern,39291,Lübars,Jerichower Land,1414,4200.000,,35,2024-02-12,524,Speicher Lübars
+SEE939909012350,Möckern,39279,Loburg,Jerichower Land,1414,3727.000,,31,,524,Mando Multiwerke 7 - Speicher Loburg
+SEE906076904238,Möser,39175,Körbelitz,Jerichower Land,1414,3480.000,,35,2024-05-21,524,Speicher Körbelitz I
+SEE940635508840,Oranienbaum-Wörlitz,06785,Oranienbaum-Wörlitz,Wittenberg,1414,12000.000,,31,,524,BESS Oranienbaum
+SEE948553867506,Osternienburger Land,06386,Osternienburger Land,Anhalt-Bitterfeld,1414,10000.000,,31,,524,Speicher
+SEE985456081806,Osternienburger Land,06386,Osternienburger Land,Anhalt-Bitterfeld,1414,2507.500,,31,,524,Großpaschleben I
+SEE976491035152,Petersberg,06193,Petersberg,Saalekreis,1414,2500.000,,31,,524,Speicher Petersberg III - P23-429
+SEE911894016032,Quedlinburg,06484,Quedlinburg,Harz,1414,1000.000,,35,2026-09-24,524,Batteriespeicher I-Kubus Quedlinburg
+SEE967700439199,Quedlinburg,06485,Quedlinburg,Harz,1414,13800.000,,35,2025-11-25,524,BESS Quedlinburg
+SEE908699490754,Querfurt,06268,Querfurt,Saalekreis,1414,3000.000,,35,2026-01-22,524,BAT Querfurt
+SEE904389308774,Salzwedel,29410,Salzwedel,Altmarkkreis Salzwedel,1414,4000.000,,31,,524,BESS Ritze
+SEE912233494436,Sandersdorf-Brehna,06809,Roitzsch,Anhalt-Bitterfeld,1414,12500.000,,31,,524,Speicher Roitzsch
+SEE902932530221,Sangerhausen,06526,Sangerhausen,Mansfeld-Südharz,1414,13800.000,,35,2025-07-29,524,Second Foundation BESS Oberröblingen
+SEE917461513805,Sangerhausen,06526,Sangerhausen,Mansfeld-Südharz,1414,1125.000,,38,2025-02-14,524,PV Sangerhausen Speicher
+SEE916226961486,Schkopau,06258,Schkopau,Saalekreis,1414,3200.000,,35,2026-11-02,524,261102_VGP_GERLFH2C
+SEE933997357614,Seehausen (Altmark),39615,Seehausen,Stendal,1414,4000.000,,31,,524,BESS Seehausen
+SEE901024459440,Staßfurt,39443,Staßfurt,Salzlandkreis,1414,100000.000,,31,,524,ECO POWER THREE A
+SEE928453677290,Staßfurt,39418,Staßfurt,Salzlandkreis,1414,100000.000,,31,,524,ECO POWER THREE C
+SEE932200559470,Staßfurt,39418,Staßfurt,Salzlandkreis,1414,100000.000,,31,,524,ECO POWER THREE B
+SEE918110610098,Stendal,39576,Stendal,Stendal,1414,2556.000,,35,2025-11-27,524,SP Möringen II PVA8 Speicher
+SEE957736909193,Stendal,39576,Stendal,Stendal,1414,3000.000,,31,,524,BESS Langer Weg 51 in Stendal
+SEE965822398363,Stendal,39576,Stendal,Stendal,1414,104500.000,,35,2026-07-30,524,Stendal BESS
+SEE908517074623,Sülzetal,39171,Sülzetal,Börde,1414,23700.000,,31,,524,Kyon-26 Battery Storage
+SEE963962333336,Tangerhütte,39517,Tangerhütte,Stendal,1414,7000.000,,31,,524,Batteriespeicher Tangerhütte
+SEE921068308450,Tangermünde,39590,Tangermünde,Stendal,1414,15800.000,,35,2024-11-11,524,Speicher Tangermünde
+SEE985756292018,Tangermünde,39590,Tangermünde,Stendal,1414,3000.000,,35,2026-03-01,524,BESS Tangermünde
+SEE998886855763,Tangermünde,39590,Tangermünde,Stendal,1414,5000.000,,31,,524,5 MW Batteriespeicher
+SEE901251939616,Teutschenthal,06179,Teutschenthal,Saalekreis,1414,5000.000,,31,,524,Teutschenthal 4 Speicher
+SEE967328950823,Teutschenthal,06179,Teutschenthal,Saalekreis,1414,90270.000,,31,,524,BESS Angersdorf
+SEE933303289677,Thale,06502,Thale,Harz,1414,40000.000,,35,1967-11-19,1537,PSW Wendefurth PSS A
+SEE970535357835,Thale,06502,Thale,Harz,1414,40000.000,,35,1968-03-30,1537,PSW Wendefurth PSS B
+SEE979226304257,Thale,06502,Thale,Harz,1414,12000.000,,31,,524,BESS Thale
+SEE992226542573,Wanzleben-Börde,39164,Wanzleben-Börde,Börde,1414,13375.000,,31,,524,176-3 Bergen BESS
+SEE991507979855,Wefensleben,39365,Wefensleben,Börde,1414,1250.000,,31,,524,BESS Wefensleben - BESS I
+SEE971400707335,Weißenfels,06667,Weißenfels,Burgenlandkreis,1414,12000.000,,31,,524,BESS Weißenfels 1
+SEE929812973206,Zerbst/Anhalt,39264,Jütrichau,Anhalt-Bitterfeld,1414,3300.000,,35,2025-12-01,524,BESS Pakendorf/Jütrichau
+SEE995184714136,Zerbst/Anhalt,39261,Zerbst,Anhalt-Bitterfeld,1414,17560.000,,35,2025-10-10,524,Solar Zerbst Batterie
+SEE922296644211,Zörbig,06780,Zörbig,Anhalt-Bitterfeld,1414,6800.000,,31,,524,Speicher Rieda
+SEE964247284619,Zörbig,06780,Zörbig,Anhalt-Bitterfeld,1414,6800.000,,31,,524,Speicher Gebot InnAus
+SEE970042832054,Bad Salzungen,36433,Bad Salzungen,Wartburgkreis,1415,1250.000,,35,2026-03-02,524,Batteriespeicher Bad Salzungen
+SEE919895751716,Bad Sulza,99518,Bad Sulza,Weimarer Land,1415,5145.000,,31,,524,BESS Solarpark Wormstedt
+SEE994873681186,Bienstädt,99100,Bienstädt,Gotha,1415,1250.000,,35,2026-05-11,524,MM16 - Speicher Töttelstedt - Erfurt
+SEE977720016904,Breitenworbis,37339,Breitenworbis,Eichsfeld,1415,10000.000,,35,2021-12-16,524,Batterie Breitenworbis
+SEE950332558314,Bürgel,07616,Bürgel,Saale-Holzland-Kreis,1415,2200.000,,31,,524,Stromspeicher Bürger-PV Göritzberg
+SEE927738616955,Crispendorf,07907,Schleiz,Saale-Orla-Kreis,1415,40000.000,,35,1932-12-02,1537,PSW Bleiloch PSS A
+SEE992590425045,Crispendorf,07907,Schleiz,Saale-Orla-Kreis,1415,40000.000,,35,1932-12-02,1537,PSW Bleiloch PSS B
+SEE903713713390,Dermbach,36466,Dermbach,Wartburgkreis,1415,10000.000,,31,,524,KAP Diedorf
+SEE943426085704,Dingelstädt,37351,Dingelstädt,Eichsfeld,1415,18000.000,,31,,524,BESS-Breitenbich
+SEE935930300749,Dornheim,99310,Dornheim,Ilm-Kreis,1415,4000.000,,31,,524,BEE - BESS Dornheim
+SEE901199916830,Ebeleben,99713,Ebeleben,Kyffhäuserkreis,1415,50000.000,,31,,524,BESS Rockensußra
+SEE947827557860,Eisenach,99817,Eisenach,Wartburgkreis,1415,1750.000,,31,,524,BESS Eisenach Am Goldberg
+SEE954649497618,Eisenach,99817,Eisenach,Wartburgkreis,1415,60000.000,,35,2022-11-30,524,SMAREG4 Wartburgspeicher Eisenach
+SEE983340579781,Eisfeld,98673,Eisfeld,Hildburghausen,1415,12000.000,,35,2022-12-19,524,SMAREG3 Eisfeld
+SEE974689428038,Gera,07548,Gera,Gera,1415,1400.000,,35,2016-06-02,524,GBD Batterien
+SEE901345486644,Goldisthal,98746,Goldisthal,Sonneberg,1415,265000.000,,35,2004-06-28,1537,PSW Goldisthal PSS D
+SEE943653719359,Goldisthal,98746,Goldisthal,Sonneberg,1415,265000.000,,35,2003-02-03,1537,PSW Goldisthal PSS C
+SEE945148512650,Goldisthal,98746,Goldisthal,Sonneberg,1415,265000.000,,35,2004-04-27,1537,PSW Goldisthal PSS A
+SEE974189836364,Goldisthal,98746,Goldisthal,Sonneberg,1415,265000.000,,35,2003-07-10,1537,PSW Goldisthal PSS B
+SEE931375347240,Gotha,99867,Gotha,Gotha,1415,10000.000,,35,2020-02-06,524,SMAREG 1
+SEE965903085878,Greußen,99718,Greußen,Kyffhäuserkreis,1415,3000.000,,35,2024-09-27,524,Speicher Greußen
+SEE968798801837,Greußen,99718,Greußen,Kyffhäuserkreis,1415,3000.000,,35,2024-09-27,524,Speicher Greußen 2
+SEE974416707450,Großbreitenbach,98701,Großbreitenbach,Ilm-Kreis,1415,2000.000,,31,,524,BESS-2MW_GBB
+SEE960170494583,Gößnitz,04639,Gößnitz,Altenburger Land,1415,11000.000,,31,,524,trlyr6 GmbH ＆Co. KG
+SEE989457180636,Hildburghausen,98646,Hildburghausen,Hildburghausen,1415,12000.000,,35,2022-12-27,524,SMAREG5 Hildburghausen
+SEE900610669775,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1966-06-30,1537,PSW Hohenwarte 2 PSS H
+SEE902382668932,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1965-08-14,1537,PSW Hohenwarte 2 PSS B
+SEE918037222657,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1965-12-05,1537,PSW Hohenwarte 2 PSS C
+SEE933174373390,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,30000.000,,38,1959-02-11,1537,PSW Hohenwarte 1 PSS A
+SEE933745405604,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1965-12-17,1537,PSW Hohenwarte 2 PSS E
+SEE961899492454,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1966-09-29,1537,PSW Hohenwarte 2 PSS D
+SEE968091522767,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1965-07-26,1537,PSW Hohenwarte 2 PSS A
+SEE987143958569,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1966-04-03,1537,PSW Hohenwarte 2 PSS G
+SEE992738364885,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1966-11-24,1537,PSW Hohenwarte 2 PSS F
+SEE994506958166,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,30000.000,,38,1959-08-19,1537,PSW Hohenwarte 1 PSS B
+SEE982806373970,Hörselberg-Hainich,99817,Eisenach,Wartburgkreis,1415,10350.000,,35,2022-04-08,524,Batterie Eisenach
+SEE968933985491,Königsee,07426,Königsee,Saalfeld-Rudolstadt,1415,10350.000,,35,2025-02-07,524,Second Foundation BESS Königsee
+SEE978691949857,Meiningen,98617,Meiningen,Schmalkalden-Meiningen,1415,2500.000,,31,,524,Balkonkraftwerk auf Dach Solix 4
+SEE970670374346,Mühlhausen/Thüringen,99974,Mühlhausen,Unstrut-Hainich-Kreis,1415,12000.000,,31,,524,BESS Mühlhausen
+SEE971117469182,Neustadt an der Orla,07806,Neustadt,Saale-Orla-Kreis,1415,1250.000,,35,2026-10-30,524,PVA Posen Speicher
+SEE964582688318,Nordhausen,99734,Nordhausen,Nordhausen,1415,1400.000,,35,2026-12-11,524,Speicher Nordhausen
+SEE930847992643,Ohrdruf,99885,Ohrdruf,Gotha,1415,10350.000,,35,2024-07-26,524,PES Ohrdruf
+SEE983038632491,Peuschen,07389,Peuschen,Saale-Orla-Kreis,1415,1250.000,,35,2026-10-29,524,PVA Laskau Speicher
+SEE914461913581,Schöndorf,07924,Schöndorf,Saale-Orla-Kreis,1415,1250.000,,35,2026-10-28,524,PVA Schöndorf Speicher
+SEE919868593923,Sonneberg,96515,Sonneberg,Sonneberg,1415,2322.000,,35,2024-05-29,524,PV Sonneberg Batteriespeicher
+SEE923253387301,Straußfurt,99634,Henschleben,Sömmerda,1415,1000.000,,35,2022-03-10,524,Speicher Photovoltaikanlage Henschleben I - 3.000 kWp
+SEE973995346647,Tautenhain,07639,Tautenhain,Saale-Holzland-Kreis,1415,1000.000,,35,2022-11-23,524,BESS Tautenhain
+SEE914845982691,Waltershausen,99880,Waltershausen,Gotha,1415,10350.000,,35,2025-02-20,524,BESS Waltershausen
+SEE994929611457,Weimar,99427,Weimar,Weimar,1415,1288.000,,35,2026-07-23,524,BESS Weimar
