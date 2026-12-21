@@ -76,11 +76,20 @@ _BESS_NEG = re.compile(
 )
 
 
+# Batterie im Sinne von Altbatterie-Recht, Fahrzeugen, Geräten: zählt nur, wenn in der Umgebung "Speicher"/"BESS" steht
+_BESS_NEG_BATTERIE = re.compile(
+    r"altbatterie|batterieverordnung|batteriegesetz|batterie-?sammel|batterien? (und|oder) (akkus|elektro)|"
+    r"e-?fahrzeug|elektrofahrzeug|fahrzeugbatterie|abfallsatzung|abfallbeseitigung|abfallentsorgung|knopfzelle", re.I)
+
+
 class _MusterBESS:
     """Wie ein re.Pattern (search/finditer), aber mit Ausschluss von Wärme-/Wasser-/Gasspeichern in der Umgebung des Treffers."""
 
     @staticmethod
     def _ok(text: str, m) -> bool:
+        ctx = text[max(0, m.start() - 150):m.end() + 150]
+        if _BESS_NEG_BATTERIE.search(ctx) and not re.search(r"speicher|\bbess\b|bebauungsplan|b-plan", ctx, re.I):
+            return False
         if _BESS_STARK.search(m.group(0)):
             return True
         return not _BESS_NEG.search(text[max(0, m.start() - 80):m.end() + 80])

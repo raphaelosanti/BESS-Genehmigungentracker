@@ -75,7 +75,7 @@ jobs:
           key: bess-cache-${{ matrix.land }}-${{ github.run_id }}
           restore-keys: bess-cache-${{ matrix.land }}-
       - name: Beschlüsse sammeln (nur Neues; Bestand liegt in daten/)
-        timeout-minutes: 230
+        timeout-minutes: 170
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -89,7 +89,7 @@ jobs:
             --seit "$SEIT" $VORN --daten daten --out "/tmp/${{ matrix.land }}.xlsx" --parallel 6 --nachklaeren 500 $LLM
       - name: Gemeinden ohne RIS – Bekanntmachungen auf der Homepage (Rest der Laufzeit)
         if: always() && hashFiles('quellen/homepage.csv') != ''
-        timeout-minutes: 90
+        timeout-minutes: 70
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -103,7 +103,7 @@ jobs:
             --seit "$SEIT" $VORN --daten daten --out "/tmp/${{ matrix.land }}_homepage.xlsx" --parallel 6 $LLM
       - name: Weitere Quellen – IHK-Planverfahrenslisten, Hessen-Verzeichnis, Amtsblätter
         if: always()
-        timeout-minutes: 95
+        timeout-minutes: 80
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

@@ -26,7 +26,7 @@ FAELLE = [
      "Der Gemeinderat fasst den Satzungsbeschluss gemäß § 10 Abs. 1 BauGB für den Solarpark mit Batteriespeicher.",
      "Satzungsbeschluss", None, None, "", "Co-Location PV"),
 ]
-NEGATIV = ["Wärmespeicher Nahwärmenetz Neubaugebiet", "Regenwasserspeicher Grundschule", "Pumpspeicherkraftwerk Planung"]
+NEGATIV = ["Anschaffung eines E-Fahrzeugs mit Batterie für das Ordnungsamt", "Satzung über die Abfallbeseitigung: Entsorgung von Altbatterien", "Wärmespeicher Nahwärmenetz Neubaugebiet", "Regenwasserspeicher Grundschule", "Pumpspeicherkraftwerk Planung"]
 
 
 def main() -> int:
