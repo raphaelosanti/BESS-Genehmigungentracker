@@ -1,0 +1,5702 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BB-0001",
+    "Project_ID": "BESS-BB-0001",
+    "Operator": "Lausitz Energie Kraftwerke AG",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2023-06-07",
+    "First_Decision_Date": "2023-06-07",
+    "Municipality": "Teichland",
+    "District": "Spree-Neiße",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=7820&voselect=3013",
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/getfile.php?id=100040&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4288,
+     51.8108
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BB-0002",
+    "Project_ID": "BESS-BB-0002",
+    "Operator": "Lausitz Energie Kraftwerke AG",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2024-02-03",
+    "First_Decision_Date": "2024-02-03",
+    "Municipality": "Teichland",
+    "District": "Spree-Neiße",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=8113",
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/getfile.php?id=104931&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4241,
+     51.81249
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Industriegebiet Kraftwerk Jänschwalde",
+    "Project_ID": "BESS-BB-0003",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2024-03-06",
+    "First_Decision_Date": "2024-03-06",
+    "Municipality": "Teichland",
+    "District": "Spree-Neiße",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=8175&voselect=3127",
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/getfile.php?id=106153&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4288,
+     51.8108
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BB-0004",
+    "Project_ID": "BESS-BB-0004",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2024-05-04",
+    "First_Decision_Date": "2024-05-04",
+    "Municipality": "Turnow-Preilack",
+    "District": "Spree-Neiße",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/to0050.php?__ktonr=22893"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4,
+     51.866666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BB-0005",
+    "Project_ID": "BESS-BB-0005",
+    "Operator": "Harmony Energy GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2024-05-07",
+    "First_Decision_Date": "2024-05-07",
+    "Municipality": "Bliesdorf",
+    "District": "Märkisch-Oderland",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=6570&voselect=1799",
+     "http://buergerinfo.barnim-oderbruch.de/getfile.php?id=75675&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.17005,
+     52.65884
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BB-0006",
+    "Project_ID": "BESS-BB-0006",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2025-02-01",
+    "First_Decision_Date": "2025-02-01",
+    "Municipality": "Teichland",
+    "District": "Spree-Neiße",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=8576&voselect=3258",
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/getfile.php?id=112810&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4288,
+     51.8108
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Sondergebiet Großbatteriespeicher am Umspannwerk Metzdorf-Nord",
+    "Project_ID": "BESS-BB-0007",
+    "Operator": "Harmony Energy\nGmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-02-07",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-03-01",
+    "First_Decision_Date": "2025-02-07",
+    "Municipality": "Bliesdorf",
+    "District": "Märkisch-Oderland",
+    "State": "Brandenburg",
+    "Area_ha": 1.4,
+    "Power_MW": 88.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "88 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=6907&voselect=1834",
+     "http://buergerinfo.barnim-oderbruch.de/getfile.php?id=79185&type=do",
+     "http://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=6906&voselect=1835",
+     "http://buergerinfo.barnim-oderbruch.de/getfile.php?id=79177&type=do",
+     "http://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=6907&voselect=1835"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.17005,
+     52.65884
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicheranlage Metzdorf",
+    "Project_ID": "BESS-BB-0008",
+    "Operator": "Neoen Renewables Deutschland GmbH",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-03-01",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-03-01",
+    "First_Decision_Date": null,
+    "Municipality": "Bliesdorf",
+    "District": "Märkisch-Oderland",
+    "State": "Brandenburg",
+    "Area_ha": 3.3,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=7024&voselect=1840",
+     "http://buergerinfo.barnim-oderbruch.de/getfile.php?id=80566&type=do",
+     "http://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=7025&voselect=1840",
+     "http://buergerinfo.barnim-oderbruch.de/getfile.php?id=80571&type=do",
+     "http://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=6961&voselect=1835",
+     "http://buergerinfo.barnim-oderbruch.de/getfile.php?id=79805&type=do",
+     "http://buergerinfo.barnim-oderbruch.de/vo0050.php?__kvonr=6962&voselect=1835",
+     "http://buergerinfo.barnim-oderbruch.de/getfile.php?id=79811&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.17005,
+     52.65884
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BB-0009",
+    "Project_ID": "BESS-BB-0009",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2025-04-02",
+    "First_Decision_Date": "2025-04-02",
+    "Municipality": "Heinersbrück",
+    "District": "Spree-Neiße",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=8648&voselect=3277",
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/getfile.php?id=114299&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5074,
+     51.81986
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BB-0010",
+    "Project_ID": "BESS-BB-0010",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2025-04-04",
+    "First_Decision_Date": "2025-04-04",
+    "Municipality": "Tauer",
+    "District": "Spree-Neiße",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=8645&voselect=3312",
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/getfile.php?id=114248&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.45,
+     51.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BB-0011",
+    "Project_ID": "BESS-BB-0011",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2025-05-06",
+    "First_Decision_Date": "2025-05-06",
+    "Municipality": "Teichland",
+    "District": "Spree-Neiße",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=8667&voselect=3259",
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/getfile.php?id=114612&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4288,
+     51.8108
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicher mit Umspannwerk Groß Schauen",
+    "Project_ID": "BESS-BB-0012",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision_Date": "2025-07-25",
+    "First_Decision_Date": "2025-07-25",
+    "Municipality": "Storkow (Mark)",
+    "District": null,
+    "State": "Brandenburg",
+    "Area_ha": 4.04,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://bb.beteiligung.diplanung.de/verfahren/f98f9a91-94b4-44ae-9e68-d0e12621cc52/public/detail"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.90481,
+     52.23882
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicher am Umspannwerk Kölsa, Birkenweg",
+    "Project_ID": "BESS-BB-0013",
+    "Operator": "MITNETZ Strom mbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-08-25",
+    "Phase": "Auslegung/Abwägung",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
+    "Last_Decision_Date": "2026-08-24",
+    "First_Decision_Date": "2025-08-25",
+    "Municipality": "Falkenberg/Elster",
+    "District": null,
+    "State": "Brandenburg",
+    "Area_ha": 3.0,
+    "Power_MW": 200.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "200 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://bb.beteiligung.diplanung.de/verfahren/cf75489a-fa07-4d57-aefe-21669ba99029/public/detail",
+     "https://bb.beteiligung.diplanung.de/verfahren/c67e4778-a778-4937-9cf6-b2be6395eeeb/public/detail",
+     "https://bb.beteiligung.diplanung.de/verfahren/b05cdf92-4c3e-40c1-b7a2-1f08d1e001af/public/detail"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.20989,
+     51.58143
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BB-0014",
+    "Project_ID": "BESS-BB-0014",
+    "Operator": "Stromfeld GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": true,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Tauer",
+    "District": "Spree-Neiße",
+    "State": "Brandenburg",
+    "Area_ha": 5.0,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/vo0050.php?__kvonr=9426",
+     "https://www.amtpeitz.de/sessionnet/buergerinfo/getfile.php?id=128120&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.45,
+     51.9
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Errichtung eines 23 MW Batteriespeicherkraftwerks",
+    "Project_ID": "BESS-BB-0015",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": "2024-08-08",
+    "First_Decision_Date": "2024-08-08",
+    "Municipality": "Sydower Fließ",
+    "District": "Barnim",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Power_MW": 23.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "23 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.sydower-fliess.de/wp-content/uploads/2024/12/Protokoll-12.09.2024.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.71918,
+     52.7089
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark und Batteriespeicher Märkisch \nWilmersdorf",
+    "Project_ID": "BESS-BB-0016",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-07-08",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-07-08",
+    "First_Decision_Date": "2026-07-08",
+    "Municipality": "Trebbin",
+    "District": "Teltow-Fläming",
+    "State": "Brandenburg",
+    "Area_ha": 12.3,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2026/Amtsblatt_November_2026.pdf",
+     "https://www.stadt-trebbin.de/fileadmin/Gemeinde/Amtsbl%C3%A4tter/2026/Amtsblatt_September_2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.23962,
+     52.25261
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Informationspflichten bei der Erhebung von Daten \nim Rahmen der Öffentlichkeitsbeteiligung nach BauGB \n(Art. 13 DSGVO)",
+    "Project_ID": "BESS-BB-0017",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-09-14",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-09-14",
+    "First_Decision_Date": "2026-09-14",
+    "Municipality": "Kolkwitz/Gołkojce",
+    "District": "Spree-Neiße",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://gemeinde-kolkwitz.de/wp-content/uploads/2026/09/amtsblatt-kolkwitz-sept.-2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.24575,
+     51.749555555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Haus Elisa-\nbeth",
+    "Project_ID": "BESS-BB-0018",
+    "Operator": "GmbH & Co. KG",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-10-01",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-10-01",
+    "First_Decision_Date": "2026-10-01",
+    "Municipality": "Guben",
+    "District": "Spree-Neiße",
+    "State": "Brandenburg",
+    "Area_ha": 20.0,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.guben.de/images/downloads/aktuell/neisse-echo/NE_2026/Amt_14_2026_10_16.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.62546,
+     51.93416
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BB-0019",
+    "Project_ID": "BESS-BB-0019",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Lübben",
+    "District": "Dahme-Spreewald",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2026/2026-12-amtsblatt-et-11.12.26.pdf?cid=1e5g"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.83245,
+     51.96062
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Erneuerbarer \nEnergie",
+    "Project_ID": "BESS-HE-0001",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location Wind",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2024-05-03",
+    "First_Decision_Date": "2023-06-05",
+    "Municipality": "Pohlheim",
+    "District": "Gießen",
+    "State": "Hessen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": 20.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://sitzungsdienst.pohlheim.de/bi/vo0050.asp?__kvonr=10849&voselect=4858",
+     "https://sitzungsdienst.pohlheim.de/bi/getfile.asp?id=59536&type=do",
+     "https://sitzungsdienst.pohlheim.de/bi/vo0050.asp?__kvonr=10849&voselect=4766",
+     "https://sitzungsdienst.pohlheim.de/bi/vo0050.asp?__kvonr=11108",
+     "https://sitzungsdienst.pohlheim.de/bi/getfile.asp?id=64224&type=do",
+     "https://sitzungsdienst.pohlheim.de/bi/vo0050.asp?__kvonr=11108&voselect=4975",
+     "https://sitzungsdienst.pohlheim.de/bi/vo0050.asp?__kvonr=11108&voselect=4965"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.733333333,
+     50.525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "auf Grund anhaltender Schwierigkeiten in mehreren Bereichen",
+    "Project_ID": "BESS-HE-0002",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2024-09-23",
+    "First_Decision_Date": "2024-09-23",
+    "Municipality": "Cölbe",
+    "District": "Marburg-Biedenkopf",
+    "State": "Hessen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://rim.ekom21.de/coelbe/vorgang/?__=UGhVM0hpd2NXNFdFcExjZfJCKa-n2XqxH_zDrJCXTHk",
+     "https://rim.ekom21.de/coelbe/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZeClCohfyC7Q1BS-f1FLLAkz_cD_jEreDS-yoyHZpV2Q/Anfrage_XII-2024-0725.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.784166666,
+     50.850555555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Navigation für mobile Geräte",
+    "Project_ID": "BESS-HE-0003",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision_Date": "2025-07-03",
+    "First_Decision_Date": "2025-07-03",
+    "Municipality": "Glashütten",
+    "District": "Hochtaunuskreis",
+    "State": "Hessen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://rim.ekom21.de/glashuetten/vorgang/?__=UGhVM0hpd2NXNFdFcExjZXYyMvk9tLPyGELpVKbk23s",
+     "https://rim.ekom21.de/glashuetten/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZTfX4kQ_wK-e3lqZCKgtdj-f3m1SoZuR8vfbbNh-vanf/Beschluss-Vorlage_1020-GV-XIX.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.4,
+     50.21667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicher Auf dem \nRußland",
+    "Project_ID": "BESS-HE-0004",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-06-27",
+    "Phase": "Auslegung/Abwägung",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-02-26",
+    "First_Decision_Date": "2025-06-27",
+    "Municipality": "Lollar",
+    "District": "Gießen",
+    "State": "Hessen",
+    "Area_ha": 2.0,
+    "Power_MW": 80.0,
+    "Capacity_MWh": 315.0,
+    "Added Capacity": "80 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.lollar.de/pdfs/flaechennutzungsplaene/auf-dem-russland/karte-aenderung-des-flaechennutzungsplanes-im-bereich-batteriespeicher-auf-dem-russland.pdf?cid=8tj",
+     "https://www.lollar.de/pdfs/flaechennutzungsplaene/auf-dem-russland/natura-2000-prognose-bebauungsplan-sowie-aenderung-des-fnps-batteriespeicher-auf-dem-russland.pdf?cid=8ta",
+     "https://www.lollar.de/pdfs/flaechennutzungsplaene/auf-dem-russland/begruendung-aenderung-des-flaechennutzungsplanes-im-bereich-des-bebauungsplanes-batteriespeicher-auf-dem-russland.pdf?cid=8tg"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.70495,
+     50.64652
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Krofdorfer Forst",
+    "Project_ID": "BESS-HE-0005",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-07-11",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-07-11",
+    "First_Decision_Date": "2025-07-11",
+    "Municipality": "Lollar",
+    "District": "Gießen",
+    "State": "Hessen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.lollar.de/pdfs/flaechennutzungsplaene/auf-dem-russland/bebauungsplan-batteriespeicher-auf-dem-russland.pdf?cid=8tp"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.70238,
+     50.60528
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Großbatteriespeicher",
+    "Project_ID": "BESS-HE-0006",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-07-11",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-07-11",
+    "First_Decision_Date": "2026-07-11",
+    "Municipality": "Bad König",
+    "District": "Odenwaldkreis",
+    "State": "Hessen",
+    "Area_ha": 0.2,
+    "Power_MW": 2.4,
+    "Capacity_MWh": null,
+    "Added Capacity": "2.4 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.badkoenig.de/rathaus-service/aktuelles/amtliche-bekanntmachungen/bekanntmachungen-der-stadt-bad-koenig/bebauungsplan-grossbatteriespeicher/2-bebauungsplan-grossbatteriespeicher-begruendung-vorentwurfjuli2026.pdf?cid=5nx"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.0075,
+     49.7432
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicher Niedermittlau",
+    "Project_ID": "BESS-HE-0007",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-01-19",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-01-19",
+    "First_Decision_Date": "2026-01-19",
+    "Municipality": "Hasselroth",
+    "District": null,
+    "State": "Hessen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.hasselroth.de/buergerportal/aktuelles/oeffentliche-bekanntmachungen/teil-aenderung-des-flaechennutzungsplanes-der-gemeinde-im-bereich-batteriespeicher-niedermittlau-hessisches-verwaltungsverfahrensgesetz-hvwvfg-fuer-den-geplanten-neubau-einer-erdgastransportleitung-der-spessart-odenwald-leitung-spo-hier-abschnitt-hessen-nord-pla-von-der-ortslage-wirtheim-gemeinde-biebergemuend-bis-zur-ortslage-klein-auheim-stadt-hanau-anhoerungsverfahren-1/20260109-oeb-bauleitplanung-flaechennutzungsplanes-batteriespeicher.pdf?cid=1sf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.1,
+     50.166666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-HE-0008",
+    "Project_ID": "BESS-HE-0008",
+    "Operator": "Farmakis Vermögensverwaltungs eG",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-02-12",
+    "First_Decision_Date": "2026-02-12",
+    "Municipality": "Neu-Isenburg",
+    "District": null,
+    "State": "Hessen",
+    "Area_ha": null,
+    "Power_MW": 54.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "54 MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://neu-isenburg.de/medien/downloads/leben-und-wohnen/bau-und-planung/bp53a/A13-Energiekonzept.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.697083333,
+     50.055763888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-HE-0009",
+    "Project_ID": "BESS-HE-0009",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-12-12",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2024-12-12",
+    "First_Decision_Date": "2024-12-12",
+    "Municipality": "Morschen",
+    "District": "Schwalm-Eder-Kreis",
+    "State": "Hessen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://cdn.website-editor.net/s/3d0c530e754a46b7be70e715f9b00d57/files/uploaded/2a-Mo-2-Solar+Wichte-E-2000-Urkunde_20251125.pdf?Expires=1800156484&Signature=mL1idjLFpfk-DQgUCdsVoWgJkKKxUXlonwKpIMskyh3iEbjJT~cJAONPagB-YmroINw~YpFqGG1IEvCm23l59Y4lmTp9sSCmhWclo-dau8QaF~npn8YSa3UjpaUuOfdudVQ9Teqgb6W~TFwaoiaEiXy~3HvMvYDASlXYe1T2IUgi5QSYlKCVQ2~oiZS~ML3Wx~kenz0sewpD5v96~r2JmCcsvSz1NDnq1E9sisR2F~rWDKfk439wRBDxFsinr0wHpMS2luHDqTOhckDqLXk~8EAho2pmAO5ghfh0KRhTUEUcox2yP12Dw7ZhglVaOSP1~qbB3dPe1fD6nJc4shk6qA__&Key-Pair-Id=K2NXBXLF010TJW"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.6,
+     51.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark + Batteriespeicher \nMorschen Am alten Berg",
+    "Project_ID": "BESS-HE-0010",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": "2026-06-18",
+    "First_Decision_Date": "2026-06-18",
+    "Municipality": "Morschen",
+    "District": "Schwalm-Eder-Kreis",
+    "State": "Hessen",
+    "Area_ha": 6.1,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://cdn.website-editor.net/s/3d0c530e754a46b7be70e715f9b00d57/files/uploaded/%C3%96B+Satzung+Am+Alten+Berg.pdf?Expires=1800121971&Signature=KYL1rFeg8robCK0F8wPqtgGbqXBctUwd2xwf3VnKvHDA363T-aeXSnj~8FoVxwGfkBNMUhMssueIYwTiXrcIT4AixSsNs5j2bI1UXbZ1Kjeb2cZK3If8WxBlLI93yMEf~0U5EgWUDaIlbnFs2918owIZlq7QFvC6Y5zO7MtEcdl91paX6Wl8pLsPae1k~MUPraq7kGiq5m7yCOOffX2e3504PKSWqG5bPQEPy3lP8QQUxgGw8JfstYwEBHa-k~0d~XtcE5A5m9~r3uC1WvscpYdtcCK5gwAUQbNutOBkt-QKDoqo73jn6hkSQC~lgewPQNQ4v1vJ-QB5WlSqhk2C2w__&Key-Pair-Id=K2NXBXLF010TJW"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.60578,
+     51.06419
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Flächenmanagement",
+    "Project_ID": "BESS-HE-0011",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location Wind",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Fuldabrück",
+    "District": "Kassel",
+    "State": "Hessen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.fuldabrueck.de/fileadmin/media/Artikel/2025/klimaschutzkonzept/Integriertes-Klimaschutzkonzept-der-Gemeinde-Fuldabr%C3%BCck.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.476666666,
+     51.244444444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Sondergebiet Batterieelektrischer Speicher nebst Umspannwerk",
+    "Project_ID": "BESS-MV-0001",
+    "Operator": "NEED. THE CHANGE YOU WANT.  \n \n \nToRa GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-03-07",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-03-07",
+    "First_Decision_Date": "2025-03-07",
+    "Municipality": "Obere Warnow",
+    "District": null,
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": 5.0,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=4802&smcspf=4",
+     "https://bis.amt-parchimer-umland.de/getfile.asp?id=406608&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.86335,
+     53.515
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriepark Ziegendorf inkl. Umspannwerk",
+    "Project_ID": "BESS-MV-0002",
+    "Operator": "DVA\n3-Lageplan Batteriepark\n \nEpping Projekt 8.28 GmbH & Co. KG",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-06-01",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-06-04",
+    "First_Decision_Date": "2025-06-01",
+    "Municipality": "Ziegendorf",
+    "District": null,
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": 13.0,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=4972&smcspf=4",
+     "https://bis.amt-parchimer-umland.de/getfile.asp?id=406838&type=do",
+     "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=5164&smcspf=4",
+     "https://bis.amt-parchimer-umland.de/getfile.asp?id=407177&type=do",
+     "https://bis.amt-parchimer-umland.de/vo0050.asp?__kvonr=5539&smcspf=4",
+     "https://bis.amt-parchimer-umland.de/getfile.asp?id=407795&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.85894,
+     53.30622
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicheranlage nördlich von \nGammelin",
+    "Project_ID": "BESS-MV-0003",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-08-20",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-08-20",
+    "First_Decision_Date": "2026-08-20",
+    "Municipality": "Gammelin",
+    "District": null,
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.amt-hagenow-land.de/medien/dokumente/oeffentliche_bekanntmachung_vorhabenbezogener_bebauungsplan_nr._3_batteriespeicheranlage_noerdlich_von_gammelin_der_gemeinde_gammelin.pdf?20261009084829"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.24276,
+     53.5121
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Krugsdorfer Damm",
+    "Project_ID": "BESS-MV-0004",
+    "Operator": "SOLAR215 GmbH",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-10-10",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-01-13",
+    "First_Decision_Date": "2024-10-10",
+    "Municipality": "Pasewalk",
+    "District": null,
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": 2.5,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.pasewalk.de/wp-content/uploads/2026/04/01_Planzeichnung-vom-20.01.2026.pdf",
+     "https://www.pasewalk.de/wp-content/uploads/2026/04/01_Planzeichnung-.pdf",
+     "https://www.pasewalk.de/wp-content/uploads/2026/04/02_Begruendung.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.98997,
+     53.50627
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Pasewalker \nKirchenforst",
+    "Project_ID": "BESS-MV-0005",
+    "Operator": "6. GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": "2025-01-13",
+    "First_Decision_Date": "2025-01-13",
+    "Municipality": "Pasewalk",
+    "District": null,
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": 2.5,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.pasewalk.de/wp-content/uploads/2026/04/02_Begruendung.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.98997,
+     53.50627
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicheranlage und Datencenter",
+    "Project_ID": "BESS-MV-0006",
+    "Operator": "6. GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-01-20",
+    "Phase": "Auslegung/Abwägung",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-01-20",
+    "First_Decision_Date": "2025-10-27",
+    "Municipality": "Pasewalk",
+    "District": null,
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": 14.3,
+    "Power_MW": 500.0,
+    "Capacity_MWh": 500.0,
+    "Added Capacity": "500 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.pasewalk.de/wp-content/uploads/2026/04/02_Begruendung-vom-20.01.2026.pdf",
+     "https://www.pasewalk.de/wp-content/uploads/2026/04/04_Anlage-zur-Begruendung_A1_Abwaegungsprotokoll-vom-20.01.2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.98997,
+     53.50627
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicheranlage beim krausen Baum südlich von Mühlenhof",
+    "Project_ID": "BESS-MV-0007",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-05-20",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-05-20",
+    "First_Decision_Date": "2026-05-20",
+    "Municipality": "Techentin",
+    "District": null,
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": 4.5,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://amt-goldberg-mildenitz.de/wp-content/uploads/2026/05/05-Heimatbote-Mai-2026-amtl.-Teil.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.9557,
+     53.55357
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Gewerbepark Sabower Höhe",
+    "Project_ID": "BESS-MV-0008",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-08-18",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-08-18",
+    "First_Decision_Date": "2026-08-18",
+    "Municipality": "Schönberg",
+    "District": null,
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.schoenberger-land.de/media/custom/2618_4320_1.PDF?1787812272"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.916666666,
+     53.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Gewerbepark Sabower Höhe",
+    "Project_ID": "BESS-MV-0009",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-08-18",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-08-18",
+    "First_Decision_Date": "2026-08-18",
+    "Municipality": "Papenhusen",
+    "District": "Stepenitztal",
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.schoenberger-land.de/media/custom/2618_4320_1.PDF?1787812272"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.066666666,
+     53.883333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Energiespeicherung und Verarbeitung",
+    "Project_ID": "BESS-MV-0010",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-08-20",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-08-20",
+    "First_Decision_Date": "2026-08-20",
+    "Municipality": "Gammelin",
+    "District": null,
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amt-hagenow-land.de/medien/dokumente/oeffentliche_bekanntmachung_au2.pdf?20261009084427"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.2333,
+     53.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PVA Schmadebeck",
+    "Project_ID": "BESS-MV-0012",
+    "Operator": "Umweltprüfung \nTA  Technische Anleitung \nUB  Umweltbericht \nUG",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-12-04",
+    "Phase": "Satzung/rechtskräftig",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-12-05",
+    "First_Decision_Date": "2026-12-01",
+    "Municipality": "Kröpelin",
+    "District": "Rostock",
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": 49.5,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.stadt-kroepelin.de/wp-content/uploads/2026/12/01-2026_08_18_Kroepelin_B-Plan_Nr.19_-PV-Schmadebeck_Geaenderter_Entwurf.pdf",
+     "https://www.stadt-kroepelin.de/wp-content/uploads/2026/12/04-UB_BPlan-19_PVA-Schmadebeck_20260818.pdf",
+     "https://www.stadt-kroepelin.de/wp-content/uploads/2026/12/05-B-Plan_Nr.19-PV-Schmadebeck_Artenschutzrechtlicher-Fachbeitrag-13-11-2025_compressed.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.783333333,
+     54.066666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicheranlage Zeven-Nord",
+    "Project_ID": "BESS-NI-0001",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-08-04",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-09-04",
+    "First_Decision_Date": "2023-08-04",
+    "Municipality": "Zeven",
+    "District": "Rotenburg (Wümme)",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://ris.zeven.de/sessionnet/bi/vo0050.asp?__kvonr=8532",
+     "https://ris.zeven.de/sessionnet/bi/getfile.asp?id=97088&type=do",
+     "https://ris.zeven.de/sessionnet/bi/vo0050.asp?__kvonr=8551",
+     "https://ris.zeven.de/sessionnet/bi/getfile.asp?id=97533&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.278888888,
+     53.296944444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Photovoltaik-Freiflächenanlage Zicherie – westlich B244",
+    "Project_ID": "BESS-NI-0002",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-12-11",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-12-11",
+    "First_Decision_Date": "2023-12-11",
+    "Municipality": "Brome",
+    "District": "Gifhorn",
+    "State": "Niedersachsen",
+    "Area_ha": 65.0,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.brome.de/wp-content/uploads/2025/02/7_Auszug-umweltbezogene-Stellungnahmen.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.95,
+     52.6
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Biogasanlage Brauel",
+    "Project_ID": "BESS-NI-0003",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-05-04",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-05-04",
+    "First_Decision_Date": "2025-05-04",
+    "Municipality": "Zeven",
+    "District": "Rotenburg (Wümme)",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://ris.zeven.de/sessionnet/bi/vo0050.asp?__kvonr=9171",
+     "https://ris.zeven.de/sessionnet/bi/getfile.asp?id=112881&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.278888888,
+     53.296944444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Photovoltaik-Freiflächenanlage Hatzte",
+    "Project_ID": "BESS-NI-0004",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-02-07",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-02-07",
+    "First_Decision_Date": "2026-02-07",
+    "Municipality": "Elsdorf",
+    "District": "Rotenburg (Wümme)",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://ris.zeven.de/sessionnet/bi/vo0050.asp?__kvonr=9467",
+     "https://ris.zeven.de/sessionnet/bi/getfile.asp?id=120464&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.350555555,
+     53.2425
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Großbatterie nördlich Gießereiweg",
+    "Project_ID": "BESS-NI-0005",
+    "Operator": "Elgin Energy GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-04-03",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-04-03",
+    "First_Decision_Date": "2026-04-03",
+    "Municipality": "Barsinghausen",
+    "District": "Region Hannover",
+    "State": "Niedersachsen",
+    "Area_ha": 21.0,
+    "Power_MW": 51.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "51 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://ratsinfo.barsinghausen.de/bi/vo0050.php?__kvonr=6253",
+     "http://ratsinfo.barsinghausen.de/bi/getfile.php?id=144110&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.45,
+     52.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Gemeinde",
+    "Project_ID": "BESS-NI-0006",
+    "Operator": "BESS Dion GmbH & Co. KG",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-04-07",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": true,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-04-07",
+    "First_Decision_Date": "2026-04-07",
+    "Municipality": "Lamspringe",
+    "District": "Lamspringe",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Power_MW": 400.0,
+    "Capacity_MWh": 1600.0,
+    "Added Capacity": "400 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://www.lamspringe.de/buergerinformationssystem/vo020.asp?VOLFDNR=2397",
+     "http://www.lamspringe.de/buergerinformationssystem/___tmp/tmp/45081036/v6DLDkvVAsuolmEqpPFROraRUQZk4alU9UkgOZHr/mhhrgGrR/12-Anlagen/01/AnschreibenNION.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.01105,
+     51.96071
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Großbatteriespeicher West",
+    "Project_ID": "BESS-NI-0008",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bohmte",
+    "District": "Osnabrück",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://bohmteris.itebo.de/bi/vo0050.asp?__kvonr=5088",
+     "https://bohmteris.itebo.de/bi/getfile.asp?id=48592&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.24263,
+     52.35114
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Wiefelstede-Ofenerfeld, Ofenerfelder Straße",
+    "Project_ID": "BESS-NI-0009",
+    "Operator": "H-Bess GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2024-04-15",
+    "First_Decision_Date": "2024-04-15",
+    "Municipality": "Wiefelstede",
+    "District": "Ammerland",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://wiefelstede.de/wp-content/uploads/2025/11/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2024.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.117222222,
+     53.258055555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Vorhabenbezogener \nBebauungsplan",
+    "Project_ID": "BESS-NI-0010",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-10-30",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-10-30",
+    "First_Decision_Date": "2026-10-30",
+    "Municipality": "Hameln",
+    "District": "Hameln-Pyrmont",
+    "State": "Niedersachsen",
+    "Area_ha": 28.0,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.hameln.de/fileadmin/media/Dokumente/Amtsblatt/2026/Amtsblatt_Stadt_Hameln_10H-2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.4079,
+     52.09923
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-NW-0001",
+    "Project_ID": "BESS-NW-0001",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2024-05-06",
+    "First_Decision_Date": "2024-05-06",
+    "Municipality": "Neuss",
+    "District": "Regierungsbezirk Düsseldorf",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://ris-oparl.itk-rheinland.de/Oparl/bodies/0009/papers/vo/27333",
+     "http://ris-oparl.itk-rheinland.de/Oparl/bodies/0009/downloadfiles/a/00208575.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.693888888,
+     51.200277777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-NW-0002",
+    "Project_ID": "BESS-NW-0002",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2024-05-06",
+    "First_Decision_Date": "2024-05-06",
+    "Municipality": "Meerbusch",
+    "District": "Rhein-Kreis Neuss",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://ratsinfo.meerbusch.de/oparl/bodies/0009/papers/vo/27333",
+     "http://ratsinfo.meerbusch.de/oparl/bodies/0009/downloadfiles/a/00208575.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.666666666,
+     51.266666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "WW Erzeugung & Handel",
+    "Project_ID": "BESS-NW-0003",
+    "Operator": "Westfalen Weser Energie \nGmbH & Co. KG",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2024-11-08",
+    "First_Decision_Date": "2024-11-08",
+    "Municipality": "Herford",
+    "District": "Kreis Herford",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": 0.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://herford.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZQhfaSZfjnGPlfrEBRtBymM",
+     "https://herford.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZeWR4KzYdcmh-Uq6K6H8Nw7Fl7c3hWxhEayMP_r86H4P/Vorlage_RA-103-2024.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.673430555,
+     52.114569444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicherpark Blomberg",
+    "Project_ID": "BESS-NW-0004",
+    "Operator": "Verwaltungsgesellschaft mbH",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2024-11-08",
+    "First_Decision_Date": "2024-11-08",
+    "Municipality": "Herford",
+    "District": "Kreis Herford",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": 16.0,
+    "Capacity_MWh": 32.0,
+    "Added Capacity": "16 MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://herford.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZbTkEXdOm47oFCeo5NRuxGE",
+     "https://herford.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZd4f2M5AnOZIm_mBplKjzSrWqJeLuf4T1CNMdDP_bLWe/Vorlage_RA-104-2024.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.673430555,
+     52.114569444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicherpark Blomberg",
+    "Project_ID": "BESS-NW-0005",
+    "Operator": "Verwaltungsgesellschaft mbH",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2024-11-18",
+    "First_Decision_Date": "2024-11-18",
+    "Municipality": "Porta Westfalica",
+    "District": "Kreis Minden-Lübbecke",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": 16.0,
+    "Capacity_MWh": 32.0,
+    "Added Capacity": "16 MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://sitzungsdienst.portawestfalica.de/vorgang/?__=UGhVM0hpd2NXNFdFcExjZSq5Rx2nGc2sIZ6adRMtcHo",
+     "https://sitzungsdienst.portawestfalica.de/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZcKn2rZxxe5FEfXZaMSBu7rTeipMIeJ8A2WIsAx5jUYL/Beschluss-Vorlage_253-2024.pdf",
+     "https://sitzungsdienst.portawestfalica.de/vorgang/?__=UGhVM0hpd2NXNFdFcExjZXpym2j7j9umSJFxTXerq38",
+     "https://sitzungsdienst.portawestfalica.de/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZU_sVQ3xrNRWMRdZvnnOcgl0U4eTs3nS04PEkDn9Erb7/Beschluss-Vorlage_254-2024.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.921372222,
+     52.2401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicher Würgassen",
+    "Project_ID": "BESS-NW-0006",
+    "Operator": "Westfalen Weser Energiespeicher GmbH & Co. KG",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2025-04-28",
+    "First_Decision_Date": "2025-04-28",
+    "Municipality": "Herford",
+    "District": "Kreis Herford",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": 60.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "60 MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://herford.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZSIQMTvRsTZr_czXqxF_Ch4",
+     "https://herford.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZSunhf5Do878GGCy3ygR9C_7pRbHvYHixMzbHInNYU4H/Vorlage_RA-44-2025_1._Ergaenzung.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.673430555,
+     52.114569444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "repowerd",
+    "Project_ID": "BESS-NW-0007",
+    "Operator": "Stadtwerke Hilden GmbH",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Inkrafttreten/Bekanntmachung",
+    "Last_Decision_Date": "2025-07-09",
+    "First_Decision_Date": "2025-06-05",
+    "Municipality": "Hilden",
+    "District": "Kreis Mettmann",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": 4.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://gi.hilden.de/bi/vo0050.asp?__kvonr=10173&voselect=7068",
+     "https://gi.hilden.de/bi/getfile.asp?id=129778&type=do",
+     "https://gi.hilden.de/bi/vo0050.asp?__kvonr=10173&voselect=7070",
+     "https://gi.hilden.de/bi/vo0050.asp?__kvonr=10173&voselect=5850"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.93093,
+     51.16818
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicher Würgassen",
+    "Project_ID": "BESS-NW-0008",
+    "Operator": "Westfalen Weser Energiespeicher GmbH Co. KG",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2025-06-30",
+    "First_Decision_Date": "2025-06-30",
+    "Municipality": "Porta Westfalica",
+    "District": "Kreis Minden-Lübbecke",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": 60.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "60 MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://sitzungsdienst.portawestfalica.de/vorgang/?__=UGhVM0hpd2NXNFdFcExjZfVCgd2S9WlKLyhX63ANhnY",
+     "https://sitzungsdienst.portawestfalica.de/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZYwm9AVmney9PIhmS1Mb7NBHlPi-aKhcJe-lXtLjUz7L/Beschluss-Vorlage_112-2025.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.921372222,
+     52.2401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Auf dem Schilde III",
+    "Project_ID": "BESS-NW-0009",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-03-27",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-03-27",
+    "First_Decision_Date": "2026-03-27",
+    "Municipality": "Bestwig",
+    "District": "Hochsauerlandkreis",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": 27.6,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://bestwig.de/fileadmin/user_upload/0-Jahresberichte/Amtsblatt/Amtsblatt-2026/Amtliches_Bekanntmachungsblatt_JG_52_Nr._2_vom_27.03.2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.41911,
+     51.36252
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Grünland mit Feldge-\nhölzen zwischen Heiligenpesch und Borussiapark",
+    "Project_ID": "BESS-NW-0010",
+    "Operator": "NEW AG",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-04-29",
+    "First_Decision_Date": "2026-04-29",
+    "Municipality": "Mönchengladbach",
+    "District": "Regierungsbezirk Düsseldorf",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": 10.0,
+    "Capacity_MWh": 20.0,
+    "Added Capacity": "10 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://ris-oparl.itk-rheinland.de/Oparl/bodies/0011/papers/vo/21055",
+     "http://ris-oparl.itk-rheinland.de/Oparl/bodies/0011/downloadfiles/a/00265234.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.36204,
+     51.14978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": ") und damit mittelbar an \nder Westfalen Weser Energieerzeugung GmbH & Co. KG (nachfolgend „WWER",
+    "Project_ID": "BESS-NW-0011",
+    "Operator": "Westfalen Weser Energieerzeugung GmbH & Co. KG",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-05-18",
+    "First_Decision_Date": "2026-05-18",
+    "Municipality": "Porta Westfalica",
+    "District": "Kreis Minden-Lübbecke",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://sitzungsdienst.portawestfalica.de/vorgang/?__=UGhVM0hpd2NXNFdFcExjZUluwnD94cFkJXpHBi6jIco",
+     "https://sitzungsdienst.portawestfalica.de/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZcvfbXWbUahbL4xGftql_4SPk8zcN8IqfB3vhuNLBZkX/Beschluss-Vorlage_105-2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.921372222,
+     52.2401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Mühlenbachtal",
+    "Project_ID": "BESS-NW-0012",
+    "Operator": "NEW NiederrheinWasser GmbH",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-08-03",
+    "First_Decision_Date": "2026-08-03",
+    "Municipality": "Mönchengladbach",
+    "District": "Regierungsbezirk Düsseldorf",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": 683.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "683 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://ris-oparl.itk-rheinland.de/Oparl/bodies/0011/papers/vo/21315",
+     "http://ris-oparl.itk-rheinland.de/Oparl/bodies/0011/downloadfiles/a/00269237.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.36204,
+     51.14978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-NW-0013",
+    "Project_ID": "BESS-NW-0013",
+    "Operator": "Kronos Solar GmbH",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-12-08",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-12-08",
+    "First_Decision_Date": "2026-12-08",
+    "Municipality": "Issum",
+    "District": "Kreis Kleve",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": 50.02,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://ris.issum.de/vorgang/?__=UGhVM0hpd2NXNFdFcExjZSQRjX6abpST0NRYru4aifo",
+     "https://ris.issum.de/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZd8Fqg9aZLOuqkcJi4_FVW3o3dT91Bo_wvrLjv-os_Uv/Beschlussvorlage_0225.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.43333,
+     51.53333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Klimafit Ruhr",
+    "Project_ID": "BESS-NW-0014",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Inkrafttreten/Bekanntmachung",
+    "Last_Decision_Date": "2026-12-31",
+    "First_Decision_Date": "2026-12-31",
+    "Municipality": "Bönen",
+    "District": "Kreis Unna",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.boenen.de/fileadmin/media/bilder/FB_III/Planen_und_Bauen/Foerderprogramme/Foerderrichtlinie_Speicher2026_RVR_Boenen.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.759166666,
+     51.598611111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-NW-0015",
+    "Project_ID": "BESS-NW-0015",
+    "Operator": "Stadtwerke Hilden GmbH",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2025-07-09",
+    "First_Decision_Date": "2025-07-09",
+    "Municipality": "Hilden",
+    "District": "Kreis Mettmann",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.hilden.de/dokumente/amtsblatt/2025/amtsblatt-14-2025-01.07.2025.pdf?cid=c8v"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.939444444,
+     51.171388888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-NW-0016",
+    "Project_ID": "BESS-NW-0016",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Satzungsbeschluss",
+    "Last_Decision_Date": "2026-05-29",
+    "First_Decision_Date": "2026-05-29",
+    "Municipality": "Schöppingen",
+    "District": "Kreis Borken",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.schoeppingen.de/downloads/datei/M2UxODU5ODQ3NDdjMjdmZTNnWlFTZXM5cDZiMHFHclRkdWJBVk5wYmw1cHcwbnpxUEpTd1dzMys2eFhVcFNHVG5rZElUNDd5R3lyQnJXWkl5TklrQnltV3lnUWRzaUQ5SExjUW8rWXlBeUpDcFIwTEpwZ2p4d0NVNk91VHpzc3ZmZXpMdFlabFZQRzZJcTk0L1YzVGZQeGk1U0dqMkZ2MHpXZGUrUT09"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.233055555,
+     52.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "FFPV Buschfelder Hof",
+    "Project_ID": "BESS-NW-0017",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-07-09",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-07-09",
+    "First_Decision_Date": "2026-07-09",
+    "Municipality": "Heimbach",
+    "District": "Kreis Düren",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.heimbach-eifel.de/downloads/bekanntmachunge/02-Amtliche-Bekanntmachung-Aufstellungsbeschluss.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.483055555,
+     50.633055555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0001",
+    "Project_ID": "BESS-RP-0001",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2023-01-11",
+    "First_Decision_Date": "2023-01-11",
+    "Municipality": "Faid",
+    "District": "Cochem-Zell",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://vgcochem.gremien.info/oparl/paper/20231101100063",
+     "https://vgcochem.gremien.info/api.php?document_type_id=4&submission_id=20231101100063&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.11951,
+     50.14454
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0002",
+    "Project_ID": "BESS-RP-0002",
+    "Operator": "Kyon Energy GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2023-03-30",
+    "First_Decision_Date": "2023-03-30",
+    "Municipality": "Faid",
+    "District": "Cochem-Zell",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://vgcochem.gremien.info/oparl/paper/20233003100313",
+     "https://vgcochem.gremien.info/api.php?document_type_id=4&submission_id=20233003100313&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.119166666,
+     50.144722222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0003",
+    "Project_ID": "BESS-RP-0003",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2023-07-14",
+    "First_Decision_Date": "2023-07-14",
+    "Municipality": "Müden (Mosel)",
+    "District": "Cochem-Zell",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://vgcochem.gremien.info/oparl/paper/20231407100665",
+     "https://vgcochem.gremien.info/api.php?document_type_id=4&submission_id=20231407100665&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.33947,
+     50.18498
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0004",
+    "Project_ID": "BESS-RP-0004",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2023-11-06",
+    "First_Decision_Date": "2023-11-06",
+    "Municipality": "Insheim",
+    "District": "Verbandsgemeinde Herxheim",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://herxheim.gremien.info/oparl/paper/20232408100738",
+     "https://herxheim.gremien.info/api.php?document_type_id=4&submission_id=20232408100738&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.147222222,
+     49.165277777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0005",
+    "Project_ID": "BESS-RP-0005",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2023-11-07",
+    "First_Decision_Date": "2023-11-07",
+    "Municipality": "Faid",
+    "District": "Cochem-Zell",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://vgcochem.gremien.info/oparl/paper/20230711100915",
+     "https://vgcochem.gremien.info/api.php?document_type_id=4&submission_id=20230711100915&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.11951,
+     50.14454
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0006",
+    "Project_ID": "BESS-RP-0006",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2024-04-18",
+    "First_Decision_Date": "2024-04-18",
+    "Municipality": "Monzingen",
+    "District": "Bad Kreuznach",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://vg-nahe-glan.gremien.info/oparl/paper/2024221804100009",
+     "https://vg-nahe-glan.gremien.info/api.php?document_type_id=4&submission_id=2024221804100009&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.59284,
+     49.79763
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0007",
+    "Project_ID": "BESS-RP-0007",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2024-04-22",
+    "First_Decision_Date": "2024-04-22",
+    "Municipality": "Buchholz",
+    "District": "Verbandsgemeinde Asbach",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://ratsinfo-vg-asbach.gremien.info/oparl/paper/202432204100022",
+     "https://ratsinfo-vg-asbach.gremien.info/api.php?document_type_id=4&submission_id=202432204100022&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.394166666,
+     50.689444444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0008",
+    "Project_ID": "BESS-RP-0008",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2024-10-04",
+    "First_Decision_Date": "2024-10-04",
+    "Municipality": "Neuhemsbach",
+    "District": "Kaiserslautern",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://enkenbach-alsenborn.gremien.info/oparl/paper/20240410100715",
+     "https://enkenbach-alsenborn.gremien.info/api.php?document_type_id=4&submission_id=20240410100715&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.925277777,
+     49.523055555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0009",
+    "Project_ID": "BESS-RP-0009",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2024-10-31",
+    "First_Decision_Date": "2024-10-31",
+    "Municipality": "Enkenbach-Alsenborn",
+    "District": "Kaiserslautern",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://enkenbach-alsenborn.gremien.info/oparl/paper/20243110100813",
+     "https://enkenbach-alsenborn.gremien.info/api.php?document_type_id=4&submission_id=20243110100813&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.9025,
+     49.490555555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0011",
+    "Project_ID": "BESS-RP-0011",
+    "Operator": "HTP Ingenieur GmbH & Co. KG",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2025-05-04",
+    "First_Decision_Date": "2025-05-04",
+    "Municipality": "Mendig",
+    "District": "Verbandsgemeinde Mendig",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo.mendig.de/vo0050.asp?__kvonr=8957&voselect=1332",
+     "https://buergerinfo.mendig.de/getfile.asp?id=59968&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.280833333,
+     50.374444444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0012",
+    "Project_ID": "BESS-RP-0012",
+    "Operator": "UrStrom Bürgerenergie eG",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-11-18",
+    "First_Decision_Date": "2025-05-28",
+    "Municipality": "Gensingen",
+    "District": "Mainz-Bingen",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://vg-sg.gremien.info/oparl/paper/20252805100245",
+     "https://vg-sg.gremien.info/api.php?document_type_id=4&submission_id=20252805100245&id=69&inline=true",
+     "https://vg-sg.gremien.info/oparl/paper/20252805100246",
+     "https://vg-sg.gremien.info/api.php?document_type_id=4&submission_id=20252805100246&id=69&inline=true",
+     "https://vg-sg.gremien.info/oparl/paper/20261811100377",
+     "https://vg-sg.gremien.info/api.php?document_type_id=4&submission_id=20261811100377&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.928055555,
+     49.898055555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0013",
+    "Project_ID": "BESS-RP-0013",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2025-10-06",
+    "First_Decision_Date": "2025-10-06",
+    "Municipality": "Dexheim",
+    "District": "Verbandsgemeinde Rhein-Selz",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://rhein-selz.gremien.info/oparl/paper/3940610100027",
+     "https://rhein-selz.gremien.info/api.php?document_type_id=4&submission_id=3940610100027&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.31667,
+     49.84722
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0014",
+    "Project_ID": "BESS-RP-0014",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2025-11-11",
+    "First_Decision_Date": "2025-11-11",
+    "Municipality": "Gensingen",
+    "District": "Mainz-Bingen",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://vg-sg.gremien.info/oparl/paper/20251111100506",
+     "https://vg-sg.gremien.info/api.php?document_type_id=4&submission_id=20251111100506&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.928055555,
+     49.898055555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0015",
+    "Project_ID": "BESS-RP-0015",
+    "Operator": "Prozentangabe  Bemerkung   Baumgartner GmbH",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": "2025-11-19",
+    "First_Decision_Date": "2025-11-19",
+    "Municipality": "Edenkoben",
+    "District": "Verbandsgemeinde Edenkoben",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://edenkoben.gremien.info/oparl/paper/1071911100152",
+     "https://edenkoben.gremien.info/api.php?document_type_id=4&submission_id=1071911100152&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.127222222,
+     49.283888888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0016",
+    "Project_ID": "BESS-RP-0016",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": "2026-02-19",
+    "First_Decision_Date": "2026-02-19",
+    "Municipality": "Gensingen",
+    "District": "Mainz-Bingen",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://vg-sg.gremien.info/oparl/paper/20261902100062",
+     "https://vg-sg.gremien.info/api.php?document_type_id=4&submission_id=20261902100062&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.928055555,
+     49.898055555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0017",
+    "Project_ID": "BESS-RP-0017",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": true,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-02-23",
+    "First_Decision_Date": "2026-02-23",
+    "Municipality": "Guntersblum",
+    "District": "Verbandsgemeinde Rhein-Selz",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": 10.0,
+    "Capacity_MWh": 22.5,
+    "Added Capacity": "10 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://rhein-selz.gremien.info/oparl/paper/4232302100017",
+     "https://rhein-selz.gremien.info/api.php?document_type_id=4&submission_id=4232302100017&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.34556,
+     49.7975
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0018",
+    "Project_ID": "BESS-RP-0018",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-03-18",
+    "First_Decision_Date": "2026-03-18",
+    "Municipality": "Bremm",
+    "District": "Cochem-Zell",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": 2.0,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://vgcochem.gremien.info/oparl/paper/20261803100229",
+     "https://vgcochem.gremien.info/api.php?document_type_id=4&submission_id=20261803100229&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.11667,
+     50.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0019",
+    "Project_ID": "BESS-RP-0019",
+    "Operator": "Sybac Immobilen GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-03-18",
+    "First_Decision_Date": "2026-03-18",
+    "Municipality": "Dexheim",
+    "District": "Verbandsgemeinde Rhein-Selz",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://rhein-selz.gremien.info/oparl/paper/4171803100006",
+     "https://rhein-selz.gremien.info/api.php?document_type_id=4&submission_id=4171803100006&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.316666666,
+     49.847222222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0020",
+    "Project_ID": "BESS-RP-0020",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-04-27",
+    "First_Decision_Date": "2026-04-27",
+    "Municipality": "Dexheim",
+    "District": "Verbandsgemeinde Rhein-Selz",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://rhein-selz.gremien.info/oparl/paper/4172704100010",
+     "https://rhein-selz.gremien.info/api.php?document_type_id=4&submission_id=4172704100010&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.31667,
+     49.84722
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0021",
+    "Project_ID": "BESS-RP-0021",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": true,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-08-26",
+    "First_Decision_Date": "2026-08-26",
+    "Municipality": "Speicher",
+    "District": "Eifelkreis Bitburg-Prüm",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": 55.2,
+    "Capacity_MWh": null,
+    "Added Capacity": "55.2 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://speicher.gremien.info/oparl/paper/312608100357",
+     "https://speicher.gremien.info/api.php?document_type_id=4&submission_id=312608100357&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.63333,
+     49.93333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0022",
+    "Project_ID": "BESS-RP-0022",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-10-16",
+    "First_Decision_Date": "2026-10-16",
+    "Municipality": "Westerburg",
+    "District": "Verbandsgemeinde Westerburg",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://westerburg.gremien.info/oparl/paper/20261610100484",
+     "https://westerburg.gremien.info/api.php?document_type_id=4&submission_id=20261610100484&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.9725,
+     50.563888888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0023",
+    "Project_ID": "BESS-RP-0023",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-10-22",
+    "First_Decision_Date": "2026-10-22",
+    "Municipality": "Dexheim",
+    "District": "Verbandsgemeinde Rhein-Selz",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://rhein-selz.gremien.info/oparl/paper/4172210100030",
+     "https://rhein-selz.gremien.info/api.php?document_type_id=4&submission_id=4172210100030&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.31667,
+     49.84722
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0024",
+    "Project_ID": "BESS-RP-0024",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-10-23",
+    "First_Decision_Date": "2026-10-23",
+    "Municipality": "Oppenheim",
+    "District": "Verbandsgemeinde Rhein-Selz",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://rhein-selz.gremien.info/oparl/paper/4302310100154",
+     "https://rhein-selz.gremien.info/api.php?document_type_id=4&submission_id=4302310100154&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.360277777,
+     49.855555555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0025",
+    "Project_ID": "BESS-RP-0025",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": true,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-11-13",
+    "First_Decision_Date": "2026-11-13",
+    "Municipality": "Guntersblum",
+    "District": "Verbandsgemeinde Rhein-Selz",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://rhein-selz.gremien.info/oparl/paper/4231311100101",
+     "https://rhein-selz.gremien.info/api.php?document_type_id=4&submission_id=4231311100101&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.34556,
+     49.7975
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0026",
+    "Project_ID": "BESS-RP-0026",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-11-16",
+    "First_Decision_Date": "2026-11-16",
+    "Municipality": "Dexheim",
+    "District": "Verbandsgemeinde Rhein-Selz",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://rhein-selz.gremien.info/oparl/paper/4171611100037",
+     "https://rhein-selz.gremien.info/api.php?document_type_id=4&submission_id=4171611100037&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.31667,
+     49.84722
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-RP-0027",
+    "Project_ID": "BESS-RP-0027",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": true,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-12-09",
+    "First_Decision_Date": "2026-12-09",
+    "Municipality": "Sprendlingen",
+    "District": "Mainz-Bingen",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://vg-sg.gremien.info/oparl/paper/20260912100423",
+     "https://vg-sg.gremien.info/api.php?document_type_id=4&submission_id=20260912100423&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.9875,
+     49.861666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "frei",
+    "Project_ID": "BESS-RP-0028",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Annweiler am Trifels",
+    "District": "Verbandsgemeinde Annweiler am Trifels",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.bi-annweiler.de/bi/vo0050.asp?__kvonr=5158&voselect=4540&smcspf=4",
+     "https://www.bi-annweiler.de/bi/getfile.asp?id=162706&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.966666666,
+     49.203333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Blaues Ländchen aktuell",
+    "Project_ID": "BESS-RP-0029",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-11-22",
+    "First_Decision_Date": "2026-11-22",
+    "Municipality": "Kasdorf",
+    "District": "Rhein-Lahn-Kreis",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://gemeinde-kasdorf.de/wp-content/uploads/2026/12/Protokoll-02122026-Homepage.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.785277777,
+     50.207777777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Stromspeicher",
+    "Project_ID": "BESS-RP-0030",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-12-10",
+    "First_Decision_Date": "2026-12-10",
+    "Municipality": "Fensdorf",
+    "District": "Altenkirchen",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://fensdorf.de/ortsgemeinderatssitzung-vom-10-12-2026"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.7775,
+     50.741944444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Altes Schulhaus",
+    "Project_ID": "BESS-RP-0031",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Kasdorf",
+    "District": "Rhein-Lahn-Kreis",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://gemeinde-kasdorf.de/wp-content/uploads/2026/11/Tagesordnung-Ratssitzung-02122026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.785277777,
+     50.207777777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "zum Betrieb der Photovoltaik-\nAnlage erforderlichen Anlagen",
+    "Project_ID": "BESS-RP-0032",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Oberndorf",
+    "District": "Donnersbergkreis",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/zusammenstellung-fruehzeitige-oeffentlichkeits-behoerdenbeteiligung-und-abwaegung-gemeinderat-alsenz.pdf?cid=1727"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.809722222,
+     49.708888888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicher Tönning",
+    "Project_ID": "BESS-SH-0001",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-04-06",
+    "First_Decision_Date": null,
+    "Municipality": "Tönning",
+    "District": "Kreis Eiderstedt",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://ratsinfo.toenning.de/bi/to0050.asp?__ktonr=5678",
+     "https://ratsinfo.toenning.de/bi/to0050.asp?__ktonr=5796"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.942777777,
+     54.317222222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-SH-0002",
+    "Project_ID": "BESS-SH-0002",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-08-07",
+    "First_Decision_Date": "2026-08-07",
+    "Municipality": "Tönning",
+    "District": "Kreis Eiderstedt",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": 20.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "20 MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://ratsinfo.toenning.de/bi/vo0050.asp?__kvonr=720&voselect=272",
+     "https://ratsinfo.toenning.de/bi/getfile.asp?id=16174&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.942777777,
+     54.317222222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-SH-0003",
+    "Project_ID": "BESS-SH-0003",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-09-03",
+    "First_Decision_Date": "2026-09-03",
+    "Municipality": "Tönning",
+    "District": "Kreis Eiderstedt",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": 20.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "20 MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://ratsinfo.toenning.de/bi/vo0050.asp?__kvonr=720&voselect=273",
+     "https://ratsinfo.toenning.de/bi/getfile.asp?id=16174&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.942777777,
+     54.317222222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-SH-0004",
+    "Project_ID": "BESS-SH-0004",
+    "Operator": "Gemeinde \n \n \nDie Aurivolt GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Büchen",
+    "District": "Kreis Herzogtum Lauenburg",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://sessionnet.amt-buechen.eu/bi/vo0050.php?__kvonr=16006",
+     "https://sessionnet.amt-buechen.eu/bi/getfile.php?id=137439&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.616666666,
+     53.483333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicherwerk",
+    "Project_ID": "BESS-SH-0005",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision_Date": "2025-04-28",
+    "First_Decision_Date": "2025-04-28",
+    "Municipality": "Averlak",
+    "District": "Kreis Dithmarschen",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amt-burg-st-michaelisdonn.de/media/custom/2850_3574_1.PDF?1776083820"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.183333333,
+     53.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Erweiterung Solar-\npark Stietz mit Batteriespeicher",
+    "Project_ID": "BESS-SH-0006",
+    "Operator": "HanseWerk AG",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-07-03",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-07-03",
+    "First_Decision_Date": null,
+    "Municipality": "Quarnstedt",
+    "District": "Kreis Steinburg",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.quarnstedt.de/images/pdf/pdf-protokolle2025//Einladung BFA 27112025.pdf",
+     "https://www.quarnstedt.de/images/pdf/pdf-protokolle2025//Protokoll BFA 27112025.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.7865,
+     53.9543
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicher",
+    "Project_ID": "BESS-SH-0007",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-08-25",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-10-13",
+    "First_Decision_Date": "2025-08-25",
+    "Municipality": "Ahrenviöl",
+    "District": "Kreis Nordfriesland",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://ahrenvioel.de/wp-content/uploads/2025/10/2025-08-25_Niederschrift-zur-Sitzung-Gemeindevertretung-Ahrenvioel-am-25082025-oeffentlich.pdf",
+     "https://ahrenvioel.de/wp-content/uploads/2025/12/2025-10-13_Niederschrift.zur_.Sitzung.Gemeindevertretung.Ahrenvioel.am_.13.10.2025oeffentlich.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.206,
+     54.531
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Bebauungsplanes",
+    "Project_ID": "BESS-SH-0008",
+    "Operator": "ARGE Netz Batterie Speicher 1\nBetriebs GmbH & Co. KG",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2025-10-07",
+    "First_Decision_Date": "2025-10-07",
+    "Municipality": "Helse",
+    "District": "Kreis Dithmarschen",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": 56.0,
+    "Capacity_MWh": 112.0,
+    "Added Capacity": "56 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.amt-marne-nordsee.de/fileadmin/Amt/Dateien/Bauleitplanung/Helse/A_Rechtskr%C3%A4ftige_Bauleitverfahren/Bebauungspl%C3%A4ne/B-Plan_6_Batteriespeicher/4b-Helse-vorh._BP-6-Entwurf-V_E-Plan-Vorhabenbeschreibung.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.01044,
+     53.97463
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Stegau",
+    "Project_ID": "BESS-SH-0009",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-01-16",
+    "First_Decision_Date": "2026-01-16",
+    "Municipality": "Kaaks",
+    "District": "Kreis Steinburg",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://kaaks.de/wp-content/uploads/2025/12/Niederschrift-GV-Dez2025.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.466666666,
+     53.983333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-SH-0010",
+    "Project_ID": "BESS-SH-0010",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-05-04",
+    "First_Decision_Date": "2026-05-04",
+    "Municipality": "Ahrenviöl",
+    "District": "Kreis Nordfriesland",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://ahrenvioel.de/wp-content/uploads/2026/10/20.04.2026-Sitzung_Gemeindevertretung_Ahrenvioel-oeffentlich.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.206,
+     54.531
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark IV Loftlund-Ost",
+    "Project_ID": "BESS-SH-0011",
+    "Operator": "BeBa Windenergie GmbH & Co. KG",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-03-28",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-03-28",
+    "First_Decision_Date": "2025-03-28",
+    "Municipality": "Großenwiehe",
+    "District": "Kreis Schleswig-Flensburg",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.amt-schafflund.de/fileadmin/content/pdf/Mitteilungsblatt/2025/2025_Gesamtuebersicht.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.21623,
+     54.67913
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-SH-0012",
+    "Project_ID": "BESS-SH-0012",
+    "Operator": "PNE \nAG",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-01-01",
+    "First_Decision_Date": "2026-01-01",
+    "Municipality": "Högersdorf",
+    "District": "Kreis Segeberg",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amt-leezen.de/fileadmin/Dateien/_Bekanntmachungen/Hoegersdorf/Bekanntmachung_Gemeindevertretung_H%C3%B6gersdorf_15.12.2025_-_Bereitstellungstag_05.12.2025.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.283333333,
+     53.916666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Sondergebiet sowie \nBeschleunigungsgebiet für Windenergie- und Batteriespeicheranlagen",
+    "Project_ID": "BESS-SH-0013",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location Wind",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-02-09",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-02-09",
+    "First_Decision_Date": "2026-02-09",
+    "Municipality": "Schafflund",
+    "District": "Kreis Schleswig-Flensburg",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amt-schafflund.de/fileadmin/content/pdf/Mitteilungsblatt/02_Februar_2026/Mitteilungsblaetter_Feb._2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.166666666,
+     54.766666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Ärztezentrum Lunden gGmbH",
+    "Project_ID": "BESS-SH-0014",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-04-13",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-04-13",
+    "First_Decision_Date": "2026-04-13",
+    "Municipality": "Linden",
+    "District": "Kreis Dithmarschen",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.amt-eider.de/fileadmin/download/Aktuelles/Amtsbl%C3%A4tter/2026/Informationsblatt_Amt_Eider_Ausgabe_18-2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.184166666,
+     54.254166666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-SH-0015",
+    "Project_ID": "BESS-SH-0015",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-11-17",
+    "First_Decision_Date": "2026-11-17",
+    "Municipality": "Ahrensbök",
+    "District": "Kreis Ostholstein",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.ahrensboek.de/city_info/display/dokument/show.cfm?region_id=458&id=1183"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.62601,
+     53.99654
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-SH-0016",
+    "Project_ID": "BESS-SH-0016",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-12-01",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-12-01",
+    "First_Decision_Date": "2026-12-01",
+    "Municipality": "Lindewitt",
+    "District": "Kreis Schleswig-Flensburg",
+    "State": "Schleswig-Holstein",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.amt-schafflund.de/fileadmin/content/pdf/Mitteilungsblatt/12_Dezember_2026/2026-44_vom_04122026.PDF"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.174,
+     54.70324
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "mitgezogene",
+    "Project_ID": "BESS-SN-0001",
+    "Operator": "Kyon Energy Solutions GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2024-01-03",
+    "First_Decision_Date": "2024-01-03",
+    "Municipality": "Zwönitz",
+    "District": "Erzgebirgskreis",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": 60.0,
+    "Capacity_MWh": 120.0,
+    "Added Capacity": "60 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo.zwoenitz.de/vo0050.php?__kvonr=5524&voselect=2150",
+     "https://buergerinfo.zwoenitz.de/getfile.php?id=44051&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.81894,
+     50.64062
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-SN-0002",
+    "Project_ID": "BESS-SN-0002",
+    "Operator": "30 Uhr\nÖ 3 Klaron GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2025-02-06",
+    "First_Decision_Date": "2025-02-06",
+    "Municipality": "Technischer Ausschuss - 06.02.2025 - 17:30 Uhr",
+    "District": "Zwickau",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://session.wilkau-hasslau.de/bi/to0050.php?__ktonr=15946"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.5513,
+     50.66182
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Vordere Aue",
+    "Project_ID": "BESS-SN-0003",
+    "Operator": "CE Copenhagen Energy Germany GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2025-03-08",
+    "First_Decision_Date": "2025-03-08",
+    "Municipality": "Zwönitz",
+    "District": "Erzgebirgskreis",
+    "State": "Sachsen",
+    "Area_ha": 2.0,
+    "Power_MW": null,
+    "Capacity_MWh": 600.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo.zwoenitz.de/vo0050.php?__kvonr=5817&voselect=2250",
+     "https://buergerinfo.zwoenitz.de/getfile.php?id=47960&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.77722,
+     50.63379
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "essenzieller Bestandteil der geplanten Gesamtanlage",
+    "Project_ID": "BESS-SN-0004",
+    "Operator": "ABO Energy GmbH & Co. KG",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2025-10-08",
+    "First_Decision_Date": "2025-10-08",
+    "Municipality": "Zwönitz",
+    "District": "Erzgebirgskreis",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": 54.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "54 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo.zwoenitz.de/vo0050.php?__kvonr=6990&voselect=2261",
+     "https://buergerinfo.zwoenitz.de/getfile.php?id=52031&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.77722,
+     50.63379
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Am Umspannwerk",
+    "Project_ID": "BESS-SN-0005",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-12-08",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-12-08",
+    "First_Decision_Date": "2026-12-08",
+    "Municipality": "Zwönitz",
+    "District": "Erzgebirgskreis",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo.zwoenitz.de/vo0050.php?__kvonr=9258",
+     "https://buergerinfo.zwoenitz.de/getfile.php?id=58587&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.77722,
+     50.63379
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Errichtung einer Batteriespeicheranlage in Containerbauweise mit\nTrafostation und\nNetzanschluss",
+    "Project_ID": "BESS-SN-0006",
+    "Operator": "30 Uhr\nÖ 4 GEPVOLT SE",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Wilkau-Haßlau",
+    "District": "Zwickau",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://session.wilkau-hasslau.de/bi/to0050.php?__ktonr=16474"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.5513,
+     50.66182
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Energiepark Altliebel / Modergraben im ehemaligen Tagebau \nReichwalde",
+    "Project_ID": "BESS-SN-0007",
+    "Operator": "LEAG Renewables GmbH",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-09-29",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-09-29",
+    "First_Decision_Date": "2025-09-29",
+    "Municipality": "Rietschen",
+    "District": "Görlitz",
+    "State": "Sachsen",
+    "Area_ha": 185.3,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.rietschen-online.de/images/Aktuelles/Bekanntmachung_Energiepark%20Vorentwurf%20vom%2004-06-2026_PDF.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.78333,
+     51.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Erneuerbare Energien - Abtwald",
+    "Project_ID": "BESS-SN-0008",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-10-27",
+    "First_Decision_Date": "2026-10-27",
+    "Municipality": "Gelenau/Erzgeb.",
+    "District": "Erzgebirgskreis",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.gelenau.de/images/images/amtsblatt/2026/12_Dezember_2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.96666,
+     50.71151
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS Batteriespeicheranlage Wölkisch II",
+    "Project_ID": "BESS-SN-0009",
+    "Operator": "Umweltschutz Reimann GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2027-01-01",
+    "First_Decision_Date": "2026-11-12",
+    "Municipality": "Lommatzsch",
+    "District": "Meißen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": 13.4,
+    "Capacity_MWh": null,
+    "Added Capacity": "13.4 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://lommatzsch.de/files/upload/amtsblatt/2026/LOM_22_2026_Anzeiger_oA_Gesamt.pdf",
+     "https://lommatzsch.de/files/upload/amtsblatt/2026/oA_LOM_23_2026.pdf",
+     "https://lommatzsch.de/files/upload/amtsblatt/2026/LOM_24_2026_Gesamt_oA.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.3565,
+     51.20701
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Umwelt",
+    "Project_ID": "BESS-SN-0010",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-03-04",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-03-04",
+    "First_Decision_Date": "2025-03-04",
+    "Municipality": "Kitzscher",
+    "District": "Leipzig",
+    "State": "Sachsen",
+    "Area_ha": 33.5,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://kitzscher.de/upload/download/2026/ausgaben/kiz-09-2026-oa.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.53783,
+     51.15213
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-SN-0011",
+    "Project_ID": "BESS-SN-0011",
+    "Operator": "Bauherren U1 Solution GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2025-10-31",
+    "First_Decision_Date": "2025-10-31",
+    "Municipality": "Auerbach",
+    "District": "Erzgebirgskreis",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.auerbach-erzgebirge.de/images/47_2025_Bekanntmachung_17__Sitzung_Gemeinderat_am_17_11_2025.pdf",
+     "https://www.auerbach-erzgebirge.de/images/45_2025_Einladung_17_Sitzung_Gemeinderat_Auerbach_am_17_11_2025.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.91667,
+     50.68333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Informationspflichten bei der Erhebung von Daten im Rahmen der Öffentlichkeitsbeteiligung \nnach BauGB (Art. 13 DSGVO)",
+    "Project_ID": "BESS-SN-0012",
+    "Operator": "Büro Knoblich GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-11-25",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-11-25",
+    "First_Decision_Date": "2025-11-25",
+    "Municipality": "Schmölln-Putzkau",
+    "District": "Bautzen",
+    "State": "Sachsen",
+    "Area_ha": 5.2,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://schmoelln-putzkau.de/download/amtsblatt-kw-36-2026/?wpdmdl=11802&refresh=6b2894439adf31797821507"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.23259,
+     51.09975
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Seifersdorfer Weg",
+    "Project_ID": "BESS-SN-0013",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2025-12-11",
+    "First_Decision_Date": "2025-12-11",
+    "Municipality": "Roßwein",
+    "District": "Mittelsachsen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.rosswein.de/wp-content/uploads/2026/01/RWN_01_2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.10339,
+     51.06653
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Windpark Gahlenz",
+    "Project_ID": "BESS-SN-0014",
+    "Operator": "PV Memmendorf  GmbH \n& Co. KG",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2025-12-18",
+    "First_Decision_Date": "2025-12-18",
+    "Municipality": "Oederan",
+    "District": "Mittelsachsen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.oederan.de/fileadmin/user_upload/stadt-buergerservice/Amtsblaetter/02_Februar.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.21122,
+     50.82566
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Neubau Batteriegroßspeicher Wegefarth",
+    "Project_ID": "BESS-SN-0015",
+    "Operator": "Cl V Gigastar ProjectCo GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-01-29",
+    "First_Decision_Date": "2026-01-29",
+    "Municipality": "Oberschöna",
+    "District": "Mittelsachsen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": 700.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "700 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.brand-erbisdorf.de/wp-content/uploads/2026/01/doc02637420260129153009.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.27595,
+     50.87304
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Energetische Sanierung Grund-\nschule Stützengrün",
+    "Project_ID": "BESS-SN-0016",
+    "Operator": "S&P Sahlmann GmbH",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-05-18",
+    "First_Decision_Date": "2026-05-18",
+    "Municipality": "Stützengrün",
+    "District": "Erzgebirgskreis",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.stuetzengruen.de/fileadmin/user_upload/GA_08_August_2026_www.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.53333,
+     50.53333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicher Putzkau",
+    "Project_ID": "BESS-SN-0017",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Abgelehnt",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-08-31",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision_Date": "2026-09-01",
+    "First_Decision_Date": "2026-08-31",
+    "Municipality": "Schmölln-Putzkau",
+    "District": "Bautzen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://schmoelln-putzkau.de/download/amtsblatt-kw-36-2026/?wpdmdl=11802&refresh=6b2894439adf31797821507"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.23259,
+     51.09975
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Zimmererarbeiten Neubau",
+    "Project_ID": "BESS-SN-0018",
+    "Operator": "Rotsching \nGmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-10-08",
+    "First_Decision_Date": "2026-10-08",
+    "Municipality": "Bergen",
+    "District": "Vogtlandkreis",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://www.bergen-vogtland.de/verwaltung/amtsblatt_261113.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.1892,
+     50.45047
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BATTERIESPEICHERANLAGE \n(BESS) GROß DÜBEN, FLST. 46",
+    "Project_ID": "BESS-SN-0019",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-11-13",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-11-13",
+    "First_Decision_Date": "2026-11-13",
+    "Municipality": "Groß Düben",
+    "District": "Görlitz",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://grossdueben-online.de/assets/downloads/bekanntmachungen_vorentwurf-1.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.56667,
+     51.56667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-SN-0021",
+    "Project_ID": "BESS-SN-0021",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Inkrafttreten/Bekanntmachung",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bad Düben",
+    "District": "Nordsachsen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2026/Amtsblatt_Nr._17_vom_9.3.2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.58492,
+     51.59174
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-SN-0022",
+    "Project_ID": "BESS-SN-0022",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Oederan",
+    "District": "Mittelsachsen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.oederan.de/fileadmin/user_upload/stadt-buergerservice/Amtsblaetter/Anzeiger_Dez_2025_oA.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.167222222,
+     50.861666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-SN-0023",
+    "Project_ID": "BESS-SN-0023",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Röderaue",
+    "District": "Meißen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.roederaue.de/buergerservice-verwaltung/amtsblatt.html?_hash=N3ExD6tKn8FOp1zugXVfOmqahq4ec4cnelxiwyszrjw&ctx=a%3A1%3A%7Bs%3A2%3A%22id%22%3Bi%3A2465%3B%7D&p=Roederaue%2FDokumente%2FAmtbl%C3%A4tter%2FArchiv+Amtsbl%C3%A4tter%2FElektronisches+Amtsblatt+der+Gemeinde+R%C3%B6deraue+2026%2F2026-e12+Orts%C3%BCbliche+Bekanntgabe+der+Sitzung+des+Ausschusses+f%C3%BCr+Verwaltung+und+Technik+R%C3%B6deraue+am+Dienstag%2C+19.+Mai+2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.42668,
+     51.37809
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Sonneneck",
+    "Project_ID": "BESS-SN-0024",
+    "Operator": "Kompan GmbH",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Scheibenberg",
+    "District": "Erzgebirgskreis",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.scheibenberg.de/amtsblatt/Amtsblatt_05_2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.91215,
+     50.54023
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Grund-\nschulstandort am Nitzschhammerweg",
+    "Project_ID": "BESS-SN-0025",
+    "Operator": "Milvio Energy 40 GmbH & Co. KG",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Scheibenberg",
+    "District": "Erzgebirgskreis",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.scheibenberg.de/amtsblatt/Amtsblatt_11_2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.9125,
+     50.540833333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Weida-Land Sondergebiet Batteriespeicher in Schraplau",
+    "Project_ID": "BESS-ST-0001",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-06-03",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": true,
+    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision_Date": "2025-11-26",
+    "First_Decision_Date": "2025-06-03",
+    "Municipality": "Schraplau",
+    "District": "Saalekreis",
+    "State": "Sachsen-Anhalt",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://weida-land.gremien.info/oparl/paper/2025120306100022",
+     "https://weida-land.gremien.info/api.php?document_type_id=4&submission_id=2025120306100022&id=69&inline=true",
+     "https://weida-land.gremien.info/oparl/paper/2025122611100043",
+     "https://weida-land.gremien.info/api.php?document_type_id=4&submission_id=2025122611100043&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.66823,
+     51.4375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicher am Umspannwerk in Schraplau",
+    "Project_ID": "BESS-ST-0002",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-05-06",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": true,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-05-06",
+    "First_Decision_Date": "2026-05-06",
+    "Municipality": "Schraplau",
+    "District": "Saalekreis",
+    "State": "Sachsen-Anhalt",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://weida-land.gremien.info/oparl/paper/2026050605100014",
+     "https://weida-land.gremien.info/api.php?document_type_id=4&submission_id=2026050605100014&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.66823,
+     51.4375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS Esperstedt",
+    "Project_ID": "BESS-ST-0003",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-09-03",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": true,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-09-03",
+    "First_Decision_Date": "2026-09-03",
+    "Municipality": "Obhausen",
+    "District": "Saalekreis",
+    "State": "Sachsen-Anhalt",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://weida-land.gremien.info/oparl/paper/2026030309100036",
+     "https://weida-land.gremien.info/api.php?document_type_id=4&submission_id=2026030309100036&id=69&inline=true"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.67884,
+     51.42386
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicher Süd",
+    "Project_ID": "BESS-ST-0004",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Auslegung/Abwägung",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
+    "Last_Decision_Date": "2026-05-20",
+    "First_Decision_Date": "2026-05-20",
+    "Municipality": "Könnern",
+    "District": "Salzlandkreis",
+    "State": "Sachsen-Anhalt",
+    "Area_ha": 0.55,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.stadt-koennern.de/assets/php/CMS_DATA/2653/assets/auslegung-entwurf-batteriespeicher-sued.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.77068,
+     51.6712
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Am Westerbach",
+    "Project_ID": "BESS-ST-0005",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-08-04",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-08-04",
+    "First_Decision_Date": "2026-08-04",
+    "Municipality": "Allstedt",
+    "District": "Mansfeld-Südharz",
+    "State": "Sachsen-Anhalt",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://allstedt.de/bekanntmachungen/index.php?modus=drucken"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.39803,
+     51.45414
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "klassischen",
+    "Project_ID": "BESS-ST-0006",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-05-29",
+    "First_Decision_Date": "2026-05-29",
+    "Municipality": "Kemberg",
+    "District": "Wittenberg",
+    "State": "Sachsen-Anhalt",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.stadt-kemberg.de/fileadmin/user_upload/2_buerger/Bekanntmachungen/2026/FNP_Schleesen_2._AEnderung_foermliche_OEffentlichkeitsbeteiligung/02_E_2AEnd_FNP_Schleesen_BEGR_2026_05_29.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.48758,
+     51.78448
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Obolus",
+    "Project_ID": "BESS-TH-0001",
+    "Operator": "RB Assistance GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-04-03",
+    "First_Decision_Date": "2026-04-03",
+    "Municipality": "Erfurt",
+    "District": null,
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Power_MW": 50.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "50 MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo.erfurt.de/to0050.asp?__ktonr=626980"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.028888888,
+     50.978055555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Installation einer \nPV-Anlage mit Stromspeicher am Terrassenbad Schönbrunn",
+    "Project_ID": "BESS-TH-0003",
+    "Operator": "BSH GmbH & Co. KG",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2025-11-03",
+    "First_Decision_Date": "2025-11-03",
+    "Municipality": "Schleusegrund",
+    "District": "Hildburghausen",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.schleusegrund.de/amtsblatt-2?file=files/uploads/dms/Brosch%C3%BCren/Amtsblatt/2026/Amtsblatt%20Januar%202026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.866666666,
+     50.523333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark mit Energiespeicher Liebau",
+    "Project_ID": "BESS-TH-0004",
+    "Operator": "Vorhabenträger, Aracari Solar GmbH",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-02-25",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-02-25",
+    "First_Decision_Date": "2026-02-25",
+    "Municipality": "Föritz",
+    "District": "Föritztal",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://foeritztal.de/wp-content/uploads/2026/04/Amtsblatt-Endversion-April-2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.18333,
+     50.28333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Fahrzeugaufbereitungswerkstatt",
+    "Project_ID": "BESS-TH-0005",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2025-06-14",
+    "First_Decision_Date": "2025-06-14",
+    "Municipality": "Isseroda",
+    "District": "Grammetal",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.grammetal.de/wp-content/uploads/2025/06/2025-06-14.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.220833333,
+     50.955555555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Föritztalkurier",
+    "Project_ID": "BESS-TH-0006",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2025-08-07",
+    "First_Decision_Date": "2025-08-07",
+    "Municipality": "Judenbach",
+    "District": "Föritztal",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://foeritztal.de/wp-content/uploads/2025/11/1654-Foeritztalkurier-Nr.-11.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.22099,
+     50.39591
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Neubau einer Maschinenhalle mit Lager",
+    "Project_ID": "BESS-TH-0007",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2025-11-04",
+    "First_Decision_Date": "2025-11-04",
+    "Municipality": "Ronneburg",
+    "District": "Greiz",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://ronneburg.de/wp-content/uploads/2026/03/Anzeiger_03_2026_oA.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.180833333,
+     50.863611111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicher Beer-\nweg",
+    "Project_ID": "BESS-TH-0008",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-03-25",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-03-25",
+    "First_Decision_Date": "2026-03-25",
+    "Municipality": "Veilsdorf",
+    "District": "Hildburghausen",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://veilsdorf.de/fileadmin/GRAFIKEN_BILDER/Nr._4_2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.810512,
+     50.408354
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Entwicklung der Frei-\nzeit- und Erholungseinrichtungen \nsowie des kulturellen Lebens",
+    "Project_ID": "BESS-TH-0009",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-03-26",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-03-26",
+    "First_Decision_Date": "2026-03-26",
+    "Municipality": "Bleicherode",
+    "District": "Nordhausen",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2026/bleicheroederecho_05-2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7,
+     51.43333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-TH-0010",
+    "Project_ID": "BESS-TH-0010",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-06-23",
+    "First_Decision_Date": "2026-06-23",
+    "Municipality": "Artern",
+    "District": "Kyffhäuserkreis",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.artern.de/data/seiten/252/07-2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.29167,
+     51.36431
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Eichsfelder Kessel",
+    "Project_ID": "BESS-TH-0011",
+    "Operator": "ILOS Projects GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-07-23",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-07-23",
+    "First_Decision_Date": "2026-07-23",
+    "Municipality": "Bleicherode",
+    "District": "Nordhausen",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2026/bleicheroederecho_09-2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.57202,
+     51.44026
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "PV An der Eisenbahn + Batteriespeicher",
+    "Project_ID": "BESS-TH-0012",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-09-01",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-09-01",
+    "First_Decision_Date": "2026-09-01",
+    "Municipality": "Kölleda",
+    "District": "Sömmerda",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.koelleda.de/data/seiten/426/1700Koelleda33926.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.2444253,
+     51.187812
+    ]
+   }
+  }
+ ]
+}
