@@ -52,6 +52,7 @@ FELDER = {
     "name": ["nameStromerzeugungseinheit".lower(), "einheitname", "anzeigename"],
 }
 # Katalogwerte laut Gesamtdatenexport-Dokumentation (Betriebsstatus); unbekannte Codes bleiben als Zahl stehen
+PUMPSPEICHER = {"1537"}          # Katalogwert Speichertechnologie "Pumpspeicher" (Batterie = 524); Pumpspeicher sind keine BESS
 STATUS = {"31": "in Planung", "35": "in Betrieb", "37": "vorübergehend stillgelegt", "38": "endgültig stillgelegt"}
 
 
@@ -89,7 +90,7 @@ def laden(zip_pfad: str, ziel: str) -> int:
                 for r in lese_einheiten(f):
                     n_gesamt += 1
                     kw = _zahl(r["leistung_kw"])
-                    if kw is None or kw < MIN_KW:
+                    if kw is None or kw < MIN_KW or r["technologie_code"] in PUMPSPEICHER:
                         continue
                     n_gross += 1
                     zeilen.append(r)
@@ -140,6 +141,8 @@ def lade_mastr(pfad: str) -> dict[str, list[dict]]:
     out: dict[str, list[dict]] = defaultdict(list)
     with open(pfad, encoding="utf-8") as f:
         for r in csv.DictReader(f):
+            if r["technologie_code"] in PUMPSPEICHER or (not r["gemeinde"] and not r["ort"]):
+                continue          # Pumpspeicher (auch aus dem Ausland) und Einheiten ohne Ortsangabe taugen nicht zum Gemeindeabgleich
             for key in {norm_gemeinde(r["gemeinde"]), norm_gemeinde(r["ort"])} - {""}:
                 out[key].append(r)
     return out
@@ -196,7 +199,7 @@ def abgleich(daten: str) -> int:
         if key in mit:
             continue
         for e in einheiten:
-            if norm_gemeinde(e["gemeinde"]) == key:
+            if norm_gemeinde(e["gemeinde"]) == key and e["bundesland_code"]:
                 luecken.append(e)
     with open(os.path.join(daten, "mastr_abgleich.json"), "w", encoding="utf-8") as f:
         json.dump(ergebnis, f, ensure_ascii=False, indent=1, sort_keys=True)

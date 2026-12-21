@@ -63,7 +63,7 @@ xml = """<?xml version="1.0" encoding="utf-8"?><EinheitenStromSpeicher>
 <Inbetriebnahmedatum>2027-06-01</Inbetriebnahmedatum></EinheitStromSpeicher>
 <EinheitStromSpeicher><EinheitMastrNummer>SEE900000000002</EinheitMastrNummer><Gemeinde>Heimspeicherdorf</Gemeinde>
 <Bruttoleistung>8</Bruttoleistung></EinheitStromSpeicher>
-<EinheitStromSpeicher><EinheitMastrNummer>SEE900000000003</EinheitMastrNummer><Gemeinde>Luecke</Gemeinde>
+<EinheitStromSpeicher><EinheitMastrNummer>SEE900000000003</EinheitMastrNummer><Gemeinde>Luecke</Gemeinde><Bundesland>1403</Bundesland>
 <Bruttoleistung>20000</Bruttoleistung><EinheitBetriebsstatus>35</EinheitBetriebsstatus></EinheitStromSpeicher>
 </EinheitenStromSpeicher>"""
 with tempfile.TemporaryDirectory() as tmp:

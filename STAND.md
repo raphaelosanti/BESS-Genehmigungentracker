@@ -12,7 +12,7 @@ Diese Datei wird nach jedem Lauf automatisch erzeugt (`src/ausgabe.py stand`). V
 - **Belegt als Batteriespeicher (sicher/wahrscheinlich):** 136 Projekte; **noch ohne Beleg (unsicher, wird nachgeprüft):** 35
 - **Beschlüsse insgesamt:** 332
 - **Quellen nach Art:** homepage 10167, amtsblatt 4742, sessionnet 630, auto 333, oparl 161, html 28, ihk 19, portal 10, bremen 1
-- **MaStR-Abgleich:** noch nicht gelaufen (Workflow `MaStR-Abgleich`)
+- **MaStR-Abgleich:** 1 von 171 Projekten mit passendem Eintrag im Marktstammdatenregister; 1436 MaStR-Großspeicher liegen in Gemeinden ohne Projekt (`daten/mastr_luecken.csv`)
 - **Quellen:** 16091 angebunden, davon 12295 schon abgefragt; letzter Abruf 2026-12-21
 
 ## Projekte je Bundesland und Phase

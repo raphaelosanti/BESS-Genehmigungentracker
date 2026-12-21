@@ -94,10 +94,6 @@ SEE940492675761,Albstadt,72458,Albstadt,Zollernalbkreis,1402,3000.000,,31,,524,B
 SEE975389826964,Albstadt,72459,Albstadt,Zollernalbkreis,1402,2500.000,,31,,524,wpd Batteriespeicher Lautlingen Nord
 SEE917839734856,Alfdorf,73553,Alfdorf,Rems-Murr-Kreis,1402,2556.000,,31,,524,BESS Alfdorf 5.015 kWh
 SEE965452317611,Bad Dürrheim,78073,Bad Dürrheim,Schwarzwald-Baar-Kreis,1402,6000.000,,31,,524,Stromspeicher Hirschhalde
-SEE906636749798,Bad Säckingen,79713,Bad Säckingen,Waldshut,1402,90000.000,,35,1966-11-21,1537,KW Säckingen A7
-SEE930322142068,Bad Säckingen,79713,Bad Säckingen,Waldshut,1402,90000.000,,35,1967-05-21,1537,KW Säckingen B8
-SEE945451865368,Bad Säckingen,79713,Bad Säckingen,Waldshut,1402,90000.000,,35,1967-06-20,1537,KW Säckingen A8
-SEE969767231167,Bad Säckingen,79713,Bad Säckingen,Waldshut,1402,90000.000,,35,1967-01-31,1537,KW Säckingen B7
 SEE923755414970,Bad Waldsee,88339,Bad Waldsee,Ravensburg,1402,5015.000,,35,2026-12-07,524,Speicher Bad Waldsee
 SEE967934196264,Bad Waldsee,88339,Bad Waldsee,Ravensburg,1402,2032.000,,31,,524,Speicher APV Bad Waldsee
 SEE960432300133,Baindt,88255,Baindt,Ravensburg,1402,18080.000,,31,,524,SMAREG10 Baindt
@@ -125,8 +121,6 @@ SEE994612828100,Ehingen (Donau),89584,Ehingen,Alb-Donau-Kreis,1402,2538.000,,35,
 SEE903155153303,Eisenbach (Hochschwarzwald),79871,Eisenbach,Breisgau-Hochschwarzwald,1402,2660.000,,35,2025-10-23,524,PV-Speicher Oberbränderstraße 71
 SEE972551584578,Empfingen,72186,Empfingen,Freudenstadt,1402,5000.000,,31,,524,wpd Batteriespeicher Empfingen A81
 SEE990927888532,Eppingen,75031,Eppingen,Heilbronn,1402,5015.000,,31,,524,Solarpark Zimmerberg 3
-SEE930267705700,Forbach,76596,Forbach,Rastatt,1402,21700.000,,38,1926-01-01,1537,WKW Rudolf-Fettweis-Werk PSW Schwarzenbach M6
-SEE954707817792,Forbach,76596,Forbach,Rastatt,1402,57000.000,,31,,1537,PSW Forbach Schwarzenbachwerk Pumpturbine M11
 SEE967976672306,Freiamt,79348,Freiamt,Emmendingen,1402,1000.000,,35,2026-09-17,524,Grünstromspeicher Agri PV-Anlage Reinbold
 SEE971990158586,Frickingen,88633,Heiligenberg,Bodenseekreis,1402,4100.000,,35,2023-06-29,524,Speicher PV1
 SEE936991827510,Fridingen an der Donau,78567,Fridingen,Tuttlingen,1402,2236.000,,35,2026-03-10,524,PV-Speicher LUNA2000 (Speicher 2.1)
@@ -147,13 +141,7 @@ SEE989403463820,Heilbronn,74076,Heilbronn,Heilbronn,1402,1000.000,,31,,524,HLB2
 SEE967332608451,Hohenstein,72531,Hohenstein,Reutlingen,1402,3780.000,,35,2024-03-15,524,BESS - Batteriespeicher SchwörerHaus KG
 SEE993970035267,Hohenstein,72531,Hohenstein,Reutlingen,1402,3780.000,,35,2024-03-15,524,BESS - Batteriespeicher
 SEE921184960112,Horb am Neckar,72160,Horb,Freudenstadt,1402,3500.000,,31,,524,wpd Batteriespeicher Mühringen A81
-SEE903926257506,Häusern,79837,Häusern,Waldshut,1402,30000.000,,35,1931-11-25,1537,KW Häusern MS A2
-SEE922191623601,Häusern,79837,Häusern,Waldshut,1402,53100.000,,31,,1537,KW Häusern MS A11
-SEE926786756569,Häusern,79837,Häusern,Waldshut,1402,30000.000,,35,1931-06-13,1537,KW Häusern MS B1
 SEE936145920623,Häusern,79837,Häusern,Waldshut,1402,2300.000,,35,2024-12-13,524,WP Häusern Speicher
-SEE940779412058,Häusern,79837,Häusern,Waldshut,1402,30000.000,,35,1931-06-18,1537,KW Häusern MS A1
-SEE981327365594,Häusern,79837,Häusern,Waldshut,1402,53100.000,,31,,1537,KW Häusern MS B11
-SEE990811648037,Häusern,79837,Häusern,Waldshut,1402,30000.000,,35,1932-01-31,1537,KW Häusern MS B2
 SEE905049793497,Immendingen,78194,Immendingen,Tuttlingen,1402,1656.000,,35,2026-12-08,524,Batteriespeicher Mauenheim
 SEE959478540061,Karlsbad,76307,Karlsbad,Karlsruhe,1402,7668.000,,31,,524,177-3 Karlsbad BESS
 SEE901316227306,Karlsruhe,76189,Karlsruhe,Karlsruhe,1402,2667.000,,35,2026-02-12,524,Karlsruhe RDK ESBS
@@ -162,7 +150,6 @@ SEE907878641024,Kehl,77694,Kehl,Ortenaukreis,1402,1250.000,,31,,524,Speicher Gol
 SEE982838430016,Kehl,77694,Kehl,Ortenaukreis,1402,2556.000,,31,,524,Speicher Goldscheuer
 SEE954832869987,Kirchdorf an der Iller,88457,Kirchdorf,Biberach,1402,4472.000,,35,2026-04-09,524,Batteriespeicher Halle 14
 SEE986943508028,Kirchdorf an der Iller,88457,Kirchdorf,Biberach,1402,2507.000,,35,2026-12-18,524,Batteriespeicher Halle 14 - Erweiterung
-SEE949701129095,Kirchentellinsfurt,72138,Kirchentellinsfurt,Tübingen,1402,1300.000,,37,1926-10-01,1537,T 14 PSKW Kirchentellinsfurt
 SEE900748205791,Kißlegg,88353,Kißlegg,Ravensburg,1402,5015.000,,35,2026-12-04,524,Speicher APV Kißlegg
 SEE945164502376,Kolbingen,78600,Kolbingen,Tuttlingen,1402,2507.500,,31,,524,Stromspeicher 5000
 SEE993176131428,Kressbronn am Bodensee,88079,Kressbronn,Bodenseekreis,1402,1704.000,,31,,524,BESS Bernhard Kressbronn
@@ -177,8 +164,6 @@ SEE921320372496,Marbach am Neckar,71672,Marbach,Ludwigsburg,1402,100000.000,,31,
 SEE962009301284,Marbach am Neckar,71672,Marbach,Ludwigsburg,1402,79000.000,,31,,524,B400 Philippsburg
 SEE961542762804,Maselheim,88437,Maselheim,Biberach,1402,2500.000,,35,2026-12-07,524,Speicher
 SEE956189277590,Mengen,88512,Mengen,Sigmaringen,1402,2300.000,,31,,524,BakonKWTom
-SEE987119743892,Metzingen,72555,Metzingen,Reutlingen,1402,45000.000,,35,1964-10-26,1537,PSW Glems 2
-SEE993590107580,Metzingen,72555,Metzingen,Reutlingen,1402,45000.000,,35,1964-10-26,1537,PSW Glems 1
 SEE968736456808,Meßkirch,88605,Meßkirch,Sigmaringen,1402,3200.000,,31,,524,9034 SP Rengetsweiler-Löffler Batteriespeicher
 SEE930949978316,Munderkingen,89597,Munderkingen,Alb-Donau-Kreis,1402,2500.000,,31,,524,SpeicherMunderkingen25
 SEE962701698323,Möckmühl,74219,Möckmühl,Heilbronn,1402,2507.500,,31,,524,BESS Möckmühl
@@ -208,7 +193,6 @@ SEE916582324970,Seckach,74743,Seckach,Neckar-Odenwald-Kreis,1402,3700.000,,35,20
 SEE969919161632,Seckach,74743,Seckach,Neckar-Odenwald-Kreis,1402,2500.000,,31,,524,Speicher Seckach V - P26-042
 SEE971311131281,Sigmaringen,72488,Sigmaringen,Sigmaringen,1402,4600.000,,31,,524,SP Sigmaringen/Gutenstein-Reisen Speicher
 SEE905449831522,Sinzheim,76547,Sinzheim,Rastatt,1402,2500.000,,31,,524,Sinzheim-Waldhof
-SEE900289711263,St. Georgen im Schwarzwald,78112,St. Georgen,Schwarzwald-Baar-Kreis,1402,2580.000,,31,,524,9050 SP St. Georgen Brogen BESS
 SEE970982905948,Steinhausen an der Rottum,88416,Steinhausen,Biberach,1402,1050.000,,31,,524,BESS Ehrensberg
 SEE987046348528,Stuttgart,70376,Stuttgart,Stuttgart,1402,9730.000,,31,,524,Speicher Stuttgart-Münster
 SEE993302964654,Stuttgart,70469,Stuttgart,Stuttgart,1402,10000.000,,31,,524,BEE - BESS Stuttgart
@@ -225,17 +209,9 @@ SEE931816147200,Ulm,89079,Ulm,Ulm,1402,10000.000,,31,,524,BESS Ulm I
 SEE936542675829,Utzenfeld,79694,Utzenfeld,Lörrach,1402,10500.000,,31,,524,Energiespeicher Schwarzwald
 SEE922338990610,Villingen-Schwenningen,78050,Villingen-Schwenningen,Schwarzwald-Baar-Kreis,1402,3000.000,,35,2022-05-25,524,Batteriespeicher
 SEE986940018223,Waldkirch,79183,Waldkirch,Emmendingen,1402,5040.000,,31,,524,Reservestrom Waldkirch BESS
-SEE908495409905,Waldshut-Tiengen,79761,Waldshut-Tiengen,Waldshut,1402,44000.000,,35,1952-12-18,1537,KW Waldshut MS B6
-SEE913198518410,Waldshut-Tiengen,79761,Waldshut-Tiengen,Waldshut,1402,44000.000,,35,1952-11-29,1537,KW Waldshut MS B5
-SEE957253837467,Waldshut-Tiengen,79761,Waldshut-Tiengen,Waldshut,1402,44000.000,,35,1952-09-03,1537,KW Waldshut MS A6
-SEE973234062512,Waldshut-Tiengen,79761,Waldshut-Tiengen,Waldshut,1402,44000.000,,35,1951-04-13,1537,KW Waldshut MS A5
 SEE900285844309,Wangen im Allgäu,88239,Wangen,Ravensburg,1402,4600.000,,35,2026-02-09,524,Solarpark Wangen im Allgäu Speicher
 SEE980278979836,Warthausen,88447,Warthausen,Biberach,1402,2538.000,,31,,524,Speicher_2026
 SEE903864901639,Wehr,79664,Wehr,Waldshut,1402,11500.000,,31,,524,"BESS Wehr – 11,5 MW"
-SEE929967552172,Wehr,79664,Wehr,Waldshut,1402,227500.000,,35,1975-05-12,1537,KW Wehr MS A9
-SEE931018364146,Wehr,79664,Wehr,Waldshut,1402,227500.000,,35,1975-07-04,1537,KW Wehr MS A10
-SEE945727561772,Wehr,79664,Wehr,Waldshut,1402,227500.000,,35,1976-09-20,1537,KW Wehr MS B9
-SEE954610139165,Wehr,79664,Wehr,Waldshut,1402,227500.000,,35,1976-09-29,1537,KW Wehr MS B10
 SEE976838916861,Weingarten,88250,Weingarten,Ravensburg,1402,2400.000,,35,2026-12-07,524,APV Bögle Speicher
 SEE967356540492,Weinheim,69469,Weinheim,Rhein-Neckar-Kreis,1402,2000.000,,35,2025-04-02,524,Speicher Weinheim - P23-055
 SEE912580321386,Weissach im Tal,71554,Weissach,Rems-Murr-Kreis,1402,10009.000,,35,2026-08-11,524,Pfaffenklinge Speicher
@@ -247,10 +223,6 @@ SEE980318593206,Willstätt,77731,Willstätt,Ortenaukreis,1402,10000.000,,31,,524
 SEE935510801758,Zimmern ob Rottweil,78658,Zimmern,Rottweil,1402,2822.000,,31,,524,BESS Eichwäldle
 SEE946705157512,Öhringen,74613,Öhringen,Hohenlohekreis,1402,4400.000,,35,2026-04-01,524,PV Anlage Öhringen Speicher
 SEE995852778996,Ölbronn-Dürrn,75248,Ölbronn-Dürrn,Enzkreis,1402,1016.000,,31,,524,PV-Batterie-Vogelherd
-SEE919035876514,Ühlingen-Birkendorf,79777,Ühlingen-Birkendorf,Waldshut,1402,55000.000,,35,1950-03-12,1537,KW Witznau MS B3
-SEE961674911293,Ühlingen-Birkendorf,79777,Ühlingen-Birkendorf,Waldshut,1402,55000.000,,35,1947-05-09,1537,KW Witznau MS A4
-SEE969304380679,Ühlingen-Birkendorf,79777,Ühlingen-Birkendorf,Waldshut,1402,55000.000,,35,1946-06-05,1537,KW Witznau MS A3
-SEE971818871499,Ühlingen-Birkendorf,79777,Ühlingen-Birkendorf,Waldshut,1402,55000.000,,35,1950-03-12,1537,KW Witznau MS B4
 SEE923600545132,Abensberg,93326,Abensberg,Kelheim,1403,2667.000,,35,2024-11-16,524,Hierlacker Batterie
 SEE928876901736,Aichach,86551,Aichach,Aichach-Friedberg,1403,2800.000,,35,2022-08-12,524,Speicher Pfannenstiel
 SEE931410108089,Aichach,86551,Aichach,Aichach-Friedberg,1403,1720.000,,31,,524,"Lithium-Batterie 3,2 MWh"
@@ -323,9 +295,6 @@ SEE906006487756,Dasing,86453,Dasing,Aichach-Friedberg,1403,5000.000,,31,,524,Spe
 SEE915943244858,Dasing,86453,Dasing,Aichach-Friedberg,1403,3400.000,,35,2023-04-06,524,Speicher Taiting BA 1
 SEE960456931061,Dasing,86453,Dasing,Aichach-Friedberg,1403,2400.000,,31,,524,Graustromspeicher Taiting II
 SEE994897433815,Dasing,86453,Dasing,Aichach-Friedberg,1403,2210.000,,31,,524,Speicher Taiting II
-SEE930853098728,Deggendorf,94469,Deggendorf,Deggendorf,1403,1200.000,,35,1960-01-01,1537,Oberberg1 PSW Pe1
-SEE937801091558,Deggendorf,94469,Deggendorf,Deggendorf,1403,4400.000,,35,2007-01-01,1537,Oberberg2a PSW F1
-SEE970730890311,Deggendorf,94469,Deggendorf,Deggendorf,1403,1200.000,,35,2007-01-01,1537,Oberberg1 PSW Pe2
 SEE988566028860,Deggendorf,94469,Deggendorf,Deggendorf,1403,1634.000,,31,,524,Batteriespeicher - Marienthal
 SEE958414316241,Deisenhausen,86489,Deisenhausen,Günzburg,1403,6200.000,,35,2024-02-26,524,Batteriespeicher
 SEE916398160267,Denkendorf,85095,Denkendorf,Eichstätt,1403,2000.000,,35,2026-02-02,524,"Solarpark Denkendorf V - P23-354 - BESS 2.000,00 kW Inn23-2/036"
@@ -370,9 +339,6 @@ SEE950386625222,Essenbach,84051,Essenbach,Landshut,1403,10000.000,,35,2026-11-16
 SEE982249837893,Essenbach,84051,Essenbach,Landshut,1403,4472.000,,35,2026-07-15,524,Am Bahnweg 3 Speicher
 SEE920612166553,Essing,93343,Essing,Kelheim,1403,3459.600,,35,2023-04-06,524,Speicher Hiersdorf BA 1
 SEE959904987606,Ettringen,86833,Ettringen,Unterallgäu,1403,9990.000,,31,,524,green flexibility BESS Ettringen gmbh
-SEE932484697615,Feldkirchen-Westerham,83620,Feldkirchen-Westerham,Rosenheim,1403,22000.000,,35,1960-12-01,1537,SWM Leitzach 2 M22
-SEE953508633730,Feldkirchen-Westerham,83620,Feldkirchen-Westerham,Rosenheim,1403,22000.000,,35,1984-01-16,1537,SWM Leitzach 2 M21
-SEE967069763799,Feldkirchen-Westerham,83620,Feldkirchen-Westerham,Rosenheim,1403,48000.000,,35,1984-01-16,1537,SWM Leitzach 1 M11
 SEE945580911486,Feuchtwangen,91555,Feuchtwangen,Ansbach,1403,5000.000,,31,,524,Speicher Feuchtwangen I + II - P24-164
 SEE959090349080,Feuchtwangen,91555,Feuchtwangen,Ansbach,1403,8575.000,,35,2025-06-16,524,Speicher Umspannwerk
 SEE982694811646,Feuchtwangen,91555,Feuchtwangen,Ansbach,1403,2032.000,,35,2025-03-26,524,Speicher Mosbach - P18-016
@@ -387,8 +353,6 @@ SEE909655122832,Gachenbach,86565,Gachenbach,Neuburg-Schrobenhausen,1403,3761.000
 SEE983075526197,Gachenbach,86565,Gachenbach,Neuburg-Schrobenhausen,1403,6250.000,,31,,524,Speicher Gachenbach PR II - P26-076
 SEE905242636829,Garching b. München,85748,Garching,München,1403,1442.000,,35,2017-05-17,524,Batteriespeicher Garching Römerhofweg
 SEE938734688372,Gars a. Inn,83559,Mittergars,Mühldorf a. Inn,1403,2000.000,,31,,524,Speicher Krücklham
-SEE937878572653,Gemünden a. Main,97737,Gemünden,Main-Spessart,1403,84200.000,,35,1976-01-01,1537,Langenprozelten E F2
-SEE991939746742,Gemünden a. Main,97737,Gemünden,Main-Spessart,1403,84200.000,,35,1976-01-01,1537,Langenprozelten E F1
 SEE902743582273,Gersthofen,86368,Gersthofen,Augsburg,1403,7500.000,,35,2026-07-02,524,Batteriespeicher Gersthofen 2
 SEE991039363757,Gersthofen,86368,Gersthofen,Augsburg,1403,12520.000,,35,2025-06-02,524,Gersthofen BS1
 SEE995288152438,Gersthofen,86368,Gersthofen,Augsburg,1403,7500.000,,35,2026-07-02,524,Batteriespeicher Gersthofen 2
@@ -406,10 +370,6 @@ SEE909212211870,Gunzenhausen,91710,Gunzenhausen,Weißenburg-Gunzenhausen,1403,24
 SEE912896986712,Hallbergmoos,85399,Hallbergmoos,Freising,1403,4000.000,,35,2025-07-17,524,Inno BESS Hallbergmoos
 SEE997196953947,Hallbergmoos,85399,Hallbergmoos,Freising,1403,3000.000,,35,2025-10-29,524,BESS Trading Hallbergmoos
 SEE900718702633,Halsbach,84553,Halsbach,Altötting,1403,1656.000,,35,2026-07-25,524,Fenecon Industrial Speicher
-SEE918067363207,Happurg,91230,Happurg,Nürnberger Land,1403,40000.000,,35,1958-01-01,1537,Happurg F4
-SEE919076066929,Happurg,91230,Happurg,Nürnberger Land,1403,40000.000,,35,1958-01-01,1537,Happurg F1
-SEE976266175403,Happurg,91230,Happurg,Nürnberger Land,1403,40000.000,,35,1958-01-01,1537,Happurg F3
-SEE987452387340,Happurg,91230,Happurg,Nürnberger Land,1403,40000.000,,35,1958-01-01,1537,Happurg F2
 SEE908011590407,Harburg (Schwaben),86655,Harburg,Donau-Ries,1403,6800.000,,31,,524,Harburg Speicher
 SEE983660186119,Hausham,83734,Hausham,Miesbach,1403,45360.000,,31,,524,Batteriespeicher Hausham
 SEE911980230632,Hauzenberg,94051,Hauzenberg,Passau,1403,1000.000,,35,2026-03-10,524,Jelba Speicher
@@ -668,12 +628,8 @@ SEE953260746648,Tittling,94104,Tittling,Passau,1403,2032.000,,35,2026-01-23,524,
 SEE900757018122,Todtenweis,86447,Todtenweis,Aichach-Friedberg,1403,3150.000,,35,2026-06-23,524,Nonnenau BESS
 SEE937262655818,Todtenweis,86447,Todtenweis,Aichach-Friedberg,1403,8000.000,,31,,524,BEES am Wandwasser
 SEE967020267441,Trappstadt,97633,Trappstadt,Rhön-Grabfeld,1403,1900.000,,31,,524,Trappstadt-Alsleben Ost 1.4 Speicher
-SEE925690509520,Trausnitz,92555,Trausnitz,Schwandorf,1403,33000.000,,35,1961-01-01,1537,Pfreimd R3
-SEE972377801989,Trausnitz,92555,Trausnitz,Schwandorf,1403,33000.000,,35,1955-01-01,1537,Pfreimd R2
-SEE991322361361,Trausnitz,92555,Trausnitz,Schwandorf,1403,33000.000,,35,1955-01-01,1537,Pfreimd R1
 SEE912132957018,Trostberg,83308,Trostberg,Traunstein,1403,1000.000,,35,2021-01-20,524,PRL Trostberg
 SEE974784277180,Tutzing,82327,Tutzing,Starnberg,1403,2800.000,,31,,524,Am Oberen Hirschberg
-SEE909599581535,Tännesberg,92723,Tännesberg,Neustadt a.d. Waldnaab,1403,29000.000,,35,1959-01-01,1537,Pfreimd T1
 SEE940316838242,Tännesberg,92723,Tännesberg,Neustadt a.d. Waldnaab,1403,12500.000,,35,2019-03-20,524,Batteriespeicher
 SEE924248614648,Türkenfeld,82299,Türkenfeld,Fürstenfeldbruck,1403,10224.000,,35,2026-12-03,524,24248 SP Türkenfeld Speicher
 SEE935898651709,Türkheim,86842,Türkheim,Unterallgäu,1403,30240.000,,31,,524,Großbatteriespeicher
@@ -759,11 +715,6 @@ SEE923041431834,Büttelborn,64572,Büttelborn,Groß-Gerau,1405,22563.000,,35,202
 SEE955421899613,Büttelborn,64572,Büttelborn,Groß-Gerau,1405,21449.000,,35,2026-12-08,524,Photovoltaik-Speicher-Kraftwerk Büttelborn 2
 SEE955850494908,Büttelborn,64572,Büttelborn,Groß-Gerau,1405,6667.000,,35,2026-12-05,524,Photovoltaik-Speicher-Kraftwerk Büttelborn
 SEE949769763309,Diemelstadt,34474,Diemelstadt,Waldeck-Frankenberg,1405,3000.000,,31,,524,Energiepark Diemelstadt Speicher
-SEE933021962319,Edertal,34549,Edertal,Waldeck-Frankenberg,1405,240000.000,,35,1974-01-01,1537,Waldeck 2 F1
-SEE943568591200,Edertal,34549,Edertal,Waldeck-Frankenberg,1405,35000.000,,35,1974-01-01,1537,Bringhausen M4 F1
-SEE977346043964,Edertal,34549,Edertal,Waldeck-Frankenberg,1405,35000.000,,35,1931-01-01,1537,Bringhausen M3 F1
-SEE996080766151,Edertal,34549,Edertal,Waldeck-Frankenberg,1405,240000.000,,35,1974-01-01,1537,Waldeck 2 F2
-SEE998534788504,Edertal,34549,Edertal,Waldeck-Frankenberg,1405,75000.000,,35,1931-01-01,1537,Waldeck 1 Pumpspeicher
 SEE980768846600,Fritzlar,34560,Fritzlar,Schwalm-Eder-Kreis,1405,3870.000,,35,2026-10-21,524,BESS Fritzlar
 SEE926108880835,Gemünden (Felda),35329,Gemünden,Vogelsbergkreis,1405,5000.000,,31,,524,Agri-PV Steinbergacker Speicher
 SEE920229570439,Gießen,35392,Gießen,Gießen,1405,12600.000,,31,,524,SWG_Li-Ion-01
@@ -902,7 +853,6 @@ SEE997470241692,Dörverden,27313,Dörverden,Verden,1408,5000.000,,35,2016-01-01,
 SEE900793187943,Egestorf,21272,Egestorf,Harburg,1408,5040.000,,31,,524,BESS-Anlage Energiepark Egestorf
 SEE983809660142,Egestorf,21272,Egestorf,Harburg,1408,2507.000,,31,,524,Batteriespeicher Döhle
 SEE987963426217,Ehra-Lessien,38468,Ehra-Lessien,Gifhorn,1408,6667.000,,31,,524,BESS Ehra-Lessien GC DEV
-SEE915985628661,Einbeck,37574,Einbeck,Northeim,1408,220000.000,,35,1964-05-01,1537,Pumpspeicherkraftwerk Erzhausen
 SEE927922085253,Einbeck,37574,Einbeck,Northeim,1408,24500.000,,35,2026-01-08,524,BESS-Einbeck
 SEE988078124746,Emstek,49685,Emstek,Cloppenburg,1408,2556.000,,35,2026-11-26,524,Batteriespeicher 2
 SEE954821371095,Esterwegen,26897,Esterwegen,Emsland,1408,3207.000,,31,,524,BESS Esterwegen green flexibility
@@ -1067,8 +1017,6 @@ SEE906829671271,Erkelenz,41812,Erkelenz,Heinsberg,1409,2850.000,,31,,524,EnerGri
 SEE972894381872,Eslohe (Sauerland),59889,Eslohe,Hochsauerlandkreis,1409,2500.000,,38,2014-05-22,524,Homert 01
 SEE979298824578,Euskirchen,53881,Euskirchen,Euskirchen,1409,3509.000,,35,2024-08-09,524,ABO Wind Batterie Euskirchen
 SEE998770854599,Euskirchen,53881,Euskirchen,Euskirchen,1409,2194.000,,31,,524,ABO Energy Batterie Euenheim
-SEE921862229227,Finnentrop,57413,Finnentrop,Olpe,1409,69000.000,,35,2019-05-20,1537,Pumpspeicherwerk Rönkhausen PSW2
-SEE927168175756,Finnentrop,57413,Finnentrop,Olpe,1409,69000.000,,35,2019-04-25,1537,Pumpspeicherwerk Rönkhausen PSW1
 SEE950744996919,Fröndenberg/Ruhr,58730,Fröndenberg,Unna,1409,1005.000,,31,,524,Fröndenberg
 SEE905313178647,Gelsenkirchen,45888,Gelsenkirchen,Gelsenkirchen,1409,5000.000,,31,,524,BESS Gelsenkirchen
 SEE911460763506,Gescher,48712,Gescher,Borken,1409,5080.000,,31,,524,PV-Anlage MBA 2.000 kW
@@ -1098,7 +1046,6 @@ SEE967965906245,Hamminkeln,46499,Hamminkeln,Wesel,1409,2500.000,,31,,524,Grünst
 SEE987087313639,Heiden,46359,Heiden,Borken,1409,4472.000,,31,,524,Solarpark Heiden GmbH ＆ Co. KG Batterie
 SEE987800479291,Heiden,46359,Heiden,Borken,1409,1788.000,,31,,524,SolaRE 14 BESS
 SEE911836897996,Herdecke,58313,Herdecke,Ennepe-Ruhr-Kreis,1409,6250.000,,35,2017-07-06,524,Batteriespeicher Herdecke
-SEE925333539921,Herdecke,58313,Herdecke,Ennepe-Ruhr-Kreis,1409,176900.000,,35,1989-08-08,1537,Koepchenwerk Bl.
 SEE935147494255,Herdecke,58313,Herdecke,Ennepe-Ruhr-Kreis,1409,6080.000,,35,2021-12-15,524,Batteriespeicher Herdecke 2
 SEE971138728251,Herne,44653,Herne,Herne,1409,15000.000,,35,2016-08-28,524,GBS KW Herne
 SEE906612035617,Herzebrock-Clarholz,33442,Herzebrock-Clarholz,Gütersloh,1409,9642.000,,31,,524,BESS Herzebrock-Clarholz green flexibility
@@ -1243,9 +1190,6 @@ SEE946632109158,Ellhöft,25923,Ellhöft,Nordfriesland,1411,90000.000,,31,,524,1.
 SEE907289746684,Emkendorf,24802,Emkendorf,Rendsburg-Eckernförde,1411,6800.000,,31,,524,Emkendorf Grotenheid 2 Speicher
 SEE963066917562,Emkendorf,24802,Emkendorf,Rendsburg-Eckernförde,1411,3000.000,,31,,524,Emkendorf Fischteich Speicher
 SEE933114764769,Fuhlendorf,24649,Fuhlendorf,Segeberg,1411,6667.000,,31,,524,Großenaspe A7
-SEE923480872250,Geesthacht,21502,Geesthacht,Herzogtum Lauenburg,1411,40000.000,,35,1958-07-11,1537,PSW Geesthacht PSS B
-SEE934309192626,Geesthacht,21502,Geesthacht,Herzogtum Lauenburg,1411,40000.000,,35,1958-10-10,1537,PSW Geesthacht PSS A
-SEE966988528885,Geesthacht,21502,Geesthacht,Herzogtum Lauenburg,1411,40000.000,,35,1958-02-14,1537,PSW Geesthacht PSS C
 SEE902070793007,Geschendorf,23815,Geschendorf,Segeberg,1411,6708.000,,35,2026-05-13,524,Geschendorf Speicher
 SEE997375335762,Groß Kummerfeld,24626,Groß Kummerfeld,Segeberg,1411,7000.000,,31,,524,BESS Groß Kummerfeld Süd
 SEE926144093091,Harrislee,24955,Harrislee,Schleswig-Flensburg,1411,10224.000,,31,,524,Speicher Harrislee
@@ -1328,8 +1272,6 @@ SEE945342909836,Doberschütz,04838,Doberschütz,Nordsachsen,1413,2000.000,,35,20
 SEE923433960119,Dresden,01277,Dresden,Dresden,1413,2000.000,,35,2015-02-23,524,Batteriespeicher Dresden - Reick
 SEE943609681808,Dresden,01259,Dresden,Dresden,1413,12000.000,,35,2022-12-23,524,BES DD
 SEE953296718237,Dresden,01109,Dresden,Dresden,1413,1347.480,,35,2026-12-09,524,BESS_Am Torfmoor
-SEE972367491114,Dresden,01156,Dresden,Dresden,1413,20000.000,,38,1958-02-22,1537,PSW Niederwartha PSS C
-SEE973768834586,Dresden,01156,Dresden,Dresden,1413,20000.000,,38,1958-03-16,1537,PSW Niederwartha PSS D
 SEE901268232014,Döbeln,04720,Döbeln,Mittelsachsen,1413,15804.000,,35,2025-12-03,524,trlyr 4
 SEE917504583406,Elsterberg,07985,Elsterberg,Vogtlandkreis,1413,41400.000,,31,,524,Batterie Coschütz
 SEE961106724866,Elsterheide,02979,Elsterheide,Bautzen,1413,20160.000,,35,2026-09-16,524,ASE Elsterheide BESS
@@ -1367,12 +1309,6 @@ SEE952224745826,Rabenau,01734,Rabenau,Sächsische Schweiz-Osterzgebirge,1413,400
 SEE900623975528,Rackwitz,04519,Rackwitz,Nordsachsen,1413,60000.000,,31,,524,BESS Rackwitz
 SEE902172697609,Rackwitz,04519,Rackwitz,Nordsachsen,1413,1500.000,,35,2025-10-31,524,BESS Rackwitz EE
 SEE959140088693,Rackwitz,04519,Rackwitz,Nordsachsen,1413,1500.000,,35,2024-12-19,524,BESS Rackwitz RE
-SEE904052511746,Raschau-Markersbach,08352,Raschau-Markersbach,Erzgebirgskreis,1413,175000.000,,35,1981-03-27,1537,PSW Markersbach PSS D
-SEE911219414864,Raschau-Markersbach,08352,Raschau-Markersbach,Erzgebirgskreis,1413,175000.000,,35,1981-01-29,1537,PSW Markersbach PSS E
-SEE939026884250,Raschau-Markersbach,08352,Raschau-Markersbach,Erzgebirgskreis,1413,175000.000,,35,1979-11-29,1537,PSW Markersbach PSS A
-SEE940802366570,Raschau-Markersbach,08352,Raschau-Markersbach,Erzgebirgskreis,1413,175000.000,,35,1980-07-20,1537,PSW Markersbach PSS C
-SEE952165584195,Raschau-Markersbach,08352,Raschau-Markersbach,Erzgebirgskreis,1413,175000.000,,35,1980-03-14,1537,PSW Markersbach PSS B
-SEE983006552202,Raschau-Markersbach,08352,Raschau-Markersbach,Erzgebirgskreis,1413,175000.000,,35,1980-11-12,1537,PSW Markersbach PSS F
 SEE988302497264,Riesa,01587,Riesa,Meißen,1413,1080.000,,35,2026-12-01,524,Speicher Riesa Trst. Fertigung BA 4
 SEE915686263260,Schneeberg,08289,Schneeberg,Erzgebirgskreis,1413,2926.000,,31,,524,BESS Hohe Straße
 SEE961726224098,Schneeberg,08289,Schneeberg,Erzgebirgskreis,1413,8000.000,,31,,524,Batteriespeicher Schneeberg zur Verbesserung der Versorgungssicherheit
@@ -1458,8 +1394,6 @@ SEE985756292018,Tangermünde,39590,Tangermünde,Stendal,1414,3000.000,,35,2026-0
 SEE998886855763,Tangermünde,39590,Tangermünde,Stendal,1414,5000.000,,31,,524,5 MW Batteriespeicher
 SEE901251939616,Teutschenthal,06179,Teutschenthal,Saalekreis,1414,5000.000,,31,,524,Teutschenthal 4 Speicher
 SEE967328950823,Teutschenthal,06179,Teutschenthal,Saalekreis,1414,90270.000,,31,,524,BESS Angersdorf
-SEE933303289677,Thale,06502,Thale,Harz,1414,40000.000,,35,1967-11-19,1537,PSW Wendefurth PSS A
-SEE970535357835,Thale,06502,Thale,Harz,1414,40000.000,,35,1968-03-30,1537,PSW Wendefurth PSS B
 SEE979226304257,Thale,06502,Thale,Harz,1414,12000.000,,31,,524,BESS Thale
 SEE992226542573,Wanzleben-Börde,39164,Wanzleben-Börde,Börde,1414,13375.000,,31,,524,176-3 Bergen BESS
 SEE991507979855,Wefensleben,39365,Wefensleben,Börde,1414,1250.000,,31,,524,BESS Wefensleben - BESS I
@@ -1473,8 +1407,6 @@ SEE919895751716,Bad Sulza,99518,Bad Sulza,Weimarer Land,1415,5145.000,,31,,524,B
 SEE994873681186,Bienstädt,99100,Bienstädt,Gotha,1415,1250.000,,35,2026-05-11,524,MM16 - Speicher Töttelstedt - Erfurt
 SEE977720016904,Breitenworbis,37339,Breitenworbis,Eichsfeld,1415,10000.000,,35,2021-12-16,524,Batterie Breitenworbis
 SEE950332558314,Bürgel,07616,Bürgel,Saale-Holzland-Kreis,1415,2200.000,,31,,524,Stromspeicher Bürger-PV Göritzberg
-SEE927738616955,Crispendorf,07907,Schleiz,Saale-Orla-Kreis,1415,40000.000,,35,1932-12-02,1537,PSW Bleiloch PSS A
-SEE992590425045,Crispendorf,07907,Schleiz,Saale-Orla-Kreis,1415,40000.000,,35,1932-12-02,1537,PSW Bleiloch PSS B
 SEE903713713390,Dermbach,36466,Dermbach,Wartburgkreis,1415,10000.000,,31,,524,KAP Diedorf
 SEE943426085704,Dingelstädt,37351,Dingelstädt,Eichsfeld,1415,18000.000,,31,,524,BESS-Breitenbich
 SEE935930300749,Dornheim,99310,Dornheim,Ilm-Kreis,1415,4000.000,,31,,524,BEE - BESS Dornheim
@@ -1483,26 +1415,12 @@ SEE947827557860,Eisenach,99817,Eisenach,Wartburgkreis,1415,1750.000,,31,,524,BES
 SEE954649497618,Eisenach,99817,Eisenach,Wartburgkreis,1415,60000.000,,35,2022-11-30,524,SMAREG4 Wartburgspeicher Eisenach
 SEE983340579781,Eisfeld,98673,Eisfeld,Hildburghausen,1415,12000.000,,35,2022-12-19,524,SMAREG3 Eisfeld
 SEE974689428038,Gera,07548,Gera,Gera,1415,1400.000,,35,2016-06-02,524,GBD Batterien
-SEE901345486644,Goldisthal,98746,Goldisthal,Sonneberg,1415,265000.000,,35,2004-06-28,1537,PSW Goldisthal PSS D
-SEE943653719359,Goldisthal,98746,Goldisthal,Sonneberg,1415,265000.000,,35,2003-02-03,1537,PSW Goldisthal PSS C
-SEE945148512650,Goldisthal,98746,Goldisthal,Sonneberg,1415,265000.000,,35,2004-04-27,1537,PSW Goldisthal PSS A
-SEE974189836364,Goldisthal,98746,Goldisthal,Sonneberg,1415,265000.000,,35,2003-07-10,1537,PSW Goldisthal PSS B
 SEE931375347240,Gotha,99867,Gotha,Gotha,1415,10000.000,,35,2020-02-06,524,SMAREG 1
 SEE965903085878,Greußen,99718,Greußen,Kyffhäuserkreis,1415,3000.000,,35,2024-09-27,524,Speicher Greußen
 SEE968798801837,Greußen,99718,Greußen,Kyffhäuserkreis,1415,3000.000,,35,2024-09-27,524,Speicher Greußen 2
 SEE974416707450,Großbreitenbach,98701,Großbreitenbach,Ilm-Kreis,1415,2000.000,,31,,524,BESS-2MW_GBB
 SEE960170494583,Gößnitz,04639,Gößnitz,Altenburger Land,1415,11000.000,,31,,524,trlyr6 GmbH ＆Co. KG
 SEE989457180636,Hildburghausen,98646,Hildburghausen,Hildburghausen,1415,12000.000,,35,2022-12-27,524,SMAREG5 Hildburghausen
-SEE900610669775,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1966-06-30,1537,PSW Hohenwarte 2 PSS H
-SEE902382668932,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1965-08-14,1537,PSW Hohenwarte 2 PSS B
-SEE918037222657,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1965-12-05,1537,PSW Hohenwarte 2 PSS C
-SEE933174373390,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,30000.000,,38,1959-02-11,1537,PSW Hohenwarte 1 PSS A
-SEE933745405604,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1965-12-17,1537,PSW Hohenwarte 2 PSS E
-SEE961899492454,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1966-09-29,1537,PSW Hohenwarte 2 PSS D
-SEE968091522767,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1965-07-26,1537,PSW Hohenwarte 2 PSS A
-SEE987143958569,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1966-04-03,1537,PSW Hohenwarte 2 PSS G
-SEE992738364885,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,40000.000,,35,1966-11-24,1537,PSW Hohenwarte 2 PSS F
-SEE994506958166,Hohenwarte,07338,Hohenwarte,Saalfeld-Rudolstadt,1415,30000.000,,38,1959-08-19,1537,PSW Hohenwarte 1 PSS B
 SEE982806373970,Hörselberg-Hainich,99817,Eisenach,Wartburgkreis,1415,10350.000,,35,2022-04-08,524,Batterie Eisenach
 SEE968933985491,Königsee,07426,Königsee,Saalfeld-Rudolstadt,1415,10350.000,,35,2025-02-07,524,Second Foundation BESS Königsee
 SEE978691949857,Meiningen,98617,Meiningen,Schmalkalden-Meiningen,1415,2500.000,,31,,524,Balkonkraftwerk auf Dach Solix 4
