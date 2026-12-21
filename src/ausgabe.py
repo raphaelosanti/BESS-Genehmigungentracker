@@ -64,6 +64,8 @@ def baue(xlsx: str, nur_aufstellung: bool = False) -> dict:
                 "Aufstellungsbeschluss_Date": auf if str(auf)[:2] == "20" else None,
                 "Phase": r.get("Phase"),
                 "Privileged_35_BauGB": bool(r.get("Privilegiert (§ 35 BauGB)")),
+                "Evidence": r.get("Relevanz") or "unsicher",
+                "MaStR": r.get("MaStR-Abgleich") or None,
                 "Last_Decision": r.get("Letzter Beschluss"),
                 "Last_Decision_Date": r.get("Datum letzter Beschluss"),
                 "First_Decision_Date": r.get("Erster Beschluss (Datum)"),
@@ -162,6 +164,8 @@ def projekte_aus(beschluesse: list[dict]) -> dict[str, dict]:
                     "phase": phase_fuer(typen), "aufstellung": "Aufstellungsbeschluss" in typen,
                     "bau": bool(typen & {"Bauantrag/Einvernehmen", "Baugenehmigung erteilt"}),
                     "privilegiert": any(e.get("privilegiert") for e in ev),
+                    "relevanz": max((e.get("relevanz") or "unsicher" for e in ev),
+                                    key=lambda r: {"sicher": 3, "wahrscheinlich": 2}.get(r, 1)),
                     "aufstellung_datum": aufst[0] if aufst else "", "beschluesse": len(ev)}
     return res
 
@@ -192,6 +196,18 @@ def md_tabelle(kopf: list[str], zeilen: list[list], rechts_ab: int = 1) -> list[
            "|" + "|".join("---" if i < rechts_ab else "---:" for i in range(len(kopf))) + "|"]
     out += ["| " + " | ".join(str(c) for c in z) + " |" for z in zeilen]
     return out
+
+
+def mastr_zeilen(daten: str) -> list[str]:
+    pfad = os.path.join(daten, "mastr_abgleich.json")
+    if not os.path.exists(pfad):
+        return ["- **MaStR-Abgleich:** noch nicht gelaufen (Workflow `MaStR-Abgleich`)"]
+    with open(pfad, encoding="utf-8") as f:
+        erg = json.load(f)
+    treffer = sum(1 for t in erg.values() if t.startswith("Treffer"))
+    luecken = len(lade_csv(os.path.join(daten, "mastr_luecken.csv"))) if os.path.exists(os.path.join(daten, "mastr_luecken.csv")) else 0
+    return [f"- **MaStR-Abgleich:** {treffer} von {len(erg)} Projekten mit passendem Eintrag im Marktstammdatenregister; "
+            f"{luecken} MaStR-Großspeicher liegen in Gemeinden ohne Projekt (`daten/mastr_luecken.csv`)"]
 
 
 def main_stand() -> int:
@@ -281,8 +297,11 @@ def main_stand() -> int:
           f"- **davon mit Bauantrag/Einvernehmen oder Genehmigung:** {zeile['bauantrag_oder_genehmigung']}{delta('bauantrag_oder_genehmigung')}",
           f"- **davon als privilegiert (§ 35 Abs. 1 Nr. 11/12 BauGB) genannt:** {zeile['privilegiert']}{delta('privilegiert')}",
           f"- **Phase noch unklar:** {zeile['unklar_projekte']} Projekte{delta('unklar_projekte')}; {unklar_b} Beschlüsse mit unklarem Typ",
+          f"- **Belegt als Batteriespeicher (sicher/wahrscheinlich):** {sum(1 for p in proj.values() if p['relevanz'] != 'unsicher')} "
+          f"Projekte; **noch ohne Beleg (unsicher, wird nachgeprüft):** {sum(1 for p in proj.values() if p['relevanz'] == 'unsicher')}",
           f"- **Beschlüsse insgesamt:** {zeile['beschluesse']}{delta('beschluesse')}",
           f"- **Quellen nach Art:** " + (", ".join(f"{t} {n}" for t, n in nach_typ.most_common()) or "–"),
+          *mastr_zeilen(a.daten),
           f"- **Quellen:** {zeile['quellen']} angebunden, davon {len(zuletzt)} schon abgefragt; letzter Abruf {letzter_lauf}", ""]
 
     md += ["## Projekte je Bundesland und Phase", ""]

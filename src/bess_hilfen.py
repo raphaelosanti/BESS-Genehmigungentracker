@@ -306,13 +306,17 @@ REGEX_VERSION = 1   # erhöhen, wenn BESS_RE/PLANUNG_RE geändert werden: verwor
 
 
 def unplausibel(d: dict) -> bool:
-    """Heuristisch erfasster Eintrag ohne jeden BESS-Hinweis: weder im Titel/Plannamen noch als erkanntes Konzept
-    (Co-Location, Großspeicher …). Das sind meist Mischausgaben (Amtsblatt, Homepage), in denen Batteriespeicher irgendwo anders vorkommen:
-    'Zimmerei mit Wohngebäude', 'Fahrradabstellanlagen', 'Milieuschutz-Satzung'. 9 % der Projekte hingen nur an solchen."""
-    if d.get("extraktion") != "heuristik" or d.get("konzept"):
+    """Heuristisch erfasster Eintrag ohne Beleg, dass es um einen Batteriespeicher geht (Mischausgaben aus Amtsblatt/Homepage:
+    'Zimmerei mit Wohngebäude', 'Fahrradabstellanlagen', 'Abfallsatzung'). Siehe bewerte_relevanz() in bess_beschluesse.py.
+    Verworfen wird bei Relevanz 'nein' und bei 'unsicher' ohne jedes Konzept und ohne Fundstelle; 'unsicher' mit Konzept oder
+    Fundstelle bleibt, wird markiert und beim Nachklären anhand des Dokuments geprüft."""
+    if d.get("extraktion") != "heuristik":
         return False
     import bess_beschluesse as bess  # lazy, vermeidet Zirkelimport
-    return not bess.BESS_RE.search(f"{d.get('titel') or ''} {d.get('planname') or ''}")
+    rel = d.get("relevanz") or bess.bewerte_relevanz(d)
+    if rel == "nein":
+        return True
+    return rel == "unsicher" and not d.get("konzept") and not d.get("fundstelle")
 
 
 class Zustand:
@@ -333,6 +337,9 @@ class Zustand:
                     if zeile.strip():
                         d = json.loads(zeile)
                         d = {k: repariere_text(v) for k, v in d.items()}   # alte Einträge mit kaputten Umlauten heilen
+                        if not d.get("relevanz") and d.get("extraktion") == "heuristik":
+                            import bess_beschluesse as _bess
+                            d["relevanz"] = _bess.bewerte_relevanz(d)      # Altbestand ohne Relevanz einmalig bewerten
                         if unplausibel(d):
                             self.verworfen.add(self.key(d))
                             continue
@@ -463,8 +470,59 @@ def _seitentext(http, bess, url: str):
     return text, list(dict.fromkeys(pdfs))
 
 
-def klaere_eintrag(http, bess, b) -> bool:
-    """Versucht, den Schritt eines unklaren Beschlusses zu bestimmen. True, wenn geändert."""
+GENERISCH_RE = re.compile(r"^.{0,60}:\s*bekanntmachungen?\s*$|^bekanntmachungen?\s*$|^lageplan|^ziel der planung|^\W*$|"
+                          r"^(amtliche )?bekanntmachung", re.I)
+
+
+def titel_generisch(titel: str) -> bool:
+    t = (titel or "").strip()
+    return len(t) < 22 or bool(GENERISCH_RE.search(t))
+
+
+def titel_aus_fenster(bess, adapter, fenster: str) -> str:
+    """Satz/Zeile mit dem Speicherbegriff als Titel (kurz, mit Planungsbezug bevorzugt); sonst die Amtsblatt-Heuristik."""
+    teile = [t.strip() for t in re.split(r"(?<=[.!?])\s+|\n+", fenster) if 15 < len(t.strip()) <= 260]
+    mit = [t for t in teile if bess.BESS_RE.search(t)]
+    for t in mit:
+        if bess.PLANUNG_RE.search(t):
+            return t
+    return mit[0] if mit else adapter._titel_amtsblatt(fenster)
+
+
+def praezisiere_aus_text(bess, b, text: str) -> str:
+    """Zweiter Durchlauf (Punkt 3): Das Dokument nach der eigentlichen Speicher-Fundstelle durchsuchen.
+    Rückgabe: 'nein' (Dokument nennt keinen Speicher mit Planungsbezug -> Eintrag verwerfen), 'ok' (Titel/Typ/Daten ergänzt),
+    'offen' (nichts Belastbares gefunden, Eintrag bleibt unverändert)."""
+    import adapter
+    fens = adapter.fenster(text)
+    if not fens:
+        if not bess.BESS_RE.search(text):
+            return "nein"          # Dokument enthält gar keinen Speicherbegriff
+        return "offen"             # Speicherbegriff ohne Planungsbezug im Fenster: nicht raten
+    fenster = fens[0]
+    if titel_generisch(b.titel):
+        t = titel_aus_fenster(bess, adapter, fenster)
+        if t:
+            b.titel = t[:300]
+    b.fundstelle = re.sub(r"\s+", " ", fenster)[:500]
+    q = bess.Quelle(b.quelle or b.gemeinde, b.landkreis, "html", b.link or "", b.bundesland)
+    n = bess.extrahiere_heuristisch({"titel": b.titel, "datum": b.datum, "text": fenster, "link": b.link,
+                                   "dokument_link": b.dokument_link, "body_name": b.gemeinde}, q)
+    typ = typ_aus_text(bess, b.titel, fenster)
+    if typ and (b.beschlusstyp == "Unklar" or titel_generisch(b.titel) is False and b.relevanz != "sicher"):
+        b.beschlusstyp = typ
+    for feld in ("planname", "plannr", "flaeche_ha", "leistung_mw", "kapazitaet_mwh", "entwickler", "konzept", "privilegiert",
+                 "ortsteil"):
+        if not getattr(b, feld, "") and getattr(n, feld, ""):
+            setattr(b, feld, getattr(n, feld))
+    b.relevanz = bess.bewerte_relevanz({**vars(b)})
+    if b.relevanz == "unsicher":
+        b.relevanz = "wahrscheinlich"   # das Dokument selbst belegt Speicher + Planung im selben Abschnitt
+    return "ok"
+
+
+def klaere_eintrag(http, bess, b):
+    """Öffnet Detailseite/PDFs. Rückgabe: True/False (Typ geklärt) oder 'nein' (Eintrag ist kein Batteriespeicher)."""
     texte, pdfs = [], []
     seiten = [u for u in (b.link, b.dokument_link) if u]
     for u in dict.fromkeys(seiten):
@@ -484,6 +542,12 @@ def klaere_eintrag(http, bess, b) -> bool:
     text = "\n".join(texte)[:80000]
     if not text.strip():
         return False
+    if b.relevanz != "sicher" or titel_generisch(b.titel):
+        erg = praezisiere_aus_text(bess, b, text)
+        if erg == "nein":
+            return "nein"
+        if erg == "ok" and b.beschlusstyp != "Unklar":
+            return True
     typ = typ_aus_text(bess, b.titel, text)
     if not typ:
         return False
@@ -499,11 +563,13 @@ def klaere_eintrag(http, bess, b) -> bool:
 
 
 def nachklaeren(http, z, beschluesse: list, max_n: int = 200, parallel: int = 1) -> None:
+    """Nachklären unklarer, unbelegter oder generisch betitelter Einträge. Fehltreffer werden aus `beschluesse` entfernt."""
     import bess_beschluesse as bess
     heute = dt.date.today()
     todo = []
     for b in beschluesse:
-        if b.beschlusstyp != "Unklar" or not (b.link or b.dokument_link):
+        offen = b.beschlusstyp == "Unklar" or b.relevanz in ("", "unsicher") or titel_generisch(b.titel)
+        if not offen or not (b.link or b.dokument_link):
             continue
         zuletzt = z.marke("_nachklaeren", b.schluessel or b.link)
         if zuletzt and (heute - dt.date.fromisoformat(zuletzt)).days < NEU_PRUEFEN_TAGE:
@@ -529,8 +595,15 @@ def nachklaeren(http, z, beschluesse: list, max_n: int = 200, parallel: int = 1)
         ergebnis = [arbeit(b) for b in todo]
     for b in todo:
         z.setze("_nachklaeren", b.schluessel or b.link, heute.isoformat())
-    geklaert = sum(ergebnis)
-    print(f"   Phase geklärt: {geklaert} von {len(todo)}", flush=True)
+    geklaert = sum(1 for e in ergebnis if e is True)
+    entfernt = [b for b, e in zip(todo, ergebnis) if e == "nein"]
+    print(f"   Phase geklärt: {geklaert} von {len(todo)}; als Fehltreffer entfernt: {len(entfernt)}", flush=True)
     for b, ok in zip(todo, ergebnis):
-        if ok:
+        if ok is True:
             print(f"   ✓ {b.gemeinde} | {b.beschlusstyp} | {b.titel[:70]}")
+    for b in entfernt:
+        print(f"   ✗ kein Speicher: {b.gemeinde} | {b.titel[:70]}")
+        z.verwirf(b.schluessel or b.link)
+    if entfernt:
+        weg = {id(b) for b in entfernt}
+        beschluesse[:] = [b for b in beschluesse if id(b) not in weg]

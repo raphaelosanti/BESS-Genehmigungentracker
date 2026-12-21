@@ -1,0 +1,36 @@
+name: MaStR-Abgleich
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 5 * *"      # monatlich am 5., der Gesamtdatenexport wird laufend aktualisiert
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bess-tracker       # nicht gleichzeitig mit dem Sammel-Lauf (beide committen nach daten/)
+  cancel-in-progress: false
+
+jobs:
+  abgleich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Gesamtdatenexport laden, Großspeicher herausziehen
+        run: python src/mastr_abgleich.py laden --daten daten
+      - name: Projekte abgleichen
+        run: python src/mastr_abgleich.py abgleich --daten daten
+      - name: Ergebnis committen
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add daten/mastr_speicher.csv daten/mastr_abgleich.json daten/mastr_luecken.csv
+          git commit -m "MaStR-Abgleich aktualisiert" || echo "nichts zu committen"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break || sleep 5; done

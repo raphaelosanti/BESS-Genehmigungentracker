@@ -158,6 +158,45 @@ _ORTSTEIL_STOP = {"Flur", "Flurstück", "Flurstücke", "Flurstuecke", "Gemeinde"
                   "Der", "Die", "Das", "Im", "In", "Und", "Gemarkung", "Ortsteil"}
 
 
+
+# Relevanz: Beleg dafür, dass ein Eintrag wirklich ein Batteriespeicher-Vorhaben ist
+# Mischausgaben (Amtsblatt, Gemeinde-Homepage, Sitzungsprotokoll) enthalten viele Themen; ein Speicher-Treffer irgendwo im
+# Dokument reicht nicht. "sicher" = Speicherbegriff im Titel/Plannamen, "wahrscheinlich" = im Link oder in einer Fundstelle mit
+# Planungsbezug, "unsicher" = kein Beleg (Eintrag bleibt, wird aber markiert und nachgeprüft), "nein" = klar kein Speicher.
+_THEMA_NEIN = re.compile(
+    r"abfall|f[öo]e?rder(?:richtlinie|programm|mittel|ung)|fahrrad|milieuschutz|entsch[äa]digungssatzung|friedhof|"
+    r"kita|schule|feuerwehr|hundesteuer|stra(?:ß|ss)enreinigung|gewerbesteuer|haushaltssatzung", re.I)
+_LINK_BESS = re.compile(r"batteriespeicher|batteriegro|batteriepark|\bbess\b|bess[-_]|speicherpark|stromspeicher|gro(?:ss|ß)speicher", re.I)
+
+
+def fundstelle_aus_text(text: str, breite: int = 200) -> str:
+    """Ausschnitt um den ersten Speicher-Treffer; bevorzugt einer mit Planungsbezug."""
+    erster = ""
+    for m in BESS_RE.finditer(text or ""):
+        w = text[max(0, m.start() - breite):m.end() + breite]
+        w = re.sub(r"\s+", " ", w).strip()
+        if PLANUNG_RE.search(w):
+            return w
+        erster = erster or w
+    return erster
+
+
+def bewerte_relevanz(d: dict) -> str:
+    titel = f"{d.get('titel') or ''} {d.get('planname') or ''}"
+    if BESS_RE.search(titel):
+        return "sicher"
+    link = f"{d.get('link') or ''} {d.get('dokument_link') or ''}"
+    fs = d.get("fundstelle") or ""
+    if _THEMA_NEIN.search(titel) or re.search(r"foerder|f%C3%B6rder|abfall", link, re.I):
+        # Titel nennt ein fremdes Thema und keinen Speicher; nur eine Fundstelle mit Speicher und Planung rettet den Eintrag
+        return "unsicher" if (fs and BESS_RE.search(fs) and PLANUNG_RE.search(fs)) else "nein"
+    if _LINK_BESS.search(link):
+        return "wahrscheinlich"
+    if fs and BESS_RE.search(fs) and PLANUNG_RE.search(fs):
+        return "wahrscheinlich"
+    return "unsicher"
+
+
 # Datenmodell
 @dataclass
 class Quelle:
@@ -204,6 +243,8 @@ class Beschluss:
     schluessel: str = ""            # stabiler Schlüssel der Vorlage (verhindert Doppelverarbeitung)
     kapazitaet_mwh: float | None = None   # Speicherkapazität in MWh (leistung_mw = Leistung in MW)
     privilegiert: str = ""          # "§ 35 Abs. 1 Nr. 11/12 BauGB", wenn der Text die Privilegierung nennt
+    fundstelle: str = ""            # Textausschnitt um den Speicher-Hinweis (Beleg, warum der Eintrag als BESS gilt)
+    relevanz: str = ""              # sicher | wahrscheinlich | unsicher (nein = wird verworfen), siehe bewerte_relevanz()
 
 
 # HTTP mit Robots-Check, Pause und Cache
@@ -720,7 +761,7 @@ def extrahiere_heuristisch(roh: dict, q: Quelle) -> Beschluss:
     gm = GEMEINDE_RE.search(roh["titel"]) or GEMEINDE_RE.search(text[:3000])
     ortsteil = ortsteil_aus_text(roh["titel"]) or ortsteil_aus_text(text[:6000])
 
-    return Beschluss(
+    b = Beschluss(
         quelle=q.name, landkreis=q.landkreis, quelle_art=q.liste or q.typ,
         gemeinde=gm.group(2).strip() if gm else roh.get("body_name", q.name),
         datum=roh["datum"], titel=roh["titel"][:300],
@@ -734,7 +775,10 @@ def extrahiere_heuristisch(roh: dict, q: Quelle) -> Beschluss:
         entwickler=entw, link=roh["link"], dokument_link=roh.get("dokument_link", ""),
         bundesland=q.bundesland or "Brandenburg",
         ortsteil=ortsteil,
+        fundstelle=fundstelle_aus_text(text)[:500],
     )
+    b.relevanz = bewerte_relevanz(asdict(b))
+    return b
 
 
 GEMINI_PROMPT = """Du extrahierst Daten aus einer deutschen Ratsvorlage, einem Amtsblatt-Text oder einer Bekanntmachung zu einem Batteriespeicher (BESS, Batteriegroßspeicher) – Bebauungsplan, Bauantrag oder Genehmigung.
@@ -808,6 +852,7 @@ def extrahiere_gemini(roh: dict, q: Quelle, basis: Beschluss) -> Beschluss | Non
     if isinstance(j.get("negativ"), bool):
         basis.negativ = j["negativ"]
     basis.extraktion = "gemini"
+    basis.relevanz = "sicher"   # das Modell hat den Text gelesen und bestätigt: Batteriespeicher
     return basis
 
 
@@ -904,8 +949,16 @@ def phase_fuer(ev: list) -> str:
     return "Unklar"
 
 
+_REL_RANG = {"sicher": 3, "wahrscheinlich": 2, "unsicher": 1}
+
+
+def beste_relevanz(ev: list) -> str:
+    """Ein Projekt ist so belegt wie sein bester Beschluss."""
+    return max((e.relevanz or "unsicher" for e in ev), key=lambda r: _REL_RANG.get(r, 0))
+
+
 def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: str,
-                   protokoll: list[tuple[str, str, int]]) -> None:
+                   protokoll: list[tuple[str, str, int]], mastr: dict | None = None) -> None:
     from openpyxl import Workbook
     # openpyxl entfernt nur Steuerzeichen; U+FFFE/U+FFFF und einzelne Surrogate (aus PDF-Text) sind in XML ebenfalls ungültig
     # und machen die Datei unlesbar (ParseError beim Lesen in ausgabe.py, Lauf 29.11.2026)
@@ -941,11 +994,12 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
     wsb = wb.active
     wsb.title = "Beschluesse"
     sp_b = ["Projekt-ID", "Datum", "Gemeinde", "Landkreis", "Beschlusstyp", "Negativ",
-            "Titel der Vorlage", "Link Vorlage", "Link Dokument", "Quelle (RIS)", "Extraktion"]
-    kopf(wsb, sp_b, [11, 11, 22, 20, 26, 9, 70, 40, 40, 26, 11])
+            "Titel der Vorlage", "Link Vorlage", "Link Dokument", "Quelle (RIS)", "Extraktion", "Relevanz", "Fundstelle"]
+    kopf(wsb, sp_b, [11, 11, 22, 20, 26, 9, 70, 40, 40, 26, 11, 13, 70])
     for b in sorted(beschluesse, key=lambda x: (x.projekt_id, x.datum)):
         wsb.append([b.projekt_id, b.datum, b.gemeinde, b.landkreis, b.beschlusstyp,
-                    "ja" if b.negativ else "", b.titel, b.link, b.dokument_link, b.quelle, b.extraktion])
+                    "ja" if b.negativ else "", b.titel, b.link, b.dokument_link, b.quelle, b.extraktion,
+                    b.relevanz or "unsicher", b.fundstelle])
         r = wsb.max_row
         for c in wsb[r]:
             c.font = F
@@ -963,8 +1017,9 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
             "Status", "Letzter Beschluss", "Datum letzter Beschluss", "Erster Beschluss (Datum)",
             "Anzahl Beschlüsse", "Beschlusshistorie", "Links",
             "Breitengrad (lat)", "Längengrad (lon)", "Koordinaten-Genauigkeit", "Karte (OSM)",
-            "Aufstellungsbeschluss (Datum)", "Phase", "Kapazität (MWh)", "Privilegiert (§ 35 BauGB)"]
-    kopf(wsp, sp_p, [11, 22, 20, 13, 40, 9, 16, 11, 12, 32, 12, 26, 13, 13, 11, 60, 50, 13, 13, 18, 10, 16, 22, 12, 22])
+            "Aufstellungsbeschluss (Datum)", "Phase", "Kapazität (MWh)", "Privilegiert (§ 35 BauGB)", "Relevanz",
+            "MaStR-Abgleich"]
+    kopf(wsp, sp_p, [11, 22, 20, 13, 40, 9, 16, 11, 12, 32, 12, 26, 13, 13, 11, 60, 50, 13, 13, 18, 10, 16, 22, 12, 22, 13, 60])
     gruppen: dict[str, list[Beschluss]] = {}
     for b in beschluesse:
         gruppen.setdefault(b.projekt_id, []).append(b)
@@ -990,7 +1045,8 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
                     erstes(e.leistung_mw for e in neu), erstes(e.entwickler for e in neu),
                     status, ev[-1].beschlusstyp, ev[-1].datum, ev[0].datum, None, historie, links,
                     lat if lat != "" else None, lon if lon != "" else None, genau, None,
-                    auf_datum, phase_fuer(ev), erstes(e.kapazitaet_mwh for e in neu), erstes(e.privilegiert for e in neu)])
+                    auf_datum, phase_fuer(ev), erstes(e.kapazitaet_mwh for e in neu), erstes(e.privilegiert for e in neu),
+                    beste_relevanz(ev), (mastr or {}).get(pid, "")])
         r = wsp.max_row
         wsp.cell(r, 15).value = f'=COUNTIF(Beschluesse!$A:$A,A{r})'
         for c in wsp[r]:
@@ -1028,6 +1084,11 @@ def schreibe_excel(beschluesse: list[Beschluss], quellen: list[Quelle], pfad: st
         ("Status", f"Abgelehnt = negativer Beschluss; Genehmigt = Satzungsbeschluss/Inkrafttreten; "
                    f"Ruhend = > {RUHEND_NACH_MONATEN} Monate kein Beschluss; sonst In Planung."),
         ("Extraktion", "heuristik = Regex-Regeln; gemini = LLM-Extraktion. Werte stichprobenartig prüfen."),
+        ("Relevanz", "sicher = Speicherbegriff im Titel/Plannamen oder vom Sprachmodell bestätigt; wahrscheinlich = Speicher im Link oder "
+                     "in einer Fundstelle mit Planungsbezug; unsicher = kein Beleg, wird beim nächsten Lauf anhand des Dokuments "
+                     "nachgeprüft und ggf. entfernt. Spalte 'Fundstelle' zeigt den Textausschnitt."),
+        ("MaStR-Abgleich", "Treffer im Marktstammdatenregister (Stromspeicher in derselben Gemeinde, passende Leistung): zeigt, ob das "
+                           "Vorhaben schon gemeldet/in Betrieb ist. Leer = kein Abgleich gelaufen oder kein Treffer."),
         ("Datum", "Datum der Vorlage laut RIS, nicht zwingend das Sitzungsdatum."),
         ("Koordinaten", "WGS84 (Breitengrad/Längengrad), per Geocoding ermittelt. Genauigkeit 'Gemeinde' = Position des "
                         "Gemeindezentrums, NICHT der Standort der Anlage; 'Ortsteil/Gemarkung' = Position des Ortsteils. "
@@ -1165,6 +1226,14 @@ def sammle_quelle(http, q: Quelle, a, z: Zustand, geo, protokoll: list) -> None:
         protokoll.append((q.name, f"Fehler: {e} | {info}"[:300], 0))
 
 
+def lade_mastr_abgleich(daten: str) -> dict:
+    pfad = os.path.join(daten, "mastr_abgleich.json")
+    if os.path.exists(pfad):
+        with open(pfad, encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--quellen", default="quellen/alle.csv")
@@ -1192,7 +1261,7 @@ def main(argv=None) -> int:
 
     if a.nur_export:
         alle = [von_dict(d) for d in Zustand.alle_laender(a.daten)]
-        schreibe_excel(alle, quellen, a.out, [])
+        schreibe_excel(alle, quellen, a.out, [], lade_mastr_abgleich(a.daten))
         print(f"{len(alle)} Beschlüsse, {len({b.projekt_id for b in alle})} Projekte → {a.out}")
         return 0
 
@@ -1230,7 +1299,7 @@ def main(argv=None) -> int:
         print(f"{land}: {z.neu} neue, {len(beschluesse)} gesamt")
         alle += beschluesse
 
-    schreibe_excel(alle, quellen, a.out, protokoll)
+    schreibe_excel(alle, quellen, a.out, protokoll, lade_mastr_abgleich(a.daten))
     if a.json:
         with open(a.json, "w", encoding="utf-8") as f:
             json.dump([asdict(b) for b in alle], f, ensure_ascii=False, indent=2)
