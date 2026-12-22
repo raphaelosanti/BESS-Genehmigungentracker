@@ -73,6 +73,14 @@
 },
 "BESS-BB-0019": {
 "aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"BESS-BB-0020": {
+"aufstellung": false,
+"phase": "Satzung/rechtskräftig"
+},
+"BESS-BB-0021": {
+"aufstellung": false,
 "phase": "Unklar"
 },
 "BESS-BW-0001": {
@@ -107,10 +115,6 @@
 "aufstellung": false,
 "phase": "Bauantrag/Einvernehmen"
 },
-"BESS-BW-0009": {
-"aufstellung": true,
-"phase": "Frühphase"
-},
 "BESS-BW-0010": {
 "aufstellung": true,
 "phase": "Frühphase"
@@ -119,10 +123,6 @@
 "aufstellung": false,
 "phase": "Bauantrag/Einvernehmen"
 },
-"BESS-BW-0012": {
-"aufstellung": false,
-"phase": "Unklar"
-},
 "BESS-BW-0013": {
 "aufstellung": true,
 "phase": "Frühphase"
@@ -130,6 +130,162 @@
 "BESS-BW-0014": {
 "aufstellung": false,
 "phase": "Auslegung/Abwägung"
+},
+"BESS-BW-0015": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"BESS-BW-0016": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"BESS-BW-0017": {
+"aufstellung": false,
+"phase": "Bauantrag/Einvernehmen"
+},
+"BESS-BW-0018": {
+"aufstellung": false,
+"phase": "Bauantrag/Einvernehmen"
+},
+"BESS-BW-0019": {
+"aufstellung": false,
+"phase": "Frühphase"
+},
+"BESS-BW-0020": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0021": {
+"aufstellung": true,
+"phase": "Satzung/rechtskräftig"
+},
+"BESS-BW-0022": {
+"aufstellung": false,
+"phase": "Bauantrag/Einvernehmen"
+},
+"BESS-BW-0023": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0024": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0025": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"BESS-BW-0026": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"BESS-BW-0027": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0028": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0029": {
+"aufstellung": false,
+"phase": "Satzung/rechtskräftig"
+},
+"BESS-BW-0030": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"BESS-BW-0031": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0032": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0033": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0034": {
+"aufstellung": false,
+"phase": "Bauantrag/Einvernehmen"
+},
+"BESS-BW-0035": {
+"aufstellung": false,
+"phase": "Satzung/rechtskräftig"
+},
+"BESS-BW-0036": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0037": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"BESS-BW-0038": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0039": {
+"aufstellung": false,
+"phase": "Bauantrag/Einvernehmen"
+},
+"BESS-BW-0040": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0041": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0042": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"BESS-BW-0043": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"BESS-BW-0044": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0045": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
+"BESS-BW-0046": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"BESS-BW-0047": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"BESS-BW-0048": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0049": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0050": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"BESS-BW-0051": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"BESS-BW-0052": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0053": {
+"aufstellung": false,
+"phase": "Unklar"
 },
 "BESS-HE-0001": {
 "aufstellung": false,
@@ -170,10 +326,6 @@
 "BESS-HE-0010": {
 "aufstellung": false,
 "phase": "Auslegung/Abwägung"
-},
-"BESS-HE-0011": {
-"aufstellung": false,
-"phase": "Unklar"
 },
 "BESS-MV-0001": {
 "aufstellung": true,
@@ -263,6 +415,38 @@
 "aufstellung": true,
 "phase": "Frühphase"
 },
+"BESS-NI-0011": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-NI-0012": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-NI-0013": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-NI-0014": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"BESS-NI-0015": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-NI-0016": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"BESS-NI-0017": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-NI-0018": {
+"aufstellung": false,
+"phase": "Unklar"
+},
 "BESS-NW-0001": {
 "aufstellung": false,
 "phase": "Unklar"
@@ -299,15 +483,7 @@
 "aufstellung": true,
 "phase": "Frühphase"
 },
-"BESS-NW-0010": {
-"aufstellung": false,
-"phase": "Unklar"
-},
 "BESS-NW-0011": {
-"aufstellung": false,
-"phase": "Unklar"
-},
-"BESS-NW-0012": {
 "aufstellung": false,
 "phase": "Unklar"
 },
@@ -322,6 +498,26 @@
 "BESS-NW-0017": {
 "aufstellung": true,
 "phase": "Frühphase"
+},
+"BESS-NW-0018": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-NW-0019": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-NW-0020": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-NW-0021": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-NW-0022": {
+"aufstellung": false,
+"phase": "Unklar"
 },
 "BESS-RP-0001": {
 "aufstellung": false,
@@ -447,6 +643,14 @@
 "aufstellung": false,
 "phase": "Auslegung/Abwägung"
 },
+"BESS-RP-0033": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-RP-0034": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
 "BESS-SH-0001": {
 "aufstellung": false,
 "phase": "Unklar"
@@ -487,10 +691,6 @@
 "aufstellung": false,
 "phase": "Unklar"
 },
-"BESS-SH-0011": {
-"aufstellung": true,
-"phase": "Frühphase"
-},
 "BESS-SH-0013": {
 "aufstellung": true,
 "phase": "Frühphase"
@@ -506,6 +706,10 @@
 "BESS-SH-0016": {
 "aufstellung": true,
 "phase": "Frühphase"
+},
+"BESS-SH-0017": {
+"aufstellung": false,
+"phase": "Unklar"
 },
 "BESS-SN-0001": {
 "aufstellung": false,
@@ -532,7 +736,7 @@
 "phase": "Bauantrag/Einvernehmen"
 },
 "BESS-SN-0007": {
-"aufstellung": true,
+"aufstellung": false,
 "phase": "Frühphase"
 },
 "BESS-SN-0008": {
@@ -544,8 +748,8 @@
 "phase": "Bauantrag/Einvernehmen"
 },
 "BESS-SN-0010": {
-"aufstellung": true,
-"phase": "Frühphase"
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
 },
 "BESS-SN-0011": {
 "aufstellung": false,
@@ -554,10 +758,6 @@
 "BESS-SN-0012": {
 "aufstellung": true,
 "phase": "Frühphase"
-},
-"BESS-SN-0013": {
-"aufstellung": false,
-"phase": "Bauantrag/Einvernehmen"
 },
 "BESS-SN-0014": {
 "aufstellung": false,
@@ -574,10 +774,6 @@
 "BESS-SN-0017": {
 "aufstellung": true,
 "phase": "Frühphase"
-},
-"BESS-SN-0018": {
-"aufstellung": false,
-"phase": "Unklar"
 },
 "BESS-SN-0019": {
 "aufstellung": true,
@@ -607,6 +803,30 @@
 "aufstellung": false,
 "phase": "Bauantrag/Einvernehmen"
 },
+"BESS-SN-0026": {
+"aufstellung": false,
+"phase": "Bauantrag/Einvernehmen"
+},
+"BESS-SN-0027": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"BESS-SN-0028": {
+"aufstellung": false,
+"phase": "Bauantrag/Einvernehmen"
+},
+"BESS-SN-0029": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-SN-0030": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-SN-0031": {
+"aufstellung": false,
+"phase": "Unklar"
+},
 "BESS-ST-0001": {
 "aufstellung": true,
 "phase": "Frühphase"
@@ -624,12 +844,12 @@
 "phase": "Auslegung/Abwägung"
 },
 "BESS-ST-0005": {
-"aufstellung": true,
-"phase": "Frühphase"
+"aufstellung": false,
+"phase": "Satzung/rechtskräftig"
 },
 "BESS-ST-0006": {
 "aufstellung": false,
-"phase": "Unklar"
+"phase": "Auslegung/Abwägung"
 },
 "BESS-TH-0001": {
 "aufstellung": false,
@@ -672,8 +892,8 @@
 "phase": "Bauantrag/Einvernehmen"
 },
 "BESS-TH-0011": {
-"aufstellung": true,
-"phase": "Frühphase"
+"aufstellung": false,
+"phase": "Satzung/rechtskräftig"
 },
 "BESS-TH-0012": {
 "aufstellung": true,

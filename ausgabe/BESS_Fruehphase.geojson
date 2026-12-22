@@ -6,7 +6,7 @@
    "properties": {
     "Name": "Sondergebiet Großbatteriespeicher am Umspannwerk Metzdorf-Nord",
     "Project_ID": "BESS-BB-0007",
-    "Operator": "Harmony Energy\r\nGmbH",
+    "Operator": "Harmony Energy\nGmbH",
     "Element": "Battery Storage",
     "Type": "Netzanschluss Umspannwerk",
     "Status": "Abgelehnt",
@@ -257,7 +257,7 @@
     "Aufstellungsbeschluss_Date": "2026-10-01",
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": "kein Großspeicher (≥ 1 MW) im MaStR in dieser Gemeinde",
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2026-10-01",
@@ -295,7 +295,7 @@
     "Aufstellungsbeschluss_Date": "2025-02-20",
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "sicher",
     "MaStR": "kein Großspeicher (≥ 1 MW) im MaStR in dieser Gemeinde",
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2025-02-20",
@@ -333,7 +333,7 @@
     "Aufstellungsbeschluss_Date": "2026-05-01",
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "sicher",
     "MaStR": "kein Großspeicher (≥ 1 MW) im MaStR in dieser Gemeinde",
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2026-05-01",
@@ -362,44 +362,6 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "Solarpark Sommerhalde",
-    "Project_ID": "BESS-BW-0009",
-    "Operator": "Greenovative GmbH",
-    "Element": "Battery Storage",
-    "Type": "Co-Location PV",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2026-06-15",
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": "kein Großspeicher (≥ 1 MW) im MaStR in dieser Gemeinde",
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2026-06-15",
-    "First_Decision_Date": "2026-06-15",
-    "Municipality": "Eggingen",
-    "District": "Waldshut",
-    "State": "Baden-Württemberg",
-    "Area_ha": 9.6,
-    "Power_MW": 9.1,
-    "Capacity_MWh": null,
-    "Added Capacity": "9.1 MVA",
-    "Location_Accuracy": "Gemeinde",
-    "Source_Links": [
-     "https://eggingen.de/wp-content/uploads/2026/06/Aus-der-Gemeinderatsitzung-am-15.06.2025.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     8.396388888,
-     47.696944444
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "Name": "Privilegierung",
     "Project_ID": "BESS-BW-0010",
     "Operator": "N/A",
@@ -410,7 +372,7 @@
     "Aufstellungsbeschluss_Date": "2026-07-13",
     "Phase": "Frühphase",
     "Privileged_35_BauGB": true,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": "kein Großspeicher (≥ 1 MW) im MaStR in dieser Gemeinde",
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2026-07-13",
@@ -448,7 +410,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "sicher",
     "MaStR": "kein Großspeicher (≥ 1 MW) im MaStR in dieser Gemeinde",
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": null,
@@ -471,6 +433,349 @@
     "coordinates": [
      9.79809,
      48.79947
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "SOLARPARK  OBERBRÄND",
+    "Project_ID": "BESS-BW-0016",
+    "Operator": "Fa. E3 Energie GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-11-26",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-11-26",
+    "First_Decision_Date": "2025-11-26",
+    "Municipality": "Eisenbach (Hochschwarzwald)",
+    "District": "Breisgau-Hochschwarzwald",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.eisenbach.de/pb/site/Eisenbach_2018/get/params_E681860858/5070520/10%20Text%20Solarpark%20Oberbr%C3%A4nd%20f%C3%BCr%203te%20Offenlage%202025-11-26.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.29167,
+     47.94922
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Bolzensteig West",
+    "Project_ID": "BESS-BW-0021",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Hüttlingen",
+    "District": "Ostalbkreis",
+    "State": "Baden-Württemberg",
+    "Area_ha": 18.1,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.huettlingen.de/fileadmin/Dateien/Cross7/Startseite/Gemeinde_%26_Burger/Aktuelles/Amtsblatt/2026/Huettlingen_40gg.pdf",
+     "http://www.huettlingen.de/fileadmin/Dateien/Cross7/Startseite/Gemeinde_%26_Burger/Aktuelles/Amtsblatt/2026/Huettlingen_27g.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.100555555,
+     48.892777777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Flaketbuck",
+    "Project_ID": "BESS-BW-0025",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2023-08-28",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2023-08-28",
+    "First_Decision_Date": "2023-08-28",
+    "Municipality": "Wutöschingen",
+    "District": "Waldshut",
+    "State": "Baden-Württemberg",
+    "Area_ha": 13.0,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.wutoeschingen.de/fileadmin/user_upload/Aktuelles/Amtsblatt/NR-42-KW43-2026_Inserate_und_Textteil.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.368888888,
+     47.663611111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Freiﬂ ächen-PV-Anlage Hasenhaus",
+    "Project_ID": "BESS-BW-0026",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-02-20",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-02-20",
+    "First_Decision_Date": "2025-02-20",
+    "Municipality": "Wilhelmsdorf",
+    "District": "Ravensburg",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.gemeinde-wilhelmsdorf.de/fileadmin/Gemeinde/Dateien/01_Mitteilungsblatt/2026/51_Wilhelmsdorfer_Mitteilungsblatt_vom_17.12.2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.4275,
+     47.865
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "See-\näcker",
+    "Project_ID": "BESS-BW-0043",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-11-12",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-11-12",
+    "First_Decision_Date": "2026-11-12",
+    "Municipality": "Neuenstein",
+    "District": "Gemeindeverwaltungsverband Hohenloher Ebene",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.neuenstein.de/fileadmin/Content/Stadt_Neuenstein/Dateien/Stadtblatt/2026/amtsblatt-neuenstein_2026-47.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.583333333,
+     49.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Großbatteriespeicher \nReturn",
+    "Project_ID": "BESS-BW-0046",
+    "Operator": "Return J&P GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-12-04",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-12-04",
+    "First_Decision_Date": "2026-12-04",
+    "Municipality": "Laichingen",
+    "District": "Alb-Donau-Kreis",
+    "State": "Baden-Württemberg",
+    "Area_ha": 11.33,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.nellingen.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Politik/Mitteilungsblatt/Archiv/49_Nellingen_2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.686111111,
+     48.489722222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "aktuell",
+    "Project_ID": "BESS-BW-0047",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-12-18",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-12-18",
+    "First_Decision_Date": "2026-12-18",
+    "Municipality": "Laufenburg",
+    "District": "Waldshut",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.laufenburg.de/fileadmin/Dateien/Amtsblatt_2026/165_2026_0051.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.064722222,
+     47.565555555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "hinter dem \nKonzept stehen",
+    "Project_ID": "BESS-BW-0050",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Heilbronn",
+    "District": "Regierungsbezirk Stuttgart",
+    "State": "Baden-Württemberg",
+    "Area_ha": 35.0,
+    "Power_MW": 40.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "40 MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.heilbronn.de/fileadmin/daten/stadtheilbronn/formulare/rathaus/aktuelles/stadtzeitung/2025/Heilbronner-Stadtzeitung-2525.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.217953,
+     49.140428
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Hinter den Gärten",
+    "Project_ID": "BESS-BW-0051",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Nellingen",
+    "District": "Alb-Donau-Kreis",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.nellingen.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Politik/Mitteilungsblatt/Archiv/47_Nellingen_2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.791388888,
+     48.541944444
     ]
    }
   },
@@ -1372,6 +1677,84 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Batteriespeicher und Umspannwerk Volkfien",
+    "Project_ID": "BESS-NI-0014",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-09-08",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-09-08",
+    "First_Decision_Date": "2025-09-08",
+    "Municipality": "Jameln",
+    "District": "Lüchow-Dannenberg",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=25675&voselect=15148",
+     "https://ratsinfo.elbtalaue.de/buergerinfo/getfile.asp?id=264421&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.078611111,
+     53.042222222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Erweiterung Umspannwerk und Batteriespeicher Lüggau",
+    "Project_ID": "BESS-NI-0016",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-05-06",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-05-06",
+    "First_Decision_Date": "2026-05-06",
+    "Municipality": "Dannenberg (Elbe)",
+    "District": "Lüchow-Dannenberg",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://ratsinfo.elbtalaue.de/buergerinfo/vo0050.asp?__kvonr=26081",
+     "https://ratsinfo.elbtalaue.de/buergerinfo/getfile.asp?id=273039&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.06623,
+     53.08394
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "Auf dem Schilde III",
     "Project_ID": "BESS-NW-0009",
     "Operator": "N/A",
@@ -1487,6 +1870,45 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Gewebegebiet Nördl. der B 420 – 1. Änderung & Neufassung",
+    "Project_ID": "BESS-RP-0034",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Alsenz",
+    "District": "Donnersbergkreis",
+    "State": "Rheinland-Pfalz",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/textteil-textliche-festsetzungen-begruendung.pdf?cid=191d",
+     "https://www.xn--nordpflzerland-bib.de/rathaus/oeffentliche-bekanntmachungen/ortsgemeinde-alsenz/umweltbericht-mit-integriertem-fachbeitrag-naturschutz.pdf?cid=191j"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.813888888,
+     49.730833333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "Erweiterung Solar-\npark Stietz mit Batteriespeicher",
     "Project_ID": "BESS-SH-0006",
     "Operator": "HanseWerk AG",
@@ -1565,44 +1987,6 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "Solarpark IV Loftlund-Ost",
-    "Project_ID": "BESS-SH-0011",
-    "Operator": "BeBa Windenergie GmbH & Co. KG",
-    "Element": "Battery Storage",
-    "Type": "Netzanschluss Umspannwerk",
-    "Status": "Ruhend",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2025-03-28",
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": "1 Großspeicher in der Gemeinde im MaStR (Leistung des Vorhabens unbekannt): SEE975589067112, 20 MW, in Betrieb, 2026-05-13",
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2025-03-28",
-    "First_Decision_Date": "2025-03-28",
-    "Municipality": "Großenwiehe",
-    "District": "Kreis Schleswig-Flensburg",
-    "State": "Schleswig-Holstein",
-    "Area_ha": null,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Ortsteil/Gemarkung",
-    "Source_Links": [
-     "https://www.amt-schafflund.de/fileadmin/content/pdf/Mitteilungsblatt/2025/2025_Gesamtuebersicht.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     9.21623,
-     54.67913
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "Name": "Sondergebiet sowie \nBeschleunigungsgebiet für Windenergie- und Batteriespeicheranlagen",
     "Project_ID": "BESS-SH-0013",
     "Operator": "N/A",
@@ -1651,7 +2035,7 @@
     "Aufstellungsbeschluss_Date": "2026-04-13",
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": "kein Großspeicher (≥ 1 MW) im MaStR in dieser Gemeinde",
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2026-04-13",
@@ -1750,82 +2134,6 @@
     "coordinates": [
      12.77722,
      50.63379
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "Name": "Energiepark Altliebel / Modergraben im ehemaligen Tagebau \nReichwalde",
-    "Project_ID": "BESS-SN-0007",
-    "Operator": "LEAG Renewables GmbH",
-    "Element": "Battery Storage",
-    "Type": "Co-Location PV",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2025-09-29",
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": "kein Großspeicher (≥ 1 MW) im MaStR in dieser Gemeinde",
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2025-09-29",
-    "First_Decision_Date": "2025-09-29",
-    "Municipality": "Rietschen",
-    "District": "Görlitz",
-    "State": "Sachsen",
-    "Area_ha": 185.3,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
-    "Source_Links": [
-     "https://www.rietschen-online.de/images/Aktuelles/Bekanntmachung_Energiepark%20Vorentwurf%20vom%2004-06-2026_PDF.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     14.78333,
-     51.4
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "Name": "Umwelt",
-    "Project_ID": "BESS-SN-0010",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "Co-Location PV",
-    "Status": "Ruhend",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2025-03-04",
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": "kein Großspeicher (≥ 1 MW) im MaStR in dieser Gemeinde",
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2025-03-04",
-    "First_Decision_Date": "2025-03-04",
-    "Municipality": "Kitzscher",
-    "District": "Leipzig",
-    "State": "Sachsen",
-    "Area_ha": 33.5,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Ortsteil/Gemarkung",
-    "Source_Links": [
-     "https://kitzscher.de/upload/download/2026/ausgaben/kiz-09-2026-oa.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     12.53783,
-     51.15213
     ]
    }
   },
@@ -1940,6 +2248,44 @@
     "coordinates": [
      14.56667,
      51.56667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Gewerbegebiet \nSüd-Ost",
+    "Project_ID": "BESS-SN-0027",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bad Düben",
+    "District": "Nordsachsen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2026/Amtsblatt_Nr._22_vom_19.11.2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.585277777,
+     51.591944444
     ]
    }
   },
@@ -2065,44 +2411,6 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "Am Westerbach",
-    "Project_ID": "BESS-ST-0005",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "Co-Location PV",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2026-08-04",
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": "kein Großspeicher (≥ 1 MW) im MaStR in dieser Gemeinde",
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2026-08-04",
-    "First_Decision_Date": "2026-08-04",
-    "Municipality": "Allstedt",
-    "District": "Mansfeld-Südharz",
-    "State": "Sachsen-Anhalt",
-    "Area_ha": null,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Ortsteil/Gemarkung",
-    "Source_Links": [
-     "https://allstedt.de/bekanntmachungen/index.php?modus=drucken"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     11.39803,
-     51.45414
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "Name": "Solarpark mit Energiespeicher Liebau",
     "Project_ID": "BESS-TH-0004",
     "Operator": "Vorhabenträger, Aracari Solar GmbH",
@@ -2189,7 +2497,7 @@
     "Aufstellungsbeschluss_Date": "2026-03-26",
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": "kein Großspeicher (≥ 1 MW) im MaStR in dieser Gemeinde",
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2026-03-26",
@@ -2211,44 +2519,6 @@
     "coordinates": [
      10.7,
      51.43333
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "Name": "Eichsfelder Kessel",
-    "Project_ID": "BESS-TH-0011",
-    "Operator": "ILOS Projects GmbH",
-    "Element": "Battery Storage",
-    "Type": "Netzanschluss Umspannwerk",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2026-07-23",
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": "kein Großspeicher (≥ 1 MW) im MaStR in dieser Gemeinde",
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2026-07-23",
-    "First_Decision_Date": "2026-07-23",
-    "Municipality": "Bleicherode",
-    "District": "Nordhausen",
-    "State": "Thüringen",
-    "Area_ha": null,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Ortsteil/Gemarkung",
-    "Source_Links": [
-     "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2026/bleicheroederecho_09-2026.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     10.57202,
-     51.44026
     ]
    }
   },
