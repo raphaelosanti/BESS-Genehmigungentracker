@@ -477,45 +477,6 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "Bolzensteig West",
-    "Project_ID": "BESS-BW-0021",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "Co-Location PV",
-    "Status": "Genehmigt",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": null,
-    "Phase": "Satzung/rechtskräftig",
-    "Privileged_35_BauGB": false,
-    "Evidence": "wahrscheinlich",
-    "MaStR": null,
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": null,
-    "First_Decision_Date": null,
-    "Municipality": "Hüttlingen",
-    "District": "Ostalbkreis",
-    "State": "Baden-Württemberg",
-    "Area_ha": 18.1,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
-    "Source_Links": [
-     "http://www.huettlingen.de/fileadmin/Dateien/Cross7/Startseite/Gemeinde_%26_Burger/Aktuelles/Amtsblatt/2026/Huettlingen_40gg.pdf",
-     "http://www.huettlingen.de/fileadmin/Dateien/Cross7/Startseite/Gemeinde_%26_Burger/Aktuelles/Amtsblatt/2026/Huettlingen_27g.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     10.100555555,
-     48.892777777
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "Name": "Flaketbuck",
     "Project_ID": "BESS-BW-0025",
     "Operator": "N/A",
@@ -564,7 +525,7 @@
     "Aufstellungsbeschluss_Date": "2025-02-20",
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2025-02-20",
@@ -678,7 +639,7 @@
     "Aufstellungsbeschluss_Date": "2026-12-18",
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2026-12-18",
@@ -716,7 +677,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": null,

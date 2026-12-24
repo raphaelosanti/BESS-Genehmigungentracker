@@ -757,11 +757,11 @@
     "Status": "In Planung",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
+    "Phase": "Auslegung/Abwägung",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
-    "Last_Decision": "Unklar",
+    "Last_Decision": "Abwägungsbeschluss",
     "Last_Decision_Date": null,
     "First_Decision_Date": null,
     "Municipality": "Uckerland",
@@ -781,6 +781,44 @@
     "coordinates": [
      13.803388888,
      53.450055555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BB-0023",
+    "Project_ID": "BESS-BB-0023",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Lübben",
+    "District": "Dahme-Spreewald",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2023/2023-08-amtsblatt.pdf?cid=ydg"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.9,
+     51.95
     ]
    }
   },
@@ -1442,32 +1480,31 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "Bolzensteig West",
+    "Name": "Bolzensteig Ost",
     "Project_ID": "BESS-BW-0021",
     "Operator": "N/A",
     "Element": "Battery Storage",
     "Type": "Co-Location PV",
     "Status": "Genehmigt",
-    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Satzung/rechtskräftig",
     "Privileged_35_BauGB": false,
     "Evidence": "wahrscheinlich",
     "MaStR": null,
-    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision": "Inkrafttreten/Bekanntmachung",
     "Last_Decision_Date": null,
     "First_Decision_Date": null,
     "Municipality": "Hüttlingen",
     "District": "Ostalbkreis",
     "State": "Baden-Württemberg",
-    "Area_ha": 18.1,
+    "Area_ha": 11.1,
     "Power_MW": null,
     "Capacity_MWh": null,
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
-     "http://www.huettlingen.de/fileadmin/Dateien/Cross7/Startseite/Gemeinde_%26_Burger/Aktuelles/Amtsblatt/2026/Huettlingen_40gg.pdf",
-     "http://www.huettlingen.de/fileadmin/Dateien/Cross7/Startseite/Gemeinde_%26_Burger/Aktuelles/Amtsblatt/2026/Huettlingen_27g.pdf"
+     "http://www.huettlingen.de/fileadmin/Dateien/Cross7/Startseite/Gemeinde_%26_Burger/Aktuelles/Amtsblatt/2026/Huettlingen_40gg.pdf"
     ]
    },
    "geometry": {
@@ -1565,11 +1602,11 @@
     "Status": "In Planung",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
+    "Phase": "Auslegung/Abwägung",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "sicher",
     "MaStR": null,
-    "Last_Decision": "Unklar",
+    "Last_Decision": "Abwägungsbeschluss",
     "Last_Decision_Date": "2026-08-26",
     "First_Decision_Date": "2026-08-26",
     "Municipality": "Wehr",
@@ -1643,7 +1680,7 @@
     "Aufstellungsbeschluss_Date": "2025-02-20",
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2025-02-20",
@@ -1681,7 +1718,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": "2025-02-27",
@@ -1795,7 +1832,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Auslegung/Abwägung",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
     "Last_Decision_Date": "2026-01-30",
@@ -1833,7 +1870,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": "2026-03-01",
@@ -1861,25 +1898,25 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "BESS-BW-0032",
+    "Name": "Volksbund \nDeutsche Kriegsgräberfürsorge e.V.",
     "Project_ID": "BESS-BW-0032",
-    "Operator": "N/A",
+    "Operator": "Primo-Verlag Anton Stähle GmbH & Co. KG",
     "Element": "Battery Storage",
     "Type": "N/A",
     "Status": "In Planung",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
+    "Phase": "Auslegung/Abwägung",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
-    "Last_Decision": "Unklar",
+    "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
     "Last_Decision_Date": "2026-03-03",
     "First_Decision_Date": "2026-03-03",
     "Municipality": "Stühlingen",
     "District": "Waldshut",
     "State": "Baden-Württemberg",
-    "Area_ha": null,
+    "Area_ha": 1.6,
     "Power_MW": null,
     "Capacity_MWh": null,
     "Added Capacity": "N/A MVA",
@@ -1909,7 +1946,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": "2026-03-17",
@@ -1947,7 +1984,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Bauantrag/Einvernehmen",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Bauantrag/Einvernehmen",
     "Last_Decision_Date": "2026-05-18",
@@ -2056,14 +2093,14 @@
     "Operator": "N/A",
     "Element": "Battery Storage",
     "Type": "N/A",
-    "Status": "In Planung",
+    "Status": "Genehmigt",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Auslegung/Abwägung",
+    "Phase": "Satzung/rechtskräftig",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
-    "Last_Decision": "Abwägungsbeschluss",
+    "Last_Decision": "Satzungsbeschluss",
     "Last_Decision_Date": "2026-07-24",
     "First_Decision_Date": "2026-07-24",
     "Municipality": "Wört",
@@ -2175,7 +2212,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": "2026-09-30",
@@ -2197,44 +2234,6 @@
     "coordinates": [
      7.849166666,
      48.064166666
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "Name": "BESS-BW-0041",
-    "Project_ID": "BESS-BW-0041",
-    "Operator": "2026 Riegel\nAbt. Leichtathletik Lauf\nSpitzmüller AG",
-    "Element": "Battery Storage",
-    "Type": "N/A",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": false,
-    "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": null,
-    "Last_Decision": "Unklar",
-    "Last_Decision_Date": "2026-10-13",
-    "First_Decision_Date": "2026-10-13",
-    "Municipality": "Riegel am Kaiserstuhl",
-    "District": "Gemeindeverwaltungsverband Nördlicher Kaiserstuhl",
-    "State": "Baden-Württemberg",
-    "Area_ha": null,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
-    "Source_Links": [
-     "https://www.gemeinde-riegel.de/ceasy/resource/2787?download=1"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     7.75,
-     48.150555555
     ]
    }
   },
@@ -2311,44 +2310,6 @@
     "coordinates": [
      9.583333333,
      49.2
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "Name": "BESS-BW-0044",
-    "Project_ID": "BESS-BW-0044",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "N/A",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": false,
-    "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": null,
-    "Last_Decision": "Unklar",
-    "Last_Decision_Date": "2026-11-26",
-    "First_Decision_Date": "2026-11-26",
-    "Municipality": "Neenstetten",
-    "District": "Alb-Donau-Kreis",
-    "State": "Baden-Württemberg",
-    "Area_ha": null,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
-    "Source_Links": [
-     "https://www.neenstetten.info/resources/02%20Datenobjekte/E-B%C3%BCrgerservice/alb_bis_lone_49.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     10.019166666,
-     48.547222222
     ]
    }
   },
@@ -2441,7 +2402,7 @@
     "Aufstellungsbeschluss_Date": "2026-12-18",
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2026-12-18",
@@ -2507,25 +2468,25 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "BESS-BW-0049",
+    "Name": "Wirtschaftswoche",
     "Project_ID": "BESS-BW-0049",
-    "Operator": "N/A",
+    "Operator": "Lidl \nDienstleistung GmbH & Co. KG",
     "Element": "Battery Storage",
     "Type": "N/A",
-    "Status": "In Planung",
+    "Status": "Genehmigt",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
+    "Phase": "Satzung/rechtskräftig",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
-    "Last_Decision": "Unklar",
+    "Last_Decision": "Satzungsbeschluss",
     "Last_Decision_Date": null,
     "First_Decision_Date": null,
     "Municipality": "Heilbronn",
     "District": "Regierungsbezirk Stuttgart",
     "State": "Baden-Württemberg",
-    "Area_ha": null,
+    "Area_ha": 2.2,
     "Power_MW": null,
     "Capacity_MWh": null,
     "Added Capacity": "N/A MVA",
@@ -2555,7 +2516,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": null,
@@ -2691,6 +2652,82 @@
     "coordinates": [
      9.0,
      49.066666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BW-0054",
+    "Project_ID": "BESS-BW-0054",
+    "Operator": "27 MW.\nDie Alfred Schuon GmbH",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Horb am Neckar",
+    "District": "Freudenstadt",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": 27.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "27 MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.horb.de/mitteilung/Markterkundungsverfahren-Windenergie-abgeschlossen-die-Projektentwickler-sind-ausgewaehlt-article9075"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.691111111,
+     48.445
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BW-0055",
+    "Project_ID": "BESS-BW-0055",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Rot an der Rot",
+    "District": "Gemeindeverwaltungsverband Rot-Tannheim",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": 10.32,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.rot.de/site/Rot-an-der-Rot/get/documents_E-1664039435/rot/Mediathek_Rot/Gemeinde/Aktuelles/Mitteilungsblatt/2026/ROT_KW31%20vom%2030.07.2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.031388888,
+     48.013888888
     ]
    }
   },
@@ -3081,6 +3118,120 @@
     "coordinates": [
      9.60578,
      51.06419
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Planung, Bau und Betrieb von Anlagen zur Versickerung von Nie-\nderschlagswasser",
+    "Project_ID": "BESS-HE-0011",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": "kein Großspeicher (≥ 1 MW) im MaStR in dieser Gemeinde",
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bensheim",
+    "District": null,
+    "State": "Hessen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://bensheim.de/wp-content/uploads/2026/11/BF21_BPlan_Stellungnahmen-ToeBs-Anonymisiert.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.622777777,
+     49.681111111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark Eltmannsee",
+    "Project_ID": "BESS-HE-0012",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": true,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Waldkappel",
+    "District": null,
+    "State": "Hessen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.waldkappel.de/wirtschaft-wohnen/wohnen-bauen/bebauungsplaene/im-verfahren/nr-45-solarpark-eltmannsee/waldkappel-bauleitplanung-solarpark-eltmannsee-begruendung-vorentwurf.pdf?cid=io4"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.82949,
+     51.09537
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-HE-0013",
+    "Project_ID": "BESS-HE-0013",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bad Soden am Taunus",
+    "District": "Main-Taunus-Kreis",
+    "State": "Hessen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.bad-soden.de/pdfs/newsletter/newsletter-2025/bad-soden-am-taunus-aktuell-vom-24.-oktober-2025.pdf?cid=x0x"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.499722222,
+     50.142430555
     ]
    }
   },
@@ -3510,44 +3661,6 @@
     "coordinates": [
      11.783333333,
      54.066666666
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "Name": "BESS-MV-0013",
-    "Project_ID": "BESS-MV-0013",
-    "Operator": "IN JEDEM PREISSORTIMENT\nNUTZEN SIE UNSEREN SE",
-    "Element": "Battery Storage",
-    "Type": "N/A",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": false,
-    "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
-    "Privileged_35_BauGB": false,
-    "Evidence": "wahrscheinlich",
-    "MaStR": null,
-    "Last_Decision": "Unklar",
-    "Last_Decision_Date": null,
-    "First_Decision_Date": null,
-    "Municipality": "Ueckermünde",
-    "District": null,
-    "State": "Mecklenburg-Vorpommern",
-    "Area_ha": null,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
-    "Source_Links": [
-     "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/aktuelles/amtsblatt/2023/Ausgabe-12-2023.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     14.033333333,
-     53.733333333
     ]
    }
   },
@@ -4249,6 +4362,44 @@
     "coordinates": [
      9.466666666,
      52.783055555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-NI-0021",
+    "Project_ID": "BESS-NI-0021",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Cremlingen",
+    "District": "Wolfenbüttel",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.cremlingen.de/files/Rundschau2021/2021_Rundschau_9.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.654166666,
+     52.248888888
     ]
    }
   },
@@ -4963,15 +5114,15 @@
     "Status": "In Planung",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
+    "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
     "Evidence": "unsicher",
     "MaStR": null,
-    "Last_Decision": "Unklar",
-    "Last_Decision_Date": "2026-12-22",
-    "First_Decision_Date": "2026-12-22",
-    "Municipality": "Dorsten",
-    "District": "Kreis Recklinghausen",
+    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision_Date": "2026-12-18",
+    "First_Decision_Date": "2026-12-18",
+    "Municipality": "Stadtlohn",
+    "District": "Kreis Borken",
     "State": "Nordrhein-Westfalen",
     "Area_ha": null,
     "Power_MW": null,
@@ -4979,14 +5130,52 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
-     "https://www.dorsten.de/_Resources/Persistent/e/1/5/8/e1582e1d5c46303783030e702255c1562d87f76e/Amtsblatt%2040_2026.pdf"
+     "https://www.stadtlohn.de/downloads/datei/NjU0YmFlZjM0ZWRlOTRlOEVkMk9YS0E2UE9YVkk3UEgrQVVTdTg2MWhyODk2WjNQRk1zQ0dVcmNBOEdkRXVTZDZXaEpJRjk3eFBBRm02NUpISzJtQnhRalR6clVmV05iTFBudFFRZ2JKNXJ5YU5kMWloYVNRQy9xcksrNTVTMk5NQkY4MUtvc3RtekNIZVU4"
     ]
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     6.964166666,
-     51.66
+     6.915,
+     51.9925
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Wanne-Eickel Hauptbahnhof und Umgebung",
+    "Project_ID": "BESS-NW-0024",
+    "Operator": "Oberbürgermeisters \nNichtöffentlicher Teil \n1. Stadtwerke Herne AG",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Herne",
+    "District": "Regierungsbezirk Arnsberg",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.herne.de/PDF/Amtsblatt/amtsblatt_44_2025_bf_ua.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.21897,
+     51.54258
     ]
    }
   },
@@ -6250,7 +6439,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": "2029-12-31",
@@ -7929,6 +8118,82 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Photovoltaikanlage Doberschütz Süd II",
+    "Project_ID": "BESS-SN-0035",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Inkrafttreten/Bekanntmachung",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Doberschütz",
+    "District": "Nordsachsen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.doberschuetz.eu/dob/buergerservice/aktuelle-Bauleitplanverfahren/B-Plan-PV-Doberschuetz-Sued-II/Entwurf-19.11.2026/Begruendung-Entwurf-B-Plan-Doberschuetz_Sued_II_08102026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.72217,
+     51.46524
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Agri-PV Am Hang",
+    "Project_ID": "BESS-SN-0036",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Jahnsdorf/Erzgeb.",
+    "District": "Erzgebirgskreis",
+    "State": "Sachsen",
+    "Area_ha": 2.53,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.jahnsdorf-erzgeb.de/fileadmin/user_upload/01-02__Begruendung_Agri_PV_Jahnsdorf_05.04..pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.854444444,
+     50.745555555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "Weida-Land Sondergebiet Batteriespeicher in Schraplau",
     "Project_ID": "BESS-ST-0001",
     "Operator": "N/A",
@@ -8574,6 +8839,44 @@
     "coordinates": [
      11.2444253,
      51.187812
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Eichsfelder Kessel Nachrichten",
+    "Project_ID": "BESS-TH-0015",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-12-28",
+    "First_Decision_Date": "2026-12-28",
+    "Municipality": "Niederorschel",
+    "District": "Eichsfeld",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.gemeinde-niederorschel.de/_files/ugd/7f77f1_cc0183553fbf4c188e3c22f6a21dcc14.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.42372,
+     51.37222
     ]
    }
   }
