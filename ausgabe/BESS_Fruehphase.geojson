@@ -743,6 +743,44 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Westlich der Frankeneich-\nstraße",
+    "Project_ID": "BESS-BW-0062",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Hüttlingen",
+    "District": "Ostalbkreis",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.huettlingen.de/fileadmin/Dateien/Cross7/Startseite/Gemeinde_%26_Burger/Aktuelles/Amtsblatt/2026/Huettlingen_5g.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.100555555,
+     48.892777777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "Batteriespeicher Auf dem \nRußland",
     "Project_ID": "BESS-HE-0004",
     "Operator": "N/A",

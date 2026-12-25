@@ -295,6 +295,46 @@
 "aufstellung": false,
 "phase": "Unklar"
 },
+"BESS-BW-0056": {
+"aufstellung": false,
+"phase": "Bauantrag/Einvernehmen"
+},
+"BESS-BW-0057": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0058": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0059": {
+"aufstellung": false,
+"phase": "Satzung/rechtskräftig"
+},
+"BESS-BW-0060": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0061": {
+"aufstellung": false,
+"phase": "Bauantrag/Einvernehmen"
+},
+"BESS-BW-0062": {
+"aufstellung": true,
+"phase": "Frühphase"
+},
+"BESS-BW-0063": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0064": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-BW-0065": {
+"aufstellung": false,
+"phase": "Unklar"
+},
 "BESS-HE-0001": {
 "aufstellung": false,
 "phase": "Unklar"
@@ -344,6 +384,18 @@
 "phase": "Unklar"
 },
 "BESS-HE-0013": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-HE-0014": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-HE-0015": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-HE-0016": {
 "aufstellung": false,
 "phase": "Unklar"
 },
@@ -475,6 +527,10 @@
 "aufstellung": false,
 "phase": "Unklar"
 },
+"BESS-NI-0022": {
+"aufstellung": false,
+"phase": "Unklar"
+},
 "BESS-NW-0001": {
 "aufstellung": false,
 "phase": "Unklar"
@@ -552,6 +608,10 @@
 "phase": "Frühphase"
 },
 "BESS-NW-0024": {
+"aufstellung": false,
+"phase": "Satzung/rechtskräftig"
+},
+"BESS-NW-0025": {
 "aufstellung": false,
 "phase": "Unklar"
 },
@@ -688,6 +748,10 @@
 "phase": "Frühphase"
 },
 "BESS-RP-0035": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-RP-0036": {
 "aufstellung": false,
 "phase": "Unklar"
 },
@@ -881,6 +945,10 @@
 },
 "BESS-SN-0036": {
 "aufstellung": false,
+"phase": "Bauantrag/Einvernehmen"
+},
+"BESS-SN-0037": {
+"aufstellung": false,
 "phase": "Unklar"
 },
 "BESS-ST-0001": {
@@ -966,5 +1034,13 @@
 "BESS-TH-0015": {
 "aufstellung": false,
 "phase": "Bauantrag/Einvernehmen"
+},
+"BESS-TH-0016": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-TH-0017": {
+"aufstellung": false,
+"phase": "Unklar"
 }
 }

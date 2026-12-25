@@ -797,7 +797,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
@@ -1444,7 +1444,7 @@
    "properties": {
     "Name": "Nördlich des Kammerwegs",
     "Project_ID": "BESS-BW-0020",
-    "Operator": "N/A",
+    "Operator": "Planungsgesellschaft \nmbH",
     "Element": "Battery Storage",
     "Type": "N/A",
     "Status": "In Planung",
@@ -1456,7 +1456,7 @@
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": "2026-12-16",
-    "First_Decision_Date": "2026-12-16",
+    "First_Decision_Date": "2026-12-15",
     "Municipality": "Gerstetten",
     "District": "Heidenheim",
     "State": "Baden-Württemberg",
@@ -1466,6 +1466,7 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
+     "https://www.gerstetten.de/ceasy/resource/4937?download=1",
      "https://www.gerstetten.de/ceasy/resource/4930?download=1"
     ]
    },
@@ -2668,7 +2669,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
@@ -2706,7 +2707,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
@@ -2728,6 +2729,386 @@
     "coordinates": [
      10.031388888,
      48.013888888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Neckartal",
+    "Project_ID": "BESS-BW-0056",
+    "Operator": "Friedrich Müller Omnibusunternehmen GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2027-01-01",
+    "First_Decision_Date": "2027-01-01",
+    "Municipality": "Hessigheim",
+    "District": "Gemeindeverwaltungsverband Besigheim",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.hessigheim.de/tools/downloads/?aktuelles=367"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.188055555,
+     48.995277777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Münchingen Ortskern II",
+    "Project_ID": "BESS-BW-0057",
+    "Operator": "MC-Elektrotechnik GmbH",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2030-04-30",
+    "First_Decision_Date": "2030-04-30",
+    "Municipality": "Korntal-Münchingen",
+    "District": "Ludwigsburg",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.korntal-muenchingen.de/ceasy/resource/?id=8963&download=1"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.121388888,
+     48.830555555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BW-0058",
+    "Project_ID": "BESS-BW-0058",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Kressbronn am Bodensee",
+    "District": "Bodenseekreis",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.kressbronn.de/fileadmin/benutzerdaten/kressbronn-de/Bilder_und_PDF/1._Aktuelles/See-Post/2026/KW_31_32_Seepost_30.07.2026.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.6,
+     47.595833333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "neuen Schulküche",
+    "Project_ID": "BESS-BW-0059",
+    "Operator": "Stadtwerke Waldkirch GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Inkrafttreten/Bekanntmachung",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Waldkirch",
+    "District": "Emmendingen",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.stadt-waldkirch.de/site/Waldkirch/get/params_E886215426/3699722/10.12.2026_Amtsblatt_Stadt_Waldkirch.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.960833333,
+     48.093888888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BW-0060",
+    "Project_ID": "BESS-BW-0060",
+    "Operator": "Sieber Consult \nGmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Ravensburg",
+    "District": "Ravensburg",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.aichstetten.de/Amtsblatt.html?file=files/aichstetten/Downloads/Amtsblatt/2026/Amtsblatt%20Aktuell%20-%20Ausgabe%202026-16.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.611388888,
+     47.783055555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Bauturbo",
+    "Project_ID": "BESS-BW-0061",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Grünkraut",
+    "District": "Gemeindeverwaltungsverband Gullen",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.gruenkraut.de/site/Gruenkraut/get/documents_E-551898496/gruenkraut/Gruenkraut_Dateien/Amtsblatt/Amtsbl%C3%A4tter%202026/Amtsblatt%20KW%2022.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.653888888,
+     47.743055555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Westlich der Frankeneich-\nstraße",
+    "Project_ID": "BESS-BW-0062",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Hüttlingen",
+    "District": "Ostalbkreis",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.huettlingen.de/fileadmin/Dateien/Cross7/Startseite/Gemeinde_%26_Burger/Aktuelles/Amtsblatt/2026/Huettlingen_5g.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.100555555,
+     48.892777777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Ortsmitte Großingersheim",
+    "Project_ID": "BESS-BW-0063",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Ingersheim",
+    "District": "Ludwigsburg",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.ingersheim.de/resources/ecics_2192.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.181944444,
+     48.961111111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Die Mosbruggers. Eine \nKünstlerfamilie am Bodensee",
+    "Project_ID": "BESS-BW-0064",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Konstanz",
+    "District": "Bezirksamt Konstanz",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.konstanz.de/site/Konstanz/get/documents_E-1289048549/konstanz/Dateien/Service/Amtsblatt/2026/Amtsblatt_Ausgabe_16_vom%208_August_2026_barrierefrei.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.175277777,
+     47.663333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Ge-\nmeinde ĺ Satzungen",
+    "Project_ID": "BESS-BW-0065",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Altheim (Alb)",
+    "District": "Alb-Donau-Kreis",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.neenstetten.info/resources/02%20Datenobjekte/alb_bis_lone_51-53.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.026944444,
+     48.581666666
     ]
    }
   },
@@ -3134,7 +3515,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": "kein Großspeicher (≥ 1 MW) im MaStR in dieser Gemeinde",
     "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
@@ -3172,7 +3553,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": true,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
@@ -3210,7 +3591,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
@@ -3232,6 +3613,120 @@
     "coordinates": [
      8.499722222,
      50.142430555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Mittlerer Eisenbahnweg",
+    "Project_ID": "BESS-HE-0014",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Kassel",
+    "District": "Bezirk Kassel",
+    "State": "Hessen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.kassel.de/amtsblatt/Amtsblatt_2025_32.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.497916666,
+     51.315777777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Restart 2025",
+    "Project_ID": "BESS-HE-0015",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bad Soden am Taunus",
+    "District": "Main-Taunus-Kreis",
+    "State": "Hessen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.bad-soden.de/pdfs/newsletter/bad-soden-am-taunus-aktuell-1.pdf?cid=w4g"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.499722222,
+     50.142430555
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Jobs und Karriere",
+    "Project_ID": "BESS-HE-0016",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Kelkheim",
+    "District": "Main-Taunus-Kreis",
+    "State": "Hessen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://kelkheim.de/_data/17.2025.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.4525,
+     50.137986111
     ]
    }
   },
@@ -4378,7 +4873,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
@@ -4400,6 +4895,44 @@
     "coordinates": [
      10.654166666,
      52.248888888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Kultur",
+    "Project_ID": "BESS-NI-0022",
+    "Operator": "HMT GmbH",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2027-01-01",
+    "First_Decision_Date": "2027-01-01",
+    "Municipality": "Hameln",
+    "District": "Hameln-Pyrmont",
+    "State": "Niedersachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.hameln.de/fileadmin/media/Dokumente/Amtsblatt/2025/Amtsblatt_Stadt_Hameln_11J-2025.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.36,
+     52.103055555
     ]
    }
   },
@@ -5149,14 +5682,14 @@
     "Operator": "Oberbürgermeisters \nNichtöffentlicher Teil \n1. Stadtwerke Herne AG",
     "Element": "Battery Storage",
     "Type": "N/A",
-    "Status": "In Planung",
+    "Status": "Genehmigt",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
+    "Phase": "Satzung/rechtskräftig",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
-    "Last_Decision": "Unklar",
+    "Last_Decision": "Satzungsbeschluss",
     "Last_Decision_Date": null,
     "First_Decision_Date": null,
     "Municipality": "Herne",
@@ -5176,6 +5709,44 @@
     "coordinates": [
      7.21897,
      51.54258
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-NW-0025",
+    "Project_ID": "BESS-NW-0025",
+    "Operator": "Beckumer Batteriespeicher GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Beckum",
+    "District": "Kreis Warendorf",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.beckum.de/rathaus-service/verwaltung/amtsblatt/amtsblatt-der-stadt-beckum-nr.-21-2024.pdf?cid=dpa"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.040833333,
+     51.755833333
     ]
    }
   },
@@ -7929,7 +8500,7 @@
    "properties": {
     "Name": "Heide-Druck",
     "Project_ID": "BESS-SN-0028",
-    "Operator": "9. Feststellung Jahresergebnis Wohnungsbaugesellschaft Bad Düben mbH",
+    "Operator": "KLARON GmbH",
     "Element": "Battery Storage",
     "Type": "N/A",
     "Status": "In Planung",
@@ -7939,7 +8510,7 @@
     "Privileged_35_BauGB": false,
     "Evidence": "sicher",
     "MaStR": null,
-    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
     "First_Decision_Date": null,
     "Municipality": "Bad Düben",
@@ -7952,7 +8523,8 @@
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
      "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2026/Amtsblatt_Nr._23_vom_2.12.2026.pdf",
-     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2024/Amtsblatt_Nr._6_vom_27.3.2024.pdf"
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2024/Amtsblatt_Nr._6_vom_27.3.2024.pdf",
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2023/Amtsblatt_Nr._15_vom_9.8.2023.pdf"
     ]
    },
    "geometry": {
@@ -8156,8 +8728,46 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "Agri-PV Am Hang",
+    "Name": "BESS-SN-0036",
     "Project_ID": "BESS-SN-0036",
+    "Operator": "KLARON GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bad Düben",
+    "District": "Nordsachsen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2023/Amtsblatt.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.58492,
+     51.59174
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Da bekomme ich wirklich \nGänsehaut! Das ist Vereinsleben!",
+    "Project_ID": "BESS-SN-0037",
     "Operator": "N/A",
     "Element": "Battery Storage",
     "Type": "N/A",
@@ -8166,28 +8776,28 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
     "First_Decision_Date": null,
-    "Municipality": "Jahnsdorf/Erzgeb.",
-    "District": "Erzgebirgskreis",
+    "Municipality": "Schkeuditz",
+    "District": "Nordsachsen",
     "State": "Sachsen",
-    "Area_ha": 2.53,
+    "Area_ha": null,
     "Power_MW": null,
     "Capacity_MWh": null,
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
-     "https://www.jahnsdorf-erzgeb.de/fileadmin/user_upload/01-02__Begruendung_Agri_PV_Jahnsdorf_05.04..pdf"
+     "https://www.schkeuditz.de/downloads/datei/OWNhODRiZWQxMmUzNjYxNzBvbGxMYUlWWGladGh1a29LOVlpM2pnUk55VXJrMFYwaWdyNkJoRTZkSFY4QVVVelE4L0x6cXpKbHNvM0s5dDM1U053bGNPNFk0bFhlZ3pVVkNEV211N2VUS2FnYk9tSEI0a3dMT2Nwak51RjVoZTlWTmFrWUNkYmZ1dXZNSnMzTExkcHg1WERLV05QOEVVaU1LMml1QT09"
     ]
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     12.854444444,
-     50.745555555
+     12.216666666,
+     51.4
     ]
    }
   },
@@ -8855,7 +9465,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Bauantrag/Einvernehmen",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Bauantrag/Einvernehmen",
     "Last_Decision_Date": "2026-12-28",
@@ -8877,6 +9487,82 @@
     "coordinates": [
      10.42372,
      51.37222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-TH-0016",
+    "Project_ID": "BESS-TH-0016",
+    "Operator": "LINUS WITTICH Medien KG",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Helbedündorf",
+    "District": "Kyffhäuserkreis",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://helbeduendorf.de/wp-content/uploads/bsk-pdf-manager/2019/10/Amtsblatt-10-2019-vom-25.10.2019.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.616666666,
+     51.35
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Schöne Aussicht",
+    "Project_ID": "BESS-TH-0017",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Zella-Mehlis",
+    "District": "Schmalkalden-Meiningen",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://zella-mehlis.de/media/pages/buergerservice/stadtanzeiger-amtsblatt/archiv/2b0cb20762-1708420475/stadtanzeiger_10_2023.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.59589,
+     50.64594
     ]
    }
   }
