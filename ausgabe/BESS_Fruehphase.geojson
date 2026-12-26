@@ -285,6 +285,44 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "BESS-BB-0025",
+    "Project_ID": "BESS-BB-0025",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Lübben",
+    "District": "Dahme-Spreewald",
+    "State": "Brandenburg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.luebben.de/stadt-luebben/de/amtsblaetter/2021/2021-04-stadtanzeiger.pdf?cid=ecm"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.9,
+     51.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "Freiflächen-PV-Anlage Hasenhaus",
     "Project_ID": "BESS-BW-0001",
     "Operator": "N/A",
@@ -775,6 +813,44 @@
     "coordinates": [
      10.100555555,
      48.892777777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Agri-\nPhotovoltaikanlage Stockbauren Aichstetten",
+    "Project_ID": "BESS-BW-0070",
+    "Operator": "Hb Solarsysteme GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Aichstetten",
+    "District": "Ravensburg",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "http://www.aichstetten.de/Amtsblatt.html?file=files/aichstetten/Downloads/Amtsblatt/2025/Amtsblatt%20Aktuell%20-%20Ausgabe%202025-32.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.07837,
+     47.89295
     ]
    }
   },
@@ -1954,7 +2030,7 @@
     "Operator": "HanseWerk AG",
     "Element": "Battery Storage",
     "Type": "N/A",
-    "Status": "In Planung",
+    "Status": "Ruhend",
     "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": "2025-07-03",
     "Phase": "Frühphase",

@@ -1,27 +1,27 @@
-# Stand des BESS-Genehmigungstrackers (25.12.2026)
+# Stand des BESS-Genehmigungstrackers (26.12.2026)
 
 Diese Datei wird nach jedem Lauf automatisch erzeugt (`src/ausgabe.py stand`). Verlauf: `daten/verlauf.csv`, Protokoll: `daten/ereignisse.csv`.
 
 ## Kennzahlen
 
-- **Projekte:** 261 (+19 seit 2026-12-24)
-- **davon mit Aufstellungsbeschluss (Bebauungsplan):** 68 (+1 seit 2026-12-24)
-- **davon mit Bauantrag/Einvernehmen oder Genehmigung:** 56 (+3 seit 2026-12-24)
-- **davon als privilegiert (§ 35 Abs. 1 Nr. 11/12 BauGB) genannt:** 12 (unverändert seit 2026-12-24)
-- **Phase noch unklar:** 92 Projekte (+13 seit 2026-12-24); 113 Beschlüsse mit unklarem Typ
-- **Belegt als Batteriespeicher (sicher/wahrscheinlich):** 249 Projekte; **noch ohne Beleg (unsicher, wird nachgeprüft):** 12
-- **Beschlüsse insgesamt:** 421 (+15 seit 2026-12-24)
+- **Projekte:** 275 (+14 seit 2026-12-25)
+- **davon mit Aufstellungsbeschluss (Bebauungsplan):** 70 (+2 seit 2026-12-25)
+- **davon mit Bauantrag/Einvernehmen oder Genehmigung:** 58 (+2 seit 2026-12-25)
+- **davon als privilegiert (§ 35 Abs. 1 Nr. 11/12 BauGB) genannt:** 12 (unverändert seit 2026-12-25)
+- **Phase noch unklar:** 98 Projekte (+6 seit 2026-12-25); 163 Beschlüsse mit unklarem Typ
+- **Belegt als Batteriespeicher (sicher/wahrscheinlich):** 266 Projekte; **noch ohne Beleg (unsicher, wird nachgeprüft):** 9
+- **Beschlüsse insgesamt:** 552 (+131 seit 2026-12-25)
 - **Quellen nach Art:** homepage 10167, amtsblatt 4742, sessionnet 630, auto 333, oparl 161, html 28, ihk 19, portal 10, bremen 1
 - **MaStR-Abgleich:** 1 von 171 Projekten mit passendem Eintrag im Marktstammdatenregister; 1436 MaStR-Großspeicher liegen in Gemeinden ohne Projekt (`daten/mastr_luecken.csv`)
-- **Quellen:** 16091 angebunden, davon 13388 schon abgefragt; letzter Abruf 2026-12-25
+- **Quellen:** 16091 angebunden, davon 14550 schon abgefragt; letzter Abruf 2026-12-26
 
 ## Projekte je Bundesland und Phase
 
 | Land | Projekte | mit Aufstellungsbeschluss | mit Bauantrag/Genehmigung | Frühphase | Auslegung/Abwägung | Satzung/rechtskräftig | Bauantrag/Einvernehmen | Baugenehmigung erteilt | Unklar |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Baden-Württemberg | 61 | 13 | 12 | 14 | 7 | 6 | 12 | 0 | 22 |
-| Brandenburg | 23 | 7 | 5 | 7 | 4 | 2 | 5 | 0 | 5 |
-| Hessen | 16 | 5 | 0 | 5 | 2 | 0 | 0 | 0 | 9 |
+| Baden-Württemberg | 72 | 14 | 14 | 15 | 9 | 7 | 14 | 0 | 27 |
+| Brandenburg | 25 | 8 | 5 | 9 | 4 | 2 | 5 | 0 | 5 |
+| Hessen | 17 | 5 | 0 | 5 | 2 | 0 | 0 | 0 | 10 |
 | Mecklenburg-Vorpommern | 12 | 10 | 0 | 8 | 2 | 1 | 0 | 0 | 1 |
 | Niedersachsen | 21 | 12 | 2 | 12 | 1 | 0 | 2 | 0 | 6 |
 | Nordrhein-Westfalen | 21 | 3 | 0 | 4 | 0 | 3 | 0 | 0 | 14 |
@@ -33,31 +33,25 @@ Diese Datei wird nach jedem Lauf automatisch erzeugt (`src/ausgabe.py stand`). V
 
 ## Neu seit dem letzten Lauf
 
-- neues Projekt: Hessigheim (Baden-Württemberg) – Neckartal (Phase: Bauantrag/Einvernehmen)
-- neues Projekt: Korntal-Münchingen (Baden-Württemberg) – Münchingen Ortskern II (Phase: Unklar)
-- neues Projekt: Kressbronn am Bodensee (Baden-Württemberg) – Kressbronn am Bodensee (Phase: Unklar)
-- neues Projekt: Waldkirch (Baden-Württemberg) – neuen Schulküche (Phase: Satzung/rechtskräftig)
-- neues Projekt: Ravensburg (Baden-Württemberg) – Ravensburg (Phase: Unklar)
-- neues Projekt: Grünkraut (Baden-Württemberg) – Bauturbo (Phase: Bauantrag/Einvernehmen)
-- neues Projekt: Hüttlingen (Baden-Württemberg) – Westlich der Frankeneich-
-straße (Phase: Frühphase)
-- neues Projekt: Ingersheim (Baden-Württemberg) – Ortsmitte Großingersheim (Phase: Unklar)
-- neues Projekt: Konstanz (Baden-Württemberg) – Die Mosbruggers. Eine 
-Künstlerfamilie am Bodensee (Phase: Unklar)
-- neues Projekt: Altheim (Alb) (Baden-Württemberg) – Ge-
-meinde ĺ Satzungen (Phase: Unklar)
-- neues Projekt: Kassel (Hessen) – Mittlerer Eisenbahnweg (Phase: Unklar)
-- neues Projekt: Bad Soden am Taunus (Hessen) – Restart 2025 (Phase: Unklar)
-- neues Projekt: Kelkheim (Hessen) – Jobs und Karriere (Phase: Unklar)
-- neues Projekt: Hameln (Niedersachsen) – Kultur (Phase: Unklar)
-- Phase geändert: Herne (Nordrhein-Westfalen) – Wanne-Eickel Hauptbahnhof und Umgebung: Unklar → Satzung/rechtskräftig
-- neues Projekt: Beckum (Nordrhein-Westfalen) – Beckum (Phase: Unklar)
-- neues Projekt: Landkreis Germersheim (Rheinland-Pfalz) – Landkreis Germersheim (Phase: Unklar)
-- Phase geändert: Bad Düben (Sachsen) – Bad Düben: Unklar → Bauantrag/Einvernehmen
-- neues Projekt: Schkeuditz (Sachsen) – Da bekomme ich wirklich 
-Gänsehaut! Das ist Vereinsleben! (Phase: Unklar)
-- neues Projekt: Helbedündorf (Thüringen) – Helbedündorf (Phase: Unklar)
-- neues Projekt: Zella-Mehlis (Thüringen) – Schöne Aussicht (Phase: Unklar)
+- neues Projekt: Wittenberge (Brandenburg) – Wittenberge (Phase: Frühphase)
+- neues Projekt: Lübben (Brandenburg) – Lübben (Phase: Frühphase)
+- neues Projekt: Adelsheim (Baden-Württemberg) – Stadtkern II (Phase: Bauantrag/Einvernehmen)
+- neues Projekt: Kressbronn am Bodensee (Baden-Württemberg) – Patienten-Navi (Phase: Satzung/rechtskräftig)
+- neues Projekt: Volkertshausen (Baden-Württemberg) – Teilete (Phase: Bauantrag/Einvernehmen)
+- neues Projekt: Bad Boll (Baden-Württemberg) – Solarstrom heute und morgen: Gut informiert ent-
+scheiden (Phase: Unklar)
+- neues Projekt: Aichstetten (Baden-Württemberg) – Agri-
+Photovoltaikanlage Stockbauren Aichstetten (Phase: Frühphase)
+- neues Projekt: Unterwachingen (Baden-Württemberg) – Unterwachingen (Phase: Unklar)
+- neues Projekt: Biederbach (Baden-Württemberg) – Biederbach (Phase: Unklar)
+- neues Projekt: Berghaupten (Baden-Württemberg) – https://www.berghaupten.de/bauen--umwelt/be-
+bauungsplaene (Phase: Auslegung/Abwägung)
+- neues Projekt: Herbrechtingen (Baden-Württemberg) – Herbrechtingen (Phase: Unklar)
+- neues Projekt: Sonnenbühl (Baden-Württemberg) – Filz-Erweiterung Teil I und II, Neufas-
+sung 2026 (Phase: Auslegung/Abwägung)
+- neues Projekt: Waldstetten (Baden-Württemberg) – Fach-
+warte für Obst- und Gartenbau (Phase: Unklar)
+- neues Projekt: Morschen (Hessen) – Morschen (Phase: Unklar)
 
 ## Grenzen
 
