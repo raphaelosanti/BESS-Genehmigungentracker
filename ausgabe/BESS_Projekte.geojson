@@ -3391,7 +3391,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": "2027-01-01",
@@ -3419,7 +3419,7 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "BESS-BW-0072",
+    "Name": "Heizzentrale Prechtal",
     "Project_ID": "BESS-BW-0072",
     "Operator": "N/A",
     "Element": "Battery Storage",
@@ -3427,11 +3427,11 @@
     "Status": "In Planung",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
+    "Phase": "Auslegung/Abwägung",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
-    "Last_Decision": "Unklar",
+    "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
     "Last_Decision_Date": "2029-02-20",
     "First_Decision_Date": "2029-02-20",
     "Municipality": "Biederbach",
@@ -3467,7 +3467,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Auslegung/Abwägung",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
     "Last_Decision_Date": null,
@@ -3581,7 +3581,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
@@ -4227,25 +4227,25 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "BESS-HE-0017",
+    "Name": "Sonderbaufläche Landwirtschaft und Erneuerbare Energien Lindenhof",
     "Project_ID": "BESS-HE-0017",
-    "Operator": "N/A",
+    "Operator": "EAM Netz GmbH",
     "Element": "Battery Storage",
-    "Type": "N/A",
+    "Type": "Co-Location PV",
     "Status": "In Planung",
-    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
+    "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
     "Evidence": "wahrscheinlich",
     "MaStR": null,
-    "Last_Decision": "Unklar",
+    "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": null,
     "First_Decision_Date": null,
     "Municipality": "Morschen",
     "District": "Schwalm-Eder-Kreis",
     "State": "Hessen",
-    "Area_ha": null,
+    "Area_ha": 12.6,
     "Power_MW": null,
     "Capacity_MWh": null,
     "Added Capacity": "N/A MVA",
@@ -4688,6 +4688,44 @@
     "coordinates": [
      11.783333333,
      54.066666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicheranlage Nord/Ost",
+    "Project_ID": "BESS-MV-0013",
+    "Operator": "Stadtwerke Pasewalk GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Pasewalk",
+    "District": null,
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.pasewalk.de/wp-content/uploads/2025/02/STVS.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.98997,
+     53.50627
     ]
    }
   },
@@ -9032,17 +9070,17 @@
    "properties": {
     "Name": "Heide-Druck",
     "Project_ID": "BESS-SN-0028",
-    "Operator": "KLARON GmbH",
+    "Operator": "Auto-Webel \nGmbH",
     "Element": "Battery Storage",
     "Type": "N/A",
-    "Status": "In Planung",
+    "Status": "Abgelehnt",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Bauantrag/Einvernehmen",
     "Privileged_35_BauGB": false,
     "Evidence": "sicher",
     "MaStR": null,
-    "Last_Decision": "Frühzeitige Beteiligung",
+    "Last_Decision": "Bauantrag/Einvernehmen",
     "Last_Decision_Date": null,
     "First_Decision_Date": null,
     "Municipality": "Bad Düben",
@@ -9056,7 +9094,8 @@
     "Source_Links": [
      "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2026/Amtsblatt_Nr._23_vom_2.12.2026.pdf",
      "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2024/Amtsblatt_Nr._6_vom_27.3.2024.pdf",
-     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2023/Amtsblatt_Nr._15_vom_9.8.2023.pdf"
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2023/Amtsblatt_Nr._15_vom_9.8.2023.pdf",
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2021/Amtsblatt_Nr._14_vom_21.7.2021.pdf"
     ]
    },
    "geometry": {
@@ -9330,6 +9369,120 @@
     "coordinates": [
      12.216666666,
      51.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Digitalpakt Schule",
+    "Project_ID": "BESS-SN-0038",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bad Düben",
+    "District": "Nordsachsen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2021/Amtsblatt_Nr._13_vom_7.7.2021.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.58492,
+     51.59174
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Ausbau und \nGestaltung KurStadtWeg Bad Düben",
+    "Project_ID": "BESS-SN-0039",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bad Düben",
+    "District": "Nordsachsen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2021/Amtsblatt_Nr._17_vom_1.9.2021.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.58492,
+     51.59174
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Barrierefreie Erschließung und Anpassung der \nAusstellungsbereiche im Amtshaus der Burg Düben",
+    "Project_ID": "BESS-SN-0040",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bad Düben",
+    "District": "Nordsachsen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2021/Amtsblatt_Nr._18_vom_15.9.21.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.585277777,
+     51.591944444
     ]
    }
   },
@@ -10095,6 +10248,44 @@
     "coordinates": [
      10.59589,
      50.64594
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-TH-0018",
+    "Project_ID": "BESS-TH-0018",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Weißensee",
+    "District": "Sömmerda",
+    "State": "Thüringen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.weissensee.de/wp-content/uploads/04-2016.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.06549,
+     51.19959
     ]
    }
   }

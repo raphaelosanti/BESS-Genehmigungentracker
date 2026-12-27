@@ -1049,6 +1049,44 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Sonderbaufläche Landwirtschaft und Erneuerbare Energien Lindenhof",
+    "Project_ID": "BESS-HE-0017",
+    "Operator": "EAM Netz GmbH",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Morschen",
+    "District": "Schwalm-Eder-Kreis",
+    "State": "Hessen",
+    "Area_ha": 12.6,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://cdn.website-editor.net/s/3d0c530e754a46b7be70e715f9b00d57/files/uploaded/Begr%C3%BCndung+und+Umweltbericht+FNP+Lindenhof-fb77fa07.pdf?Expires=1800610441&Signature=g4dGorI8llB4z3eakWPpSfKkW3D3uzsWVpdvuFDGUSHsTgrkDsTYnbqPGHCHAA0LigaT0WHcSiODq3Ql2qJMGvdGq92fhSWOyLGjHFZ49wRSZpeKYZVGLbGGIzSUcFpw6EVD~L7E~lqyzU7THyNekDgMG4NcnqeuCoK7e0t5h-IWj4-V2dBp1dXszlRRUYfQCy2pIXfdwdh1PHYBBCpO5OSqa00t-UGz~fKK7Y~tEsY7s5kNnBRLrnRj0HCE4KUpaI7MYePbEBlGPRMAW~6URrp2xlNBIM4Fo5x68eMY4fWiGzM5BAj9PHFN84pNp4Yy0YD1LhZgRQMWhaBtfjlYDA__&Key-Pair-Id=K2NXBXLF010TJW"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.61574,
+     51.0703
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "Sondergebiet Batterieelektrischer Speicher nebst Umspannwerk",
     "Project_ID": "BESS-MV-0001",
     "Operator": "NEED. THE CHANGE YOU WANT.  \n \n \nToRa GmbH",
@@ -1434,6 +1472,44 @@
     "coordinates": [
      11.783333333,
      54.066666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicheranlage Nord/Ost",
+    "Project_ID": "BESS-MV-0013",
+    "Operator": "Stadtwerke Pasewalk GmbH",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Pasewalk",
+    "District": null,
+    "State": "Mecklenburg-Vorpommern",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.pasewalk.de/wp-content/uploads/2025/02/STVS.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.98997,
+     53.50627
     ]
    }
   },
