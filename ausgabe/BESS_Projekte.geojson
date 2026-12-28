@@ -6323,6 +6323,82 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "verstecken",
+    "Project_ID": "BESS-NW-0026",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Zülpich",
+    "District": "Kreis Euskirchen",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.zuelpich.de/medien/downloads/amtsblatt/Zuelpich_04_18_web.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.65,
+     50.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-NW-0027",
+    "Project_ID": "BESS-NW-0027",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Zülpich",
+    "District": "Kreis Euskirchen",
+    "State": "Nordrhein-Westfalen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.zuelpich.de/medien/downloads/amtsblatt/Zuelpich_09_17.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.65,
+     50.7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "BESS-RP-0001",
     "Project_ID": "BESS-RP-0001",
     "Operator": "N/A",
@@ -9375,44 +9451,6 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "Digitalpakt Schule",
-    "Project_ID": "BESS-SN-0038",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "N/A",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": false,
-    "Aufstellungsbeschluss_Date": null,
-    "Phase": "Bauantrag/Einvernehmen",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": null,
-    "Last_Decision": "Bauantrag/Einvernehmen",
-    "Last_Decision_Date": null,
-    "First_Decision_Date": null,
-    "Municipality": "Bad Düben",
-    "District": "Nordsachsen",
-    "State": "Sachsen",
-    "Area_ha": null,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Ortsteil/Gemarkung",
-    "Source_Links": [
-     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2021/Amtsblatt_Nr._13_vom_7.7.2021.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     12.58492,
-     51.59174
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "Name": "Ausbau und \nGestaltung KurStadtWeg Bad Düben",
     "Project_ID": "BESS-SN-0039",
     "Operator": "N/A",
@@ -9476,6 +9514,44 @@
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
      "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2021/Amtsblatt_Nr._18_vom_15.9.21.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.585277777,
+     51.591944444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Photovoltaik",
+    "Project_ID": "BESS-SN-0041",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bad Düben",
+    "District": "Nordsachsen",
+    "State": "Sachsen",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.bad-dueben.de/fileadmin/user_upload/Rathaus/Service/amtsblatt/2020/Amtsblatt_Nr._2_vom_05.02.2020.pdf"
     ]
    },
    "geometry": {
@@ -10256,9 +10332,9 @@
    "properties": {
     "Name": "BESS-TH-0018",
     "Project_ID": "BESS-TH-0018",
-    "Operator": "N/A",
+    "Operator": "Prozessautomatisierung mbH",
     "Element": "Battery Storage",
-    "Type": "N/A",
+    "Type": "Co-Location PV",
     "Status": "In Planung",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
@@ -10269,8 +10345,8 @@
     "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
     "First_Decision_Date": null,
-    "Municipality": "Weißensee",
-    "District": "Sömmerda",
+    "Municipality": "Menteroda",
+    "District": "Unstruttal",
     "State": "Thüringen",
     "Area_ha": null,
     "Power_MW": null,
@@ -10278,14 +10354,14 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
-     "https://www.weissensee.de/wp-content/uploads/04-2016.pdf"
+     "https://gemeinde-unstruttal.de/files/formulare/Anlage%2002%20Baubeschreibung.pdf"
     ]
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     11.06549,
-     51.19959
+     10.5597474,
+     51.3076103
     ]
    }
   }

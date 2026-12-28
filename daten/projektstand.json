@@ -591,6 +591,10 @@
 "aufstellung": false,
 "phase": "Unklar"
 },
+"BESS-NI-0023": {
+"aufstellung": false,
+"phase": "Auslegung/Abwägung"
+},
 "BESS-NW-0001": {
 "aufstellung": false,
 "phase": "Unklar"
@@ -672,6 +676,14 @@
 "phase": "Satzung/rechtskräftig"
 },
 "BESS-NW-0025": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-NW-0026": {
+"aufstellung": false,
+"phase": "Unklar"
+},
+"BESS-NW-0027": {
 "aufstellung": false,
 "phase": "Unklar"
 },
@@ -1014,10 +1026,6 @@
 "BESS-SN-0037": {
 "aufstellung": false,
 "phase": "Unklar"
-},
-"BESS-SN-0038": {
-"aufstellung": false,
-"phase": "Bauantrag/Einvernehmen"
 },
 "BESS-SN-0039": {
 "aufstellung": false,
