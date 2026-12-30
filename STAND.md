@@ -1,26 +1,26 @@
-# Stand des BESS-Genehmigungstrackers (29.12.2026)
+# Stand des BESS-Genehmigungstrackers (30.12.2026)
 
 Diese Datei wird nach jedem Lauf automatisch erzeugt (`src/ausgabe.py stand`). Verlauf: `daten/verlauf.csv`, Protokoll: `daten/ereignisse.csv`.
 
 ## Kennzahlen
 
-- **Projekte:** 477 (+193 seit 2026-12-28)
-- **davon mit Aufstellungsbeschluss (Bebauungsplan):** 141 (+69 seit 2026-12-28)
-- **davon mit Bauantrag/Einvernehmen oder Genehmigung:** 90 (+30 seit 2026-12-28)
-- **davon als privilegiert (§ 35 Abs. 1 Nr. 11/12 BauGB) genannt:** 21 (+9 seit 2026-12-28)
-- **Phase noch unklar:** 166 Projekte (+65 seit 2026-12-28); 174 Beschlüsse mit unklarem Typ
-- **Belegt als Batteriespeicher (sicher/wahrscheinlich):** 404 Projekte; **noch ohne Beleg (unsicher, wird nachgeprüft):** 73
-- **Beschlüsse insgesamt:** 566 (-5 seit 2026-12-28)
+- **Projekte:** 509 (+32 seit 2026-12-29)
+- **davon mit Aufstellungsbeschluss (Bebauungsplan):** 153 (+12 seit 2026-12-29)
+- **davon mit Bauantrag/Einvernehmen oder Genehmigung:** 95 (+5 seit 2026-12-29)
+- **davon als privilegiert (§ 35 Abs. 1 Nr. 11/12 BauGB) genannt:** 26 (+5 seit 2026-12-29)
+- **Phase noch unklar:** 178 Projekte (+12 seit 2026-12-29); 183 Beschlüsse mit unklarem Typ
+- **Belegt als Batteriespeicher (sicher/wahrscheinlich):** 434 Projekte; **noch ohne Beleg (unsicher, wird nachgeprüft):** 75
+- **Beschlüsse insgesamt:** 612 (+46 seit 2026-12-29)
 - **Quellen nach Art:** homepage 10167, amtsblatt 4742, sessionnet 630, auto 333, oparl 161, html 28, ihk 19, portal 10, bremen 1
 - **MaStR-Abgleich:** 1 von 171 Projekten mit passendem Eintrag im Marktstammdatenregister; 1436 MaStR-Großspeicher liegen in Gemeinden ohne Projekt (`daten/mastr_luecken.csv`)
-- **Quellen:** 16091 angebunden, davon 14873 schon abgefragt; letzter Abruf 2026-12-29
+- **Quellen:** 16091 angebunden, davon 15365 schon abgefragt; letzter Abruf 2026-12-30
 
 ## Projekte je Bundesland und Phase
 
 | Land | Projekte | mit Aufstellungsbeschluss | mit Bauantrag/Genehmigung | Frühphase | Auslegung/Abwägung | Satzung/rechtskräftig | Bauantrag/Einvernehmen | Baugenehmigung erteilt | Unklar |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Baden-Württemberg | 83 | 17 | 15 | 18 | 10 | 7 | 15 | 0 | 33 |
-| Bayern | 181 | 65 | 28 | 68 | 16 | 10 | 26 | 2 | 59 |
+| Baden-Württemberg | 87 | 18 | 16 | 19 | 10 | 7 | 16 | 0 | 35 |
+| Bayern | 209 | 76 | 32 | 78 | 19 | 11 | 30 | 2 | 69 |
 | Brandenburg | 25 | 8 | 5 | 9 | 4 | 2 | 5 | 0 | 5 |
 | Hessen | 17 | 6 | 0 | 6 | 2 | 0 | 0 | 0 | 9 |
 | Mecklenburg-Vorpommern | 13 | 11 | 0 | 9 | 2 | 1 | 0 | 0 | 1 |
@@ -34,74 +34,45 @@ Diese Datei wird nach jedem Lauf automatisch erzeugt (`src/ausgabe.py stand`). V
 
 ## Neu seit dem letzten Lauf
 
-- neues Projekt: Zimmern ob Rottweil (Baden-Württemberg) – Johannes-Saal (Phase: Unklar)
-- neues Projekt: Aichstetten (Baden-Württemberg) – Bau-Turbo (Phase: Frühphase)
-- neues Projekt: Aichstetten (Baden-Württemberg) – Anwohnerverträgliche Nach-
-verdichtung (Phase: Frühphase)
-- neues Projekt: Künzelsau (Baden-Württemberg) – Agri PV-Anlage KÜN-Steinbach (Phase: Frühphase)
-- neues Projekt: Konstanz (Baden-Württemberg) – Organisationen im Overload (Phase: Unklar)
-- neues Projekt: Notzingen (Baden-Württemberg) – Notzingen (Phase: Unklar)
-- neues Projekt: Schwendi (Baden-Württemberg) – Tratschweiber-Kaffeeklatsch über Pro-
-bleme mit und ohne Männer (Phase: Unklar)
-- neues Projekt: Schöntal (Baden-Württemberg) – Neben 
-dem sportlich herausfordernden Highlight (Phase: Unklar)
-- neues Projekt: Sonnenbühl (Baden-Württemberg) – Stadt und Land (Phase: Bauantrag/Einvernehmen)
-- neues Projekt: Hüttlingen (Baden-Württemberg) – Hüttlingen (Phase: Unklar)
-- neues Projekt: Konstanz (Baden-Württemberg) – Baumaßnahmen, Reichenau-
-straße (Phase: Unklar)
-- neues Projekt: Kemmern (Bayern) – Kemmern (Phase: Unklar)
-- neues Projekt: Buchhofen (Bayern) – Sondergebiet mit Zweckbestimmung Speicher mit Wasserstoffproduktion (Phase: Unklar)
-- neues Projekt: Vilseck (Bayern) – SO Energieinfrastruktur Reisach (Phase: Frühphase)
-- neues Projekt: Ascha (Bayern) – Photovoltaik-Freiflächenanlage Stiersdorf-Süd (Phase: Frühphase)
-- neues Projekt: Ebern (Bayern) – Ebern (Phase: Bauantrag/Einvernehmen)
-- neues Projekt: Schernfeld (Bayern) – Schernfeld (Phase: Frühphase)
-- neues Projekt: Marxheim (Bayern) – Rohräcker (Phase: Satzung/rechtskräftig)
-- neues Projekt: Burglengenfeld (Bayern) – ,  
-Stadt Burglengenfeld (Phase: Unklar)
-- neues Projekt: Illesheim (Bayern) – Solar-
-park Ickelheim (Phase: Frühphase)
-- neues Projekt: Starnberg (Bayern) – Stadtentwicklung – Brandschutz (Phase: Auslegung/Abwägung)
-- neues Projekt: Oberkotzau (Bayern) – Ländlichen Raum mit Verdichtungsansatz (Phase: Frühphase)
-- neues Projekt: Mallersdorf-Pfaffenberg (Bayern) – SONDERGEBIET PHOTOVOLTAIK-FREIFLÄCHENANLAGE AMMERFELD SÜDLICH VON NIEDERLINDHART/WESTEN (Phase: Unklar)
-- neues Projekt: Fuchstal (Bayern) – Fuchstal (Phase: Unklar)
-- neues Projekt: Bergtheim (Bayern) – Solarpark Opferbaum (Phase: Frühphase)
-- neues Projekt: Illesheim (Bayern) – Solarpark Illesheim-Nord (Phase: Auslegung/Abwägung)
-- neues Projekt: Sonnefeld (Bayern) – Solarpark Zedersdorf (Phase: Auslegung/Abwägung)
-- neues Projekt: Karbach (Bayern) – Karbach Nord (Phase: Frühphase)
-- neues Projekt: Feilitzsch (Bayern) – Fläche für die Landwirtschaft (Phase: Bauantrag/Einvernehmen)
-- neues Projekt: Lauben (Bayern) – Lauben (Phase: Bauantrag/Einvernehmen)
-- neues Projekt: Schernfeld (Bayern) – Batteriespeicher (Phase: Frühphase)
-- neues Projekt: Oberpleichfeld (Bayern) – Errichtung und Betrieb eines Speicherkraftwerkes (Phase: Frühphase)
-- neues Projekt: Großlangheim (Bayern) – Am Kalkofen (Phase: Satzung/rechtskräftig)
-- neues Projekt: Köditz (Bayern) – Bürger-
-stiftung Köditz (Phase: Bauantrag/Einvernehmen)
-- neues Projekt: Bergtheim (Bayern) – Stromspeicher in Bergtheim (Phase: Bauantrag/Einvernehmen)
-- neues Projekt: Etzenricht (Bayern) – Energiespeicher Etzenricht III (Phase: Auslegung/Abwägung)
-- neues Projekt: Eching (Bayern) – Nördlich der Leipziger Straße (Flur-Nr. 1333) (Phase: Frühphase)
-- neues Projekt: Großlangheim (Bayern) – Reitanlage Schwarzenau Süd (Phase: Frühphase)
-- neues Projekt: Oberpleichfeld (Bayern) – Batteriespeicher  
-Bergtheim (Phase: Frühphase)
-- neues Projekt: Ampfing (Bayern) – Sondergebiet Batteriespeicher nördlich der Isen, FlNr. 1183 (Phase: Frühphase)
-- neues Projekt: Bergtheim (Bayern) – Batteriespeicher Bergtheim (Phase: Auslegung/Abwägung)
-- neues Projekt: Denklingen (Bayern) – Batteriespeicher Denklingen (Phase: Frühphase)
-- neues Projekt: Wiedergeltingen (Bayern) – Sondergebiet Solarpark Oberes Ried (Phase: Frühphase)
-- neues Projekt: Ruhmannsfelden (Bayern) – Ruhmannsfelden (Phase: Unklar)
-- neues Projekt: Aschau am Inn (Bayern) – Sondergebiet Photovoltaik (Phase: Bauantrag/Einvernehmen)
-- neues Projekt: Redwitz an der Rodach (Bayern) – Batteriepark an der Heide (Phase: Frühphase)
-- neues Projekt: Bergrheinfeld (Bayern) – Bergrheinfeld West (Phase: Frühphase)
-- neues Projekt: Bergtheim (Bayern) – 24. Änderung des Flächennutzungsplanes (Phase: Frühphase)
-- neues Projekt: Painten (Bayern) – Solarpark Netzstall (Phase: Frühphase)
-- neues Projekt: Oberhaid (Bayern) – &05./#’ :/0,.$/&.’7.:-,$. (Phase: Satzung/rechtskräftig)
-- neues Projekt: Mistelgau (Bayern) – Solarpark Schnackenwöhr (Phase: Frühphase)
-- neues Projekt: Dietenhofen (Bayern) – Batteriespeicher Neudorf (Phase: Auslegung/Abwägung)
-- neues Projekt: Sitzung des Marktgemeinderates - 16.09.2025 - 19:02-21:15 Uhr (Bayern) – Batteriespeicher Neudorf (Phase: Auslegung/Abwägung)
-- neues Projekt: Eching (Bayern) – Batteriespeicher östlicher der Autobahn A 9 (Phase: Frühphase)
-- neues Projekt: Burglengenfeld (Bayern) – Vermeidung von Zersiedlung (Phase: Auslegung/Abwägung)
-- neues Projekt: Großlangheim (Bayern) – Haus für Kinder (Phase: Unklar)
-- neues Projekt: Denklingen (Bayern) – Batteriespeicher- Staustufe 11 (Phase: Frühphase)
-- neues Projekt: Lauben (Bayern) – Bauturbo (Phase: Unklar)
-- neues Projekt: Bergtheim (Bayern) – Errichtung und Betrieb eines Speicherkraftwerkes (Phase: Frühphase)
-- neues Projekt: Denklingen (Bayern) – Denklingen (Phase: Unklar)
+- neues Projekt: Kressbronn am Bodensee (Baden-Württemberg) – Moos I (Phase: Frühphase)
+- neues Projekt: Kressbronn am Bodensee (Baden-Württemberg) – Kressbronn am Bodensee (Phase: Unklar)
+- neues Projekt: Kressbronn am Bodensee (Baden-Württemberg) – Kressbronn am Bodensee (Phase: Unklar)
+- neues Projekt: Sölden (Baden-Württemberg) – Sölden (Phase: Bauantrag/Einvernehmen)
+- neues Projekt: Krautheim (Baden-Württemberg) – Vom Schatten zum Licht (Phase: Unklar)
+- neues Projekt: Konstanz (Baden-Württemberg) – Konstanz (Phase: Unklar)
+- neues Projekt: Gemeinderat - 16.12.2024 - 18:00 Uhr (Bayern) – Gemeinderat - 16.12.2024 - 18:00 Uhr (Phase: Unklar)
+- neues Projekt: Penzberg (Bayern) – Penzberg (Phase: Bauantrag/Einvernehmen)
+- neues Projekt: Stockheim (Bayern) – Solar-
+park Dastelberg (Phase: Auslegung/Abwägung)
+- neues Projekt: Wehringen (Bayern) – Großbatteriespeicher Aura Power (Phase: Auslegung/Abwägung)
+- neues Projekt: Oberasbach (Bayern) – Global denken, lokal handeln (Phase: Bauantrag/Einvernehmen)
+- neues Projekt: Oberasbach (Bayern) – Oberasbach (Phase: Unklar)
+- neues Projekt: Neubrunn (Bayern) – Freiflächenphotovoltaik (Phase: Frühphase)
+- neues Projekt: Penzberg (Bayern) – Batteriegroßspeicher Schönmühl (Phase: Frühphase)
+- neues Projekt: Neuburg am Inn (Bayern) – Neuburg am Inn (Phase: Frühphase)
+- neues Projekt: Neufahrn bei Freising (Bayern) – Freising Moos und Echinger 
+Gfild (Phase: Bauantrag/Einvernehmen)
+- neues Projekt: Hallbergmoos (Bayern) – Hallbergmoos (Phase: Unklar)
+- neues Projekt: Neubrunn (Bayern) – Solarpark und Energiespeicher Neubrunn Nord (Phase: Satzung/rechtskräftig)
+- neues Projekt: Wehringen (Bayern) – Großbatteriespeicher Neoen (Phase: Frühphase)
+- neues Projekt: Oberasbach (Bayern) – Am Hainberg (Phase: Bauantrag/Einvernehmen)
+- neues Projekt: Hallbergmoos (Bayern) – Umspannwerk mit Batteriespeicher für Photovoltaikanlagen bei der BR-Senderanlage (Phase: Frühphase)
+- neues Projekt: Sitzung des Gemeinderates - 23.09.2026 - 19:30 Uhr (Bayern) – Sitzung des Gemeinderates - 23.09.2026 - 19:30 Uhr (Phase: Unklar)
+- neues Projekt: Westendorf (Bayern) – Batteriespeicherpark  
+Westendorf (Phase: Frühphase)
+- neues Projekt: Selb (Bayern) – Speicherpark Selb (Phase: Frühphase)
+- neues Projekt: Oberasbach (Bayern) – Die planungsrechtliche Zulässigkeit beurteilt sich nach § 35 Abs. 1 Nr. 12 BauGB. (Phase: Unklar)
+- neues Projekt: Oberasbach (Bayern) – Oberasbach (Phase: Unklar)
+- neues Projekt: Stockheim (Bayern) – BESS (Phase: Unklar)
+- neues Projekt: Ködnitz (Bayern) – Batteriespeicher Mainwiesen (Phase: Unklar)
+- neues Projekt: Kulmbach im Jahr (Bayern) – Batteriespeicher Mainwiesen (Phase: Unklar)
+- neues Projekt: Feuchtwangen (Bayern) – Feuchtwangen (Phase: Frühphase)
+- neues Projekt: Landkreis Amberg-Sulzbach (Bayern) – Landkreis Amberg-Sulzbach (Phase: Unklar)
+- neues Projekt: Hunderdorf (Bayern) – https://www.hunderdorf.de/index.php?id=8335,265 (Phase: Frühphase)
+- neues Projekt: Wiesentheid (Bayern) – Photovoltaik Stra\ß\äcker Reupelsdorf\ (Phase: Frühphase)
+- neues Projekt: Neustadt an der Waldnaab (Bayern) – Neustadt an der Waldnaab (Phase: Unklar)
+- neues Projekt: Pforzen (Bayern) – Westlich der Peter-Dörfler-Straße (Phase: Frühphase)
+- neues Projekt: Ingolstadt (Bayern) – Rotor-Out (Phase: Auslegung/Abwägung)
 
 ## Grenzen
 

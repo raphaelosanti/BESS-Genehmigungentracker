@@ -972,6 +972,44 @@
   {
    "type": "Feature",
    "properties": {
+    "Name": "Moos I",
+    "Project_ID": "BESS-BW-0088",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Kressbronn am Bodensee",
+    "District": "Bodenseekreis",
+    "State": "Baden-Württemberg",
+    "Area_ha": 1.4,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.kressbronn.de/fileadmin/benutzerdaten/kressbronn-de/Bilder_und_PDF/1._Aktuelles/See-Post/2024/KW_40_Seepost_04.10.2024_.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.6,
+     47.595833333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Name": "SO Energieinfrastruktur Reisach",
     "Project_ID": "BESS-BY-0003",
     "Operator": "N/A",
@@ -2328,45 +2366,6 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "Umspannwerk mit Batteriespeicher für Photovoltaikanlagen bei der BR-Senderanlage",
-    "Project_ID": "BESS-BY-0080",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "Co-Location PV",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2026-07-07",
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "sicher",
-    "MaStR": null,
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2026-07-07",
-    "First_Decision_Date": "2026-07-07",
-    "Municipality": "Hallbergmoos",
-    "District": "Freising",
-    "State": "Bayern",
-    "Area_ha": 1.12,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
-    "Source_Links": [
-     "https://buergerinfo-hallbergmoos.digitalfabrix.de/vo0050.asp?__kvonr=8523&voselect=1519",
-     "https://buergerinfo-hallbergmoos.digitalfabrix.de/getfile.asp?id=42871&type=do"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     11.75,
-     48.333333333
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "Name": "Stadt \nVilshofen an der Donau – schwarz auf gelb \n3",
     "Project_ID": "BESS-BY-0081",
     "Operator": "N/A",
@@ -2837,9 +2836,9 @@
     "MaStR": null,
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2026-12-14",
-    "First_Decision_Date": "2026-12-14",
+    "First_Decision_Date": null,
     "Municipality": "Pforzen",
-    "District": "Ostallgäu",
+    "District": null,
     "State": "Bayern",
     "Area_ha": 0.25,
     "Power_MW": null,
@@ -2847,6 +2846,7 @@
     "Added Capacity": "N/A MVA",
     "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
+     "https://www.vg-pforzen.de/neuigkeiten/aufstellung-des-vorhabenbezogenen-bebauungsplanes-%2522sondergebiet-batterie-energiespechersystem--bess--leinau-ii%2522~3339",
      "https://www.pforzen.de/dokumente/PDF-Datein/Bekanntmachungen%20Gemeinde%20Pforzen/Bekanntmachungen%20Bebauungspl%C3%A4ne/2026_12_15_Bekanntmachung_Aufstellungsbeschluss_%C3%84nderung_FNP_vorhabenbezogener%20BPlan%20BESS%20Leinau%20II.pdf"
     ]
    },
@@ -3428,6 +3428,470 @@
     "coordinates": [
      10.233333333,
      49.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Großbatteriespeicher Aura Power",
+    "Project_ID": "BESS-BY-0185",
+    "Operator": "Aura Power Germany GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-03-10",
+    "Phase": "Auslegung/Abwägung",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-03-10",
+    "First_Decision_Date": "2025-03-10",
+    "Municipality": "Wehringen",
+    "District": "Augsburg",
+    "State": "Bayern",
+    "Area_ha": 9.47,
+    "Power_MW": 50.0,
+    "Capacity_MWh": null,
+    "Added Capacity": "50 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.wehringen.de/fileadmin/user_upload/B-Plan_Nr._28_Grossbatteriespeicher_Aura_Power_-_Begruendung_Vorentwurf.pdf",
+     "https://www.wehringen.de/fileadmin/user_upload/B-Plan_Nr._28_Grossbatteriespeicher_Aura_Power_-_Artenschutzrechtliche_Relevan.pdf",
+     "https://www.wehringen.de/fileadmin/user_upload/B-Plan_Nr._28_Grossbatteriespeicher_Aura_Power_-_Gutachten_Schall.pdf",
+     "https://www.wehringen.de/fileadmin/user_upload/B-Plan_Nr._28_Grossbatteriespeicher_Aura_Power_-_Umweltbericht_mit_Gruenordnung.pdf",
+     "https://www.wehringen.de/fileadmin/user_upload/FNP_14._AEnderung_Grossbatteriespeicher_Aura_Power_-_Begruendung_Vorentwurf.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.8,
+     48.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Freiflächenphotovoltaik",
+    "Project_ID": "BESS-BY-0188",
+    "Operator": "Energiedienstleistungen Bals GmbH",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-10-05",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": true,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-10-05",
+    "First_Decision_Date": "2025-10-05",
+    "Municipality": "Neubrunn",
+    "District": "Würzburg",
+    "State": "Bayern",
+    "Area_ha": 18.0,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-neubrunn.digitalfabrix.de/to0050.asp?__ktonr=22321"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.67161,
+     49.73088
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriegroßspeicher Schönmühl",
+    "Project_ID": "BESS-BY-0189",
+    "Operator": "Bayernwerk Netz GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-10-08",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-10-08",
+    "First_Decision_Date": "2025-10-08",
+    "Municipality": "Penzberg",
+    "District": "Weilheim-Schongau",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-penzberg.digitalfabrix.de/vo0050.asp?__kvonr=15150&voselect=1936",
+     "https://buergerinfo-penzberg.digitalfabrix.de/getfile.asp?id=70450&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.377,
+     47.75293
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BY-0190",
+    "Project_ID": "BESS-BY-0190",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2025-11-01",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2025-11-01",
+    "First_Decision_Date": "2025-11-01",
+    "Municipality": "Neuburg am Inn",
+    "District": "Passau",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-neuburg-am-inn.digitalfabrix.de/to0050.asp?__ktonr=11941"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.448333333,
+     48.506111111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Großbatteriespeicher Neoen",
+    "Project_ID": "BESS-BY-0194",
+    "Operator": "Projektentwicklung mbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-04-15",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-04-21",
+    "First_Decision_Date": "2026-04-15",
+    "Municipality": "Wehringen",
+    "District": "Augsburg",
+    "State": "Bayern",
+    "Area_ha": 6.3,
+    "Power_MW": null,
+    "Capacity_MWh": 680.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.wehringen.de/fileadmin/user_upload/FNP_01_Batteriespeicher_Wehringen_Zeichnerischer_Teil.pdf",
+     "https://www.wehringen.de/fileadmin/user_upload/FNP_03_Batteriespeicher_Wehringen_Umweltbericht.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.8,
+     48.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Umspannwerk mit Batteriespeicher für Photovoltaikanlagen bei der BR-Senderanlage",
+    "Project_ID": "BESS-BY-0196",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-07-07",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-07-07",
+    "First_Decision_Date": "2026-07-07",
+    "Municipality": "Hallbergmoos",
+    "District": "Freising",
+    "State": "Bayern",
+    "Area_ha": 1.12,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-hallbergmoos.digitalfabrix.de/vo0050.asp?__kvonr=8523",
+     "https://buergerinfo-hallbergmoos.digitalfabrix.de/getfile.asp?id=42871&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.75,
+     48.333333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Batteriespeicherpark  \nWestendorf",
+    "Project_ID": "BESS-BY-0198",
+    "Operator": "WiKa Energieverbund Netz GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-10-07",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": true,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-10-07",
+    "First_Decision_Date": "2026-10-07",
+    "Municipality": "Westendorf",
+    "District": "Augsburg",
+    "State": "Bayern",
+    "Area_ha": 1.07,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.westendorf.de/fileadmin/Dateien/Cross7/Startseite/Rathaus_%26_Service/Gemeinderatsprotokolle/2026-10-07_Westendorf_11._Sitzung_offentlich-Internet.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.833333333,
+     48.566666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Speicherpark Selb",
+    "Project_ID": "BESS-BY-0199",
+    "Operator": "Stadt Selb\nPlanungsanlass\nDie Firma Anumar GmbH",
+    "Element": "Battery Storage",
+    "Type": "Großspeicher (Stand-alone)",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-12-03",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-12-03",
+    "First_Decision_Date": "2026-12-03",
+    "Municipality": "Selb",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": 60.0,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://by.beteiligung.diplanung.de/verfahren/fbe6bb4f-cb30-491e-818b-12249f5e2d4c/public/detail"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.10378,
+     50.15885
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BY-0205",
+    "Project_ID": "BESS-BY-0205",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Feuchtwangen",
+    "District": "Ansbach",
+    "State": "Bayern",
+    "Area_ha": 2.1,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://www.feuchtwangen.de/wp-content/uploads/2025/11/MB_FEU_2023-05_WEB.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.31155,
+     49.19605
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "https://www.hunderdorf.de/index.php?id=8335,265",
+    "Project_ID": "BESS-BY-0207",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "Ruhend",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2024-07-11",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2024-07-11",
+    "First_Decision_Date": "2024-07-11",
+    "Municipality": "Hunderdorf",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.hunderdorf.de/export/export_search_result.php?q=Batteriespeicher+Bebauungsplan&s_one=0&s_none=0&cat=&page=1&order=0&bid=76"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.733333333,
+     48.95
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Photovoltaik und Energiespeichersysteme",
+    "Project_ID": "BESS-BY-0208",
+    "Operator": "Stadtplaner GmbH",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-06-29",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-06-29",
+    "First_Decision_Date": null,
+    "Municipality": "Wiesentheid",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://vgem-wiesentheid.de/wp-content/uploads/2025/09/Entwurf-Bebauungsplan-Photovoltaikanlage-Strassaecker-Reupelsdorf-vom-26.06.2025.pdf",
+     "https://vgem-wiesentheid.de/wp-content/uploads/2026/10/Wiesentheid„Solarpark-Nahwaermeversorgung_VE.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.35,
+     49.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Westlich der Peter-Dörfler-Straße",
+    "Project_ID": "BESS-BY-0210",
+    "Operator": "Art. 15 AG",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-12-04",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-12-04",
+    "First_Decision_Date": "2026-12-04",
+    "Municipality": "Pforzen",
+    "District": null,
+    "State": "Bayern",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.vg-pforzen.de/neuigkeiten?filter=amtliche_bekanntmachung"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.616666666,
+     47.933333333
     ]
    }
   },
