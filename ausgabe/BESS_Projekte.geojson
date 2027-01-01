@@ -4152,7 +4152,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
@@ -4190,7 +4190,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
@@ -4228,7 +4228,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
@@ -4250,6 +4250,44 @@
     "coordinates": [
      8.867222222,
      47.821388888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Neben \ndem sportlich herausfordernden Highlight",
+    "Project_ID": "BESS-BW-0097",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Krautheim",
+    "District": "Gemeindeverwaltungsverband Krautheim",
+    "State": "Baden-Württemberg",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.krautheim.de/fileadmin/Website/Dateien/Amtsblatt/2024/Amtsblatt-09.02.2024.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.633333333,
+     49.383333333
     ]
    }
   },
@@ -11773,7 +11811,7 @@
     "Operator": "Energie Ernte GmbH",
     "Element": "Battery Storage",
     "Type": "Großspeicher (Stand-alone)",
-    "Status": "Ruhend",
+    "Status": "In Planung",
     "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": "2025-03-05",
     "Phase": "Frühphase",
@@ -11781,26 +11819,28 @@
     "Evidence": "sicher",
     "MaStR": null,
     "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2025-03-05",
+    "Last_Decision_Date": "2026-03-06",
     "First_Decision_Date": null,
     "Municipality": "Roßtal",
     "District": "Fürth",
     "State": "Bayern",
-    "Area_ha": 3.8,
+    "Area_ha": 2.25,
     "Power_MW": null,
     "Capacity_MWh": null,
     "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
     "Source_Links": [
      "https://buergerinfo-rosstal.digitalfabrix.de/to0050.asp?__ktonr=22168",
-     "https://buergerinfo-rosstal.digitalfabrix.de/to0050.asp?__ktonr=21580"
+     "https://buergerinfo-rosstal.digitalfabrix.de/to0050.asp?__ktonr=21580",
+     "https://sitzung.zirndorf.de/bi/vo0050.asp?__kvonr=13294",
+     "https://sitzung.zirndorf.de/bi/getfile.asp?id=96467&type=do"
     ]
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     10.88962,
-     49.39626
+     10.88348,
+     49.36568
     ]
    }
   },
@@ -11972,45 +12012,6 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "BESS-BY-0219",
-    "Project_ID": "BESS-BY-0219",
-    "Operator": "Ingenieurbüro B&S TGA GmbH",
-    "Element": "Battery Storage",
-    "Type": "Co-Location PV",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": false,
-    "Aufstellungsbeschluss_Date": null,
-    "Phase": "Unklar",
-    "Privileged_35_BauGB": false,
-    "Evidence": "sicher",
-    "MaStR": null,
-    "Last_Decision": "Unklar",
-    "Last_Decision_Date": "2026-03-04",
-    "First_Decision_Date": "2026-03-04",
-    "Municipality": "Hallbergmoos",
-    "District": "Freising",
-    "State": "Bayern",
-    "Area_ha": null,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
-    "Source_Links": [
-     "https://buergerinfo-hallbergmoos.digitalfabrix.de/vo0050.asp?__kvonr=8354&voselect=1497",
-     "https://buergerinfo-hallbergmoos.digitalfabrix.de/getfile.asp?id=41383&type=do"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     11.75,
-     48.333333333
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "Name": "Batteriegroßspeichersystem Raitersaich",
     "Project_ID": "BESS-BY-0220",
     "Operator": "N/A",
@@ -12120,45 +12121,6 @@
     "coordinates": [
      11.933333333,
      50.2625
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "Name": "Umspannwerk mit Batteriespeicher für Photovoltaikanlagen bei der BR-Senderanlage",
-    "Project_ID": "BESS-BY-0223",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "Co-Location PV",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2026-07-07",
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "sicher",
-    "MaStR": null,
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2026-07-07",
-    "First_Decision_Date": "2026-07-07",
-    "Municipality": "Hallbergmoos",
-    "District": "Freising",
-    "State": "Bayern",
-    "Area_ha": 1.12,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
-    "Source_Links": [
-     "https://buergerinfo-hallbergmoos.digitalfabrix.de/vo0050.asp?__kvonr=8523&voselect=1519",
-     "https://buergerinfo-hallbergmoos.digitalfabrix.de/getfile.asp?id=42871&type=do"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     11.75,
-     48.333333333
     ]
    }
   },
@@ -12617,6 +12579,198 @@
     "coordinates": [
      12.47049,
      48.00327
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BY-0240",
+    "Project_ID": "BESS-BY-0240",
+    "Operator": "Ingenieurbüro B&S TGA GmbH",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": "2026-03-04",
+    "First_Decision_Date": "2026-03-04",
+    "Municipality": "Hallbergmoos",
+    "District": "Freising",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-hallbergmoos.digitalfabrix.de/vo0050.asp?__kvonr=8354",
+     "https://buergerinfo-hallbergmoos.digitalfabrix.de/getfile.asp?id=41383&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.75,
+     48.333333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Umspannwerk mit Batteriespeicher für Photovoltaikanlagen bei der BR-Senderanlage",
+    "Project_ID": "BESS-BY-0241",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Co-Location PV",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": "2026-07-07",
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": "2026-07-07",
+    "First_Decision_Date": "2026-07-07",
+    "Municipality": "Hallbergmoos",
+    "District": "Freising",
+    "State": "Bayern",
+    "Area_ha": 1.12,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://buergerinfo-hallbergmoos.digitalfabrix.de/vo0050.asp?__kvonr=8523",
+     "https://buergerinfo-hallbergmoos.digitalfabrix.de/getfile.asp?id=42871&type=do"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.75,
+     48.333333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "BESS-BY-0242",
+    "Project_ID": "BESS-BY-0242",
+    "Operator": "1\nSachvortrag\nDie Firma Adasia Energy GmbH",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Bauantrag/Einvernehmen",
+    "Privileged_35_BauGB": false,
+    "Evidence": "sicher",
+    "MaStR": null,
+    "Last_Decision": "Bauantrag/Einvernehmen",
+    "Last_Decision_Date": "2026-10-06",
+    "First_Decision_Date": "2026-10-06",
+    "Municipality": "Titting",
+    "District": "Eichstätt",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Power_MW": 15.0,
+    "Capacity_MWh": 30.0,
+    "Added Capacity": "15 MVA",
+    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Source_Links": [
+     "https://buergerinfo-titting.digitalfabrix.de/to0050.asp?__ktonr=9027"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.17991,
+     48.99158
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Solarpark\nFuchshub",
+    "Project_ID": "BESS-BY-0243",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": true,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Frühphase",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Aufstellungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Schönberg",
+    "District": "Mühldorf am Inn",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "https://www.oberbergkirchen.de/wp-content/uploads/2020/11/MB-12-2020.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.433333333,
+     48.333333333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "Schlacht\nam Magdalenenberg",
+    "Project_ID": "BESS-BY-0244",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "N/A",
+    "Status": "In Planung",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Unklar",
+    "Privileged_35_BauGB": false,
+    "Evidence": "unsicher",
+    "MaStR": null,
+    "Last_Decision": "Unklar",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Wasserburg am Inn",
+    "District": "Rosenheim",
+    "State": "Bayern",
+    "Area_ha": null,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.wasserburg.de/fileadmin/Dateien/Dateien/Wasserburg/Stadt_Buerger/Aktuell_Informativ/Heimatnachrichten_2023/whn_19_2023.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.233333333,
+     48.060833333
     ]
    }
   },
@@ -14998,7 +15152,7 @@
     "Operator": "Stadtwerke Hilden GmbH",
     "Element": "Battery Storage",
     "Type": "Co-Location PV",
-    "Status": "In Planung",
+    "Status": "Ruhend",
     "Aufstellungsbeschluss": false,
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Unklar",
@@ -16670,7 +16824,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": null,
@@ -19452,6 +19606,44 @@
     "coordinates": [
      10.5597474,
      51.3076103
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Name": "SB-Markt Karl-Liebknecht-\nStraße",
+    "Project_ID": "BESS-TH-0019",
+    "Operator": "N/A",
+    "Element": "Battery Storage",
+    "Type": "Netzanschluss Umspannwerk",
+    "Status": "Genehmigt",
+    "Aufstellungsbeschluss": false,
+    "Aufstellungsbeschluss_Date": null,
+    "Phase": "Satzung/rechtskräftig",
+    "Privileged_35_BauGB": false,
+    "Evidence": "wahrscheinlich",
+    "MaStR": null,
+    "Last_Decision": "Satzungsbeschluss",
+    "Last_Decision_Date": null,
+    "First_Decision_Date": null,
+    "Municipality": "Bleicherode",
+    "District": "Nordhausen",
+    "State": "Thüringen",
+    "Area_ha": 129.0,
+    "Power_MW": null,
+    "Capacity_MWh": null,
+    "Added Capacity": "N/A MVA",
+    "Location_Accuracy": "Gemeinde",
+    "Source_Links": [
+     "http://www.bleicherode.de/aktuelles/amtsblatt/aktuelles/amtsblatt/bleicheroeder-echo.html?file=files/bleicherode/uploads/aktuelles/amtsblatt/bleicheroeder_echo/2027/bleicheroederecho_01-2027.pdf"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.572746,
+     51.440057
     ]
    }
   }
