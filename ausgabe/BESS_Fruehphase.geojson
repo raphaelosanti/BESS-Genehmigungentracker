@@ -1018,11 +1018,11 @@
     "Status": "In Planung",
     "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": "2023-06-01",
-    "Phase": "Frühphase",
+    "Phase": "Auslegung/Abwägung",
     "Privileged_35_BauGB": false,
     "Evidence": "wahrscheinlich",
     "MaStR": null,
-    "Last_Decision": "Unklar",
+    "Last_Decision": "Entwurfs-/Auslegungsbeschluss",
     "Last_Decision_Date": "2026-07-20",
     "First_Decision_Date": "2023-06-01",
     "Municipality": "Vilseck",
@@ -1067,10 +1067,10 @@
     "Municipality": "Ascha",
     "District": "Straubing-Bogen",
     "State": "Bayern",
-    "Area_ha": null,
-    "Power_MW": null,
+    "Area_ha": 8.3,
+    "Power_MW": 6.07,
     "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
+    "Added Capacity": "6.07 MVA",
     "Location_Accuracy": "Gemeinde",
     "Source_Links": [
      "http://www.mallersdorf-pfaffenberg.de/media/2025-04-29_vorentwurf_begruendung_so_pv_stiersdorf-sued.pdf"
@@ -1087,44 +1087,6 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "BESS-BY-0006",
-    "Project_ID": "BESS-BY-0006",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "N/A",
-    "Status": "Ruhend",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2023-12-01",
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": null,
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2023-12-01",
-    "First_Decision_Date": "2023-12-01",
-    "Municipality": "Schernfeld",
-    "District": "Eichstätt",
-    "State": "Bayern",
-    "Area_ha": null,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Ortsteil/Gemarkung",
-    "Source_Links": [
-     "http://www.schernfeld.de/pdf/protokoll-sitzungen/protokoll_15-04-2024.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     11.15046,
-     48.92765
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "Name": ",  \nStadt Burglengenfeld",
     "Project_ID": "BESS-BY-0008",
     "Operator": "BD Solarpark GmbH & Co. KG",
@@ -1132,12 +1094,12 @@
     "Type": "Co-Location PV",
     "Status": "Ruhend",
     "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": null,
+    "Aufstellungsbeschluss_Date": "2024-02-02",
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "wahrscheinlich",
+    "Evidence": "sicher",
     "MaStR": null,
-    "Last_Decision": "Unklar",
+    "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2024-02-02",
     "First_Decision_Date": null,
     "Municipality": "Burglengenfeld",
@@ -1158,44 +1120,6 @@
     "coordinates": [
      12.04452,
      49.20379
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "Name": "Solar-\npark Ickelheim",
-    "Project_ID": "BESS-BY-0009",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "N/A",
-    "Status": "Ruhend",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2024-02-05",
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": null,
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2024-02-05",
-    "First_Decision_Date": "2024-02-05",
-    "Municipality": "Illesheim",
-    "District": "Neustadt an der Aisch-Bad Windsheim",
-    "State": "Bayern",
-    "Area_ha": null,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
-    "Source_Links": [
-     "http://www.illesheim.de/fileadmin/Dokumente/Mitteilungsblatt/Mitteilungsblatt__Nr._94_Maerz_2024.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     10.383333333,
-     49.466666666
     ]
    }
   },
@@ -1279,38 +1203,38 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "Solarpark Opferbaum",
-    "Project_ID": "BESS-BY-0014",
-    "Operator": "Auktor Ingenieur GmbH",
+    "Name": "Solarpark Zedersdorf",
+    "Project_ID": "BESS-BY-0016",
+    "Operator": "Gemeinde Sonnefeld\nCoburg\nNaturStromProjekte GmbH",
     "Element": "Battery Storage",
-    "Type": "Co-Location PV",
+    "Type": "N/A",
     "Status": "Ruhend",
     "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2024-10-07",
+    "Aufstellungsbeschluss_Date": "2024-12-05",
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
     "Evidence": "unsicher",
     "MaStR": null,
     "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2024-10-07",
-    "First_Decision_Date": "2024-10-07",
-    "Municipality": "Bergtheim",
-    "District": "Würzburg",
+    "Last_Decision_Date": "2024-12-05",
+    "First_Decision_Date": "2024-12-05",
+    "Municipality": "Sonnefeld",
+    "District": "Coburg",
     "State": "Bayern",
-    "Area_ha": 9.8,
+    "Area_ha": 25.0,
     "Power_MW": null,
     "Capacity_MWh": null,
     "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Ortsteil/Gemarkung",
+    "Location_Accuracy": "Gemeinde",
     "Source_Links": [
-     "https://vgem-bergtheim.de/wp-content/uploads/2025/07/MB_Bgth-Obplf_07-2025.pdf"
+     "https://sonnefeld.de/wp-content/uploads/1.47.170-Begruendung-vbBPlan-Solarpark-Zedersdorf-16042025.pdf"
     ]
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     10.07852,
-     49.9229
+     11.116666666,
+     50.216666666
     ]
    }
   },
@@ -1631,23 +1555,23 @@
    "properties": {
     "Name": "Sondergebiet Solarpark Oberes Ried",
     "Project_ID": "BESS-BY-0032",
-    "Operator": "N/A",
+    "Operator": "07.11.2025, Zehndorfer Engineering GmbH",
     "Element": "Battery Storage",
     "Type": "Co-Location PV",
-    "Status": "In Planung",
+    "Status": "Genehmigt",
     "Aufstellungsbeschluss": true,
     "Aufstellungsbeschluss_Date": "2025-06-04",
-    "Phase": "Frühphase",
+    "Phase": "Satzung/rechtskräftig",
     "Privileged_35_BauGB": false,
     "Evidence": "wahrscheinlich",
     "MaStR": null,
-    "Last_Decision": "Unklar",
+    "Last_Decision": "Satzungsbeschluss",
     "Last_Decision_Date": "2025-11-18",
     "First_Decision_Date": "2025-06-04",
     "Municipality": "Wiedergeltingen",
     "District": "Unterallgäu",
     "State": "Bayern",
-    "Area_ha": null,
+    "Area_ha": 1.0,
     "Power_MW": null,
     "Capacity_MWh": null,
     "Added Capacity": "N/A MVA",
@@ -1739,82 +1663,6 @@
     "coordinates": [
      10.166666666,
      50.0
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "Name": "Agri-Photovoltaik Bergtheim",
-    "Project_ID": "BESS-BY-0037",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "Co-Location PV",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2025-08-06",
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": null,
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2025-08-06",
-    "First_Decision_Date": "2025-08-06",
-    "Municipality": "Bergtheim",
-    "District": "Würzburg",
-    "State": "Bayern",
-    "Area_ha": 7.5,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Ortsteil/Gemarkung",
-    "Source_Links": [
-     "https://vgem-bergtheim.de/wp-content/uploads/2025/09/MB_Bgth-Obplf_10-2025.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     10.06667,
-     49.9
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "Name": "Solarpark Netzstall",
-    "Project_ID": "BESS-BY-0038",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "N/A",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2025-08-12",
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": null,
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2025-08-12",
-    "First_Decision_Date": "2025-08-12",
-    "Municipality": "Painten",
-    "District": "Kelheim",
-    "State": "Bayern",
-    "Area_ha": 10.4,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
-    "Source_Links": [
-     "https://www.painten.de/wp-content/uploads/2025/10/boinaktuellaugust.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     11.816666666,
-     49.0
     ]
    }
   },
@@ -1989,7 +1837,7 @@
     "Aufstellungsbeschluss_Date": "2025-11-11",
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2025-11-11",
@@ -2087,45 +1935,6 @@
     "coordinates": [
      10.58798,
      49.94152
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "Name": "Straßäcker Nord",
-    "Project_ID": "BESS-BY-0053",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "N/A",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2025-12-01",
-    "Phase": "Bauantrag/Einvernehmen",
-    "Privileged_35_BauGB": false,
-    "Evidence": "wahrscheinlich",
-    "MaStR": null,
-    "Last_Decision": "Bauantrag/Einvernehmen",
-    "Last_Decision_Date": "2026-03-23",
-    "First_Decision_Date": "2025-12-01",
-    "Municipality": "Lauben",
-    "District": "Unterallgäu",
-    "State": "Bayern",
-    "Area_ha": null,
-    "Power_MW": 20.0,
-    "Capacity_MWh": 40.0,
-    "Added Capacity": "20 MVA",
-    "Location_Accuracy": "Ortsteil/Gemarkung",
-    "Source_Links": [
-     "https://www.gemeinde-lauben.de/wp-content/uploads/2025/12/25-12-01-GR-Sitzung-Nr.-62-am-11.12.2025.pdf",
-     "https://www.gemeinde-lauben.de/wp-content/uploads/2026/03/26-03-23-GR-Sitzung-Nr.-66-am-30.03.2026.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     10.29014,
-     48.05928
     ]
    }
   },
@@ -2298,7 +2107,7 @@
     "Aufstellungsbeschluss_Date": "2026-03-05",
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": "2026-03-05",
@@ -2437,82 +2246,6 @@
     "coordinates": [
      13.188333333,
      48.633055555
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "Name": "Datenschutzrechtliche Informationspflichten im Bauleitplanverfahren",
-    "Project_ID": "BESS-BY-0082",
-    "Operator": "Bayernwerk Netz GmbH",
-    "Element": "Battery Storage",
-    "Type": "N/A",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2026-07-09",
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": null,
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2026-07-09",
-    "First_Decision_Date": "2026-07-09",
-    "Municipality": "Vilshofen an der Donau",
-    "District": "Passau",
-    "State": "Bayern",
-    "Area_ha": 2.6,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
-    "Source_Links": [
-     "https://www.vilshofen.de/fileadmin/Gemeinde/Rathaus/Bekanntmachungen/Bauamt/20.11.2026__Bekanntmachung_SO_Sulzbachoed.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     13.188333333,
-     48.633055555
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "Name": "Kommunale Bestattungen gKU \nBurglengenfeld – Teublitz",
-    "Project_ID": "BESS-BY-0086",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "N/A",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": "2026-07-17",
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": null,
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": "2026-07-17",
-    "First_Decision_Date": "2026-07-17",
-    "Municipality": "Teublitz",
-    "District": "Schwandorf",
-    "State": "Bayern",
-    "Area_ha": null,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Ortsteil/Gemarkung",
-    "Source_Links": [
-     "http://www.teublitz.de/fileadmin/Stadt/Dateien/Amtsblatt/2026/Amtsblatt_Stadt_Teublitz_2026_03.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     12.08727,
-     49.22289
     ]
    }
   },
@@ -3016,82 +2749,6 @@
   {
    "type": "Feature",
    "properties": {
-    "Name": "Agri-Photovoltaikanlage Gramschatz",
-    "Project_ID": "BESS-BY-0133",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "Netzanschluss Umspannwerk",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": null,
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": null,
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": null,
-    "First_Decision_Date": null,
-    "Municipality": "Hausen bei Würzburg",
-    "District": "Würzburg",
-    "State": "Bayern",
-    "Area_ha": 26.47,
-    "Power_MW": 40.0,
-    "Capacity_MWh": 40.0,
-    "Added Capacity": "40 MVA",
-    "Location_Accuracy": "Ortsteil/Gemarkung",
-    "Source_Links": [
-     "http://www.hausen-wzbg.de/fileadmin/Dateien/Dateien/Rathaus/Sitzungsprotokolle/84._GR-Sitzung_01.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     10.07852,
-     49.9229
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "Name": "Power-to-Heat",
-    "Project_ID": "BESS-BY-0136",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "Co-Location PV",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": null,
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": null,
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": null,
-    "First_Decision_Date": null,
-    "Municipality": "Garching bei München",
-    "District": "München",
-    "State": "Bayern",
-    "Area_ha": null,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Ortsteil/Gemarkung",
-    "Source_Links": [
-     "https://www.garching.de/natur-klimaschutz/klimaschutz/garchinger-klimaschutzkonzept-2024/_/202403_Aktualisierung%20Klimaschutzkonzept%202024.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     11.65101,
-     48.24896
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "Name": "Sondergebiet Batterieelektrische Speicher I",
     "Project_ID": "BESS-BY-0138",
     "Operator": "Wort.\nDie FLUX\nEnergiewende GmbH",
@@ -3208,7 +2865,7 @@
    "properties": {
     "Name": "Freiflächen-Photovoltaikanlage",
     "Project_ID": "BESS-BY-0159",
-    "Operator": "N/A",
+    "Operator": "Gemeinde Sonnefeld\nCoburg\nNaturStromProjekte GmbH",
     "Element": "Battery Storage",
     "Type": "N/A",
     "Status": "In Planung",
@@ -3224,7 +2881,7 @@
     "Municipality": "Sonnefeld",
     "District": "Coburg",
     "State": "Bayern",
-    "Area_ha": null,
+    "Area_ha": 9.7,
     "Power_MW": null,
     "Capacity_MWh": null,
     "Added Capacity": "N/A MVA",
@@ -3254,7 +2911,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": null,
@@ -3292,7 +2949,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": null,
@@ -3444,7 +3101,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Unklar",
     "Last_Decision_Date": null,
@@ -4338,7 +3995,7 @@
     "Aufstellungsbeschluss_Date": null,
     "Phase": "Frühphase",
     "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
+    "Evidence": "wahrscheinlich",
     "MaStR": null,
     "Last_Decision": "Aufstellungsbeschluss",
     "Last_Decision_Date": null,
@@ -4398,44 +4055,6 @@
     "type": "Point",
     "coordinates": [
      11.75,
-     48.333333333
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "Name": "Solarpark\nFuchshub",
-    "Project_ID": "BESS-BY-0243",
-    "Operator": "N/A",
-    "Element": "Battery Storage",
-    "Type": "N/A",
-    "Status": "In Planung",
-    "Aufstellungsbeschluss": true,
-    "Aufstellungsbeschluss_Date": null,
-    "Phase": "Frühphase",
-    "Privileged_35_BauGB": false,
-    "Evidence": "unsicher",
-    "MaStR": null,
-    "Last_Decision": "Aufstellungsbeschluss",
-    "Last_Decision_Date": null,
-    "First_Decision_Date": null,
-    "Municipality": "Schönberg",
-    "District": "Mühldorf am Inn",
-    "State": "Bayern",
-    "Area_ha": null,
-    "Power_MW": null,
-    "Capacity_MWh": null,
-    "Added Capacity": "N/A MVA",
-    "Location_Accuracy": "Gemeinde",
-    "Source_Links": [
-     "https://www.oberbergkirchen.de/wp-content/uploads/2020/11/MB-12-2020.pdf"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     12.433333333,
      48.333333333
     ]
    }
